@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T23:10:09.021Z",
+ "generatedAt": "2026-12-01T23:20:09.021Z",
  "stages": [
   {
    "id": "reader",
@@ -4626,6 +4626,12 @@
   ],
   "commits": [
    {
+    "hash": "f9fafa3",
+    "date": "2026-12-02",
+    "subject": "patrol(arachnidassoc): nothing found",
+    "agent": "patrol"
+   },
+   {
     "hash": "ca792a8",
     "date": "2026-12-01",
     "subject": "patrol(angry_riverfolk): nothing found",
@@ -4787,8 +4793,8 @@
    "list": [
     {
      "name": "patrol",
-     "ahead": 15,
-     "date": "2026-12-01"
+     "ahead": 16,
+     "date": "2026-12-02"
     },
     {
      "name": "factory/fan-rules-2",
@@ -4855,7 +4861,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-01T23:10:08.000Z",
+    "lastRun": "2026-12-01T23:20:08.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4877,8 +4883,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-01T19:17:08.000Z",
-    "nextRun": "2026-12-01T23:17:00.000Z",
+    "lastRun": "2026-12-01T23:17:08.000Z",
+    "nextRun": "2026-12-02T03:17:00.000Z",
     "lastNote": null
    },
    {
@@ -4919,7 +4925,7 @@
    "perDay": [
     {
      "date": "2026-11-18",
-     "commits": 109
+     "commits": 108
     },
     {
      "date": "2026-11-19",
@@ -5028,6 +5034,13 @@
    ],
    "last24": [
     {
+     "hash": "f9fafa3",
+     "time": "2026-12-02T00:17:49+01:00",
+     "subject": "patrol(arachnidassoc): nothing found",
+     "agent": "patrol",
+     "branch": "patrol"
+    },
+    {
      "hash": "ca792a8",
      "time": "2026-12-01T20:17:51+01:00",
      "subject": "patrol(angry_riverfolk): nothing found",
@@ -5042,7 +5055,7 @@
      "branch": "patrol"
     }
    ],
-   "last24Count": 2
+   "last24Count": 3
   },
   "trust": {
    "tests": {
@@ -5857,7 +5870,7 @@
    },
    "calls": {
     "today": 0,
-    "last7": 506,
+    "last7": 505,
     "perFaction": {
      "lupine_pact": 24,
      "dragon_cult": 5,
@@ -25263,6 +25276,16 @@
   "helpers": {
    "runs": [
     {
+     "time": "2026-12-01T23:17:51.796Z",
+     "agent": "patrol",
+     "issues": [],
+     "elements": [],
+     "fresh": 58750,
+     "total": 340022,
+     "costUsd": 0.2701272,
+     "durationMs": 40921
+    },
+    {
      "time": "2026-12-01T19:17:54.710Z",
      "agent": "patrol",
      "issues": [],
@@ -25908,16 +25931,6 @@
      "total": 321440,
      "costUsd": 0.5027832,
      "durationMs": 25524
-    },
-    {
-     "time": "2026-11-22T09:35:49.959Z",
-     "agent": "feedback",
-     "issues": [],
-     "elements": [],
-     "fresh": 53393,
-     "total": 256470,
-     "costUsd": 0.48447940000000006,
-     "durationMs": 20732
     }
    ],
    "perDay": [
@@ -25968,8 +25981,8 @@
     },
     {
      "day": "2026-12-01",
-     "fresh": 115058,
-     "total": 604547
+     "fresh": 173808,
+     "total": 944569
     }
    ],
    "byElement": {
@@ -26058,8 +26071,8 @@
      "runs": 3
     }
    },
-   "fresh": 2761974,
-   "total": 66881254
+   "fresh": 2820724,
+   "total": 67221276
   },
   "check": {
    "wf_f80ad8f3-b88": {
