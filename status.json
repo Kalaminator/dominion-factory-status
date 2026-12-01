@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T19:10:09.024Z",
+ "generatedAt": "2026-12-01T19:20:09.021Z",
  "stages": [
   {
    "id": "reader",
@@ -4626,6 +4626,12 @@
   ],
   "commits": [
    {
+    "hash": "ca792a8",
+    "date": "2026-12-01",
+    "subject": "patrol(angry_riverfolk): nothing found",
+    "agent": "patrol"
+   },
+   {
     "hash": "819fd98",
     "date": "2026-12-01",
     "subject": "patrol(cryptic_circle): nothing found",
@@ -4781,7 +4787,7 @@
    "list": [
     {
      "name": "patrol",
-     "ahead": 14,
+     "ahead": 15,
      "date": "2026-12-01"
     },
     {
@@ -4849,7 +4855,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-01T19:10:08.000Z",
+    "lastRun": "2026-12-01T19:20:08.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4871,8 +4877,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-01T15:17:11.000Z",
-    "nextRun": "2026-12-01T19:17:00.000Z",
+    "lastRun": "2026-12-01T19:17:08.000Z",
+    "nextRun": "2026-12-01T23:17:00.000Z",
     "lastNote": null
    },
    {
@@ -5022,16 +5028,16 @@
    ],
    "last24": [
     {
-     "hash": "819fd98",
-     "time": "2026-12-01T16:17:56+01:00",
-     "subject": "patrol(cryptic_circle): nothing found",
+     "hash": "ca792a8",
+     "time": "2026-12-01T20:17:51+01:00",
+     "subject": "patrol(angry_riverfolk): nothing found",
      "agent": "patrol",
      "branch": "patrol"
     },
     {
-     "hash": "f5c8f4b",
-     "time": "2026-11-30T20:17:45+01:00",
-     "subject": "patrol(dragon_cult): nothing found",
+     "hash": "819fd98",
+     "time": "2026-12-01T16:17:56+01:00",
+     "subject": "patrol(cryptic_circle): nothing found",
      "agent": "patrol",
      "branch": "patrol"
     }
@@ -25257,6 +25263,16 @@
   "helpers": {
    "runs": [
     {
+     "time": "2026-12-01T19:17:54.710Z",
+     "agent": "patrol",
+     "issues": [],
+     "elements": [],
+     "fresh": 57144,
+     "total": 336100,
+     "costUsd": 0.2622236,
+     "durationMs": 43937
+    },
+    {
      "time": "2026-12-01T15:17:59.089Z",
      "agent": "patrol",
      "issues": [],
@@ -25952,8 +25968,8 @@
     },
     {
      "day": "2026-12-01",
-     "fresh": 57914,
-     "total": 268447
+     "fresh": 115058,
+     "total": 604547
     }
    ],
    "byElement": {
@@ -26042,8 +26058,8 @@
      "runs": 3
     }
    },
-   "fresh": 2704830,
-   "total": 66545154
+   "fresh": 2761974,
+   "total": 66881254
   },
   "check": {
    "wf_f80ad8f3-b88": {
