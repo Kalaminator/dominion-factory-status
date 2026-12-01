@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T15:10:09.013Z",
+ "generatedAt": "2026-12-01T15:20:09.022Z",
  "stages": [
   {
    "id": "reader",
@@ -4626,6 +4626,12 @@
   ],
   "commits": [
    {
+    "hash": "819fd98",
+    "date": "2026-12-01",
+    "subject": "patrol(cryptic_circle): nothing found",
+    "agent": "patrol"
+   },
+   {
     "hash": "f5c8f4b",
     "date": "2026-11-30",
     "subject": "patrol(dragon_cult): nothing found",
@@ -4774,6 +4780,11 @@
   "branches": {
    "list": [
     {
+     "name": "patrol",
+     "ahead": 14,
+     "date": "2026-12-01"
+    },
+    {
      "name": "factory/fan-rules-2",
      "ahead": 10,
      "date": "2026-11-30"
@@ -4791,11 +4802,6 @@
     {
      "name": "factory/fan-rules-5",
      "ahead": 20,
-     "date": "2026-11-30"
-    },
-    {
-     "name": "patrol",
-     "ahead": 13,
      "date": "2026-11-30"
     },
     {
@@ -4843,7 +4849,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-01T15:10:08.000Z",
+    "lastRun": "2026-12-01T15:20:08.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4865,8 +4871,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": null,
-    "nextRun": "2026-12-01T15:17:00.000Z",
+    "lastRun": "2026-12-01T15:17:11.000Z",
+    "nextRun": "2026-12-01T19:17:00.000Z",
     "lastNote": null
    },
    {
@@ -5016,28 +5022,21 @@
    ],
    "last24": [
     {
+     "hash": "819fd98",
+     "time": "2026-12-01T16:17:56+01:00",
+     "subject": "patrol(cryptic_circle): nothing found",
+     "agent": "patrol",
+     "branch": "patrol"
+    },
+    {
      "hash": "f5c8f4b",
      "time": "2026-11-30T20:17:45+01:00",
      "subject": "patrol(dragon_cult): nothing found",
      "agent": "patrol",
      "branch": "patrol"
-    },
-    {
-     "hash": "5bbdd4f",
-     "time": "2026-11-30T16:18:37+01:00",
-     "subject": "patrol(lupine_pact): Dominion track rows fit the panel at 1366x768",
-     "agent": "patrol",
-     "branch": "patrol"
-    },
-    {
-     "hash": "f6b1fa6",
-     "time": "2026-11-30T16:17:00+01:00",
-     "subject": "Merge branch 'main' into patrol",
-     "agent": "lead",
-     "branch": "patrol"
     }
    ],
-   "last24Count": 3
+   "last24Count": 2
   },
   "trust": {
    "tests": {
@@ -25258,6 +25257,16 @@
   "helpers": {
    "runs": [
     {
+     "time": "2026-12-01T15:17:59.089Z",
+     "agent": "patrol",
+     "issues": [],
+     "elements": [],
+     "fresh": 57914,
+     "total": 268447,
+     "costUsd": 0.2587293,
+     "durationMs": 45292
+    },
+    {
      "time": "2026-11-30T19:17:48.400Z",
      "agent": "patrol",
      "issues": [],
@@ -25940,6 +25949,11 @@
      "day": "2026-11-30",
      "fresh": 131900,
      "total": 1322600
+    },
+    {
+     "day": "2026-12-01",
+     "fresh": 57914,
+     "total": 268447
     }
    ],
    "byElement": {
@@ -26028,8 +26042,8 @@
      "runs": 3
     }
    },
-   "fresh": 2646916,
-   "total": 66276707
+   "fresh": 2704830,
+   "total": 66545154
   },
   "check": {
    "wf_f80ad8f3-b88": {
