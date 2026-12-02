@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T23:30:36.413Z",
+ "generatedAt": "2026-12-02T23:40:36.413Z",
  "stages": [
   {
    "id": "reader",
@@ -4804,8 +4804,8 @@
  "overview": {
   "release": {
    "live": "dominion-v262",
-   "main": "dominion-v262",
-   "commitsSinceLive": 2669
+   "main": "dominion-v263",
+   "commitsSinceLive": 2671
   },
   "branches": {
    "list": [
@@ -4879,7 +4879,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-02T23:30:36.000Z",
+    "lastRun": "2026-12-02T23:40:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4890,8 +4890,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-02T23:05:36.000Z",
-    "nextRun": "2026-12-02T23:35:00.000Z",
+    "lastRun": "2026-12-02T23:35:36.000Z",
+    "nextRun": "2026-12-03T00:05:00.000Z",
     "lastNote": null
    },
    {
@@ -4943,7 +4943,7 @@
    "perDay": [
     {
      "date": "2026-11-19",
-     "commits": 107
+     "commits": 106
     },
     {
      "date": "2026-11-20",
@@ -5000,6 +5000,16 @@
    ],
    "latest": [
     {
+     "hash": "dbc2507",
+     "date": "2026-12-03",
+     "subject": "sw: SW_VERSION v263 (45 fan-rules factory merges since v262)"
+    },
+    {
+     "hash": "df9c14f",
+     "date": "2026-12-03",
+     "subject": "Images: move meeple art into Images/Meeples, drop unused cost icons"
+    },
+    {
      "hash": "aec95e1",
      "date": "2026-11-30",
      "subject": "token-log: fan-rules-3 undergrowth_front"
@@ -5038,19 +5048,23 @@
      "hash": "60a9f37",
      "date": "2026-11-30",
      "subject": "undergrowth_front art: ant warrior head, command post, warehouse, ration"
-    },
-    {
-     "hash": "c23b13a",
-     "date": "2026-11-30",
-     "subject": "factory gate: test-fan-<key> runs 5 times (colonies row failed 1 in 3 and reached main); lesson 126"
-    },
-    {
-     "hash": "e356e2c",
-     "date": "2026-11-30",
-     "subject": "test-fan-colonies: tc12_convene Draft row no longer duplicates a Law"
     }
    ],
    "last24": [
+    {
+     "hash": "dbc2507",
+     "time": "2026-12-03T00:38:25+01:00",
+     "subject": "sw: SW_VERSION v263 (45 fan-rules factory merges since v262)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "df9c14f",
+     "time": "2026-12-03T00:38:05+01:00",
+     "subject": "Images: move meeple art into Images/Meeples, drop unused cost icons",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "d8415eb",
      "time": "2026-12-03T00:18:21+01:00",
@@ -5073,7 +5087,7 @@
      "branch": "patrol"
     }
    ],
-   "last24Count": 3
+   "last24Count": 5
   },
   "trust": {
    "tests": {
