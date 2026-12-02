@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T23:10:36.410Z",
+ "generatedAt": "2026-12-02T23:20:36.414Z",
  "stages": [
   {
    "id": "reader",
@@ -4626,6 +4626,12 @@
   ],
   "commits": [
    {
+    "hash": "d8415eb",
+    "date": "2026-12-03",
+    "subject": "patrol(pirates): nothing found",
+    "agent": "patrol"
+   },
+   {
     "hash": "cde0e38",
     "date": "2026-12-02",
     "subject": "patrol(augury): nothing found",
@@ -4805,8 +4811,8 @@
    "list": [
     {
      "name": "patrol",
-     "ahead": 18,
-     "date": "2026-12-02"
+     "ahead": 19,
+     "date": "2026-12-03"
     },
     {
      "name": "factory/fan-rules-2",
@@ -4873,7 +4879,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-02T23:10:36.000Z",
+    "lastRun": "2026-12-02T23:20:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4895,8 +4901,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-02T19:17:36.000Z",
-    "nextRun": "2026-12-02T23:17:00.000Z",
+    "lastRun": "2026-12-02T23:17:36.000Z",
+    "nextRun": "2026-12-03T03:17:00.000Z",
     "lastNote": null
    },
    {
@@ -4937,7 +4943,7 @@
    "perDay": [
     {
      "date": "2026-11-19",
-     "commits": 111
+     "commits": 109
     },
     {
      "date": "2026-11-20",
@@ -5046,6 +5052,13 @@
    ],
    "last24": [
     {
+     "hash": "d8415eb",
+     "time": "2026-12-03T00:18:21+01:00",
+     "subject": "patrol(pirates): nothing found",
+     "agent": "patrol",
+     "branch": "patrol"
+    },
+    {
      "hash": "cde0e38",
      "time": "2026-12-02T20:18:16+01:00",
      "subject": "patrol(augury): nothing found",
@@ -5056,13 +5069,6 @@
      "hash": "1fe3169",
      "time": "2026-12-02T16:18:20+01:00",
      "subject": "patrol(skunkpany): nothing found",
-     "agent": "patrol",
-     "branch": "patrol"
-    },
-    {
-     "hash": "f9fafa3",
-     "time": "2026-12-02T00:17:49+01:00",
-     "subject": "patrol(arachnidassoc): nothing found",
      "agent": "patrol",
      "branch": "patrol"
     }
@@ -25288,6 +25294,16 @@
   "helpers": {
    "runs": [
     {
+     "time": "2026-12-02T23:18:24.313Z",
+     "agent": "patrol",
+     "issues": [],
+     "elements": [],
+     "fresh": 59202,
+     "total": 342312,
+     "costUsd": 0.271195,
+     "durationMs": 45743
+    },
+    {
      "time": "2026-12-02T19:18:18.750Z",
      "agent": "patrol",
      "issues": [],
@@ -25933,16 +25949,6 @@
      "total": 258391,
      "costUsd": 0.48576660000000005,
      "durationMs": 31105
-    },
-    {
-     "time": "2026-11-23T12:36:06.562Z",
-     "agent": "feedback",
-     "issues": [],
-     "elements": [],
-     "fresh": 53828,
-     "total": 322635,
-     "costUsd": 0.5015294,
-     "durationMs": 39455
     }
    ],
    "perDay": [
@@ -25998,8 +26004,8 @@
     },
     {
      "day": "2026-12-02",
-     "fresh": 118011,
-     "total": 678095
+     "fresh": 177213,
+     "total": 1020407
     }
    ],
    "byElement": {
@@ -26088,8 +26094,8 @@
      "runs": 3
     }
    },
-   "fresh": 2938735,
-   "total": 67899371
+   "fresh": 2997937,
+   "total": 68241683
   },
   "check": {
    "wf_f80ad8f3-b88": {
