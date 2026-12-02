@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T19:10:36.400Z",
+ "generatedAt": "2026-12-02T19:20:36.406Z",
  "stages": [
   {
    "id": "reader",
@@ -4626,6 +4626,12 @@
   ],
   "commits": [
    {
+    "hash": "cde0e38",
+    "date": "2026-12-02",
+    "subject": "patrol(augury): nothing found",
+    "agent": "patrol"
+   },
+   {
     "hash": "1fe3169",
     "date": "2026-12-02",
     "subject": "patrol(skunkpany): nothing found",
@@ -4799,7 +4805,7 @@
    "list": [
     {
      "name": "patrol",
-     "ahead": 17,
+     "ahead": 18,
      "date": "2026-12-02"
     },
     {
@@ -4867,7 +4873,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-02T19:10:36.000Z",
+    "lastRun": "2026-12-02T19:20:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4889,8 +4895,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-02T15:17:36.000Z",
-    "nextRun": "2026-12-02T19:17:00.000Z",
+    "lastRun": "2026-12-02T19:17:36.000Z",
+    "nextRun": "2026-12-02T23:17:00.000Z",
     "lastNote": null
    },
    {
@@ -5040,6 +5046,13 @@
    ],
    "last24": [
     {
+     "hash": "cde0e38",
+     "time": "2026-12-02T20:18:16+01:00",
+     "subject": "patrol(augury): nothing found",
+     "agent": "patrol",
+     "branch": "patrol"
+    },
+    {
      "hash": "1fe3169",
      "time": "2026-12-02T16:18:20+01:00",
      "subject": "patrol(skunkpany): nothing found",
@@ -5050,13 +5063,6 @@
      "hash": "f9fafa3",
      "time": "2026-12-02T00:17:49+01:00",
      "subject": "patrol(arachnidassoc): nothing found",
-     "agent": "patrol",
-     "branch": "patrol"
-    },
-    {
-     "hash": "ca792a8",
-     "time": "2026-12-01T20:17:51+01:00",
-     "subject": "patrol(angry_riverfolk): nothing found",
      "agent": "patrol",
      "branch": "patrol"
     }
@@ -25282,6 +25288,16 @@
   "helpers": {
    "runs": [
     {
+     "time": "2026-12-02T19:18:18.750Z",
+     "agent": "patrol",
+     "issues": [],
+     "elements": [],
+     "fresh": 59670,
+     "total": 338215,
+     "costUsd": 0.2722625,
+     "durationMs": 40592
+    },
+    {
      "time": "2026-12-02T15:18:22.967Z",
      "agent": "patrol",
      "issues": [],
@@ -25927,16 +25943,6 @@
      "total": 322635,
      "costUsd": 0.5015294,
      "durationMs": 39455
-    },
-    {
-     "time": "2026-11-23T07:17:46.937Z",
-     "agent": "patrol",
-     "issues": [],
-     "elements": [],
-     "fresh": 50657,
-     "total": 312377,
-     "costUsd": 0.234618,
-     "durationMs": 22883
     }
    ],
    "perDay": [
@@ -25992,8 +25998,8 @@
     },
     {
      "day": "2026-12-02",
-     "fresh": 58341,
-     "total": 339880
+     "fresh": 118011,
+     "total": 678095
     }
    ],
    "byElement": {
@@ -26082,8 +26088,8 @@
      "runs": 3
     }
    },
-   "fresh": 2879065,
-   "total": 67561156
+   "fresh": 2938735,
+   "total": 67899371
   },
   "check": {
    "wf_f80ad8f3-b88": {
