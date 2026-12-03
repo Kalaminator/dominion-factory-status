@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T23:30:36.413Z",
+ "generatedAt": "2026-12-03T23:40:36.410Z",
  "stages": [
   {
    "id": "reader",
@@ -4831,10 +4831,15 @@
   "release": {
    "live": "dominion-v264",
    "main": "dominion-v264",
-   "commitsSinceLive": 27
+   "commitsSinceLive": 30
   },
   "branches": {
    "list": [
+    {
+     "name": "fix/doomed-ee-dm",
+     "ahead": 1,
+     "date": "2026-12-04"
+    },
     {
      "name": "patrol",
      "ahead": 22,
@@ -4905,7 +4910,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T23:30:36.000Z",
+    "lastRun": "2026-12-03T23:40:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4916,8 +4921,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T23:05:01.000Z",
-    "nextRun": "2026-12-03T23:35:00.000Z",
+    "lastRun": "2026-12-03T23:35:36.000Z",
+    "nextRun": "2026-12-04T00:05:00.000Z",
     "lastNote": null
    },
    {
@@ -5026,6 +5031,21 @@
    ],
    "latest": [
     {
+     "hash": "7b8aab8",
+     "date": "2026-12-04",
+     "subject": "offline bundle: rebuild after the Doomed Whisperers merge"
+    },
+    {
+     "hash": "4372fcb",
+     "date": "2026-12-04",
+     "subject": "Merge fix/doomed-whisperers (WG Insight markers, setup, forest warriors, Slink, Script the Story)"
+    },
+    {
+     "hash": "07b02f9",
+     "date": "2026-12-04",
+     "subject": "Whisperers Guild: 20 typed Insight markers, Standard setup, forest warriors, Script the Story, Deeply Rooted"
+    },
+    {
      "hash": "50af005",
      "date": "2026-12-04",
      "subject": "Merge fix/doomed-dark-deck (Cursed Card + Idol, Dark Dominance, Golden Knight, Action! booster, Frankendeck)"
@@ -5059,24 +5079,30 @@
      "hash": "9bc9bf1",
      "date": "2026-12-04",
      "subject": "Hirelings: human picks for H.1.1/H.1.3, H.2.1 When-Hired actions"
-    },
-    {
-     "hash": "7048662",
-     "date": "2026-12-04",
-     "subject": "Merge fix/expansion-labels (EXPANSIONS registry + expansionOf, every element labelled, guard test)"
-    },
-    {
-     "hash": "877e3a5",
-     "date": "2026-12-04",
-     "subject": "Expansion labels: one EXPANSIONS registry, exp:<id> on every element"
-    },
-    {
-     "hash": "7313265",
-     "date": "2026-12-04",
-     "subject": "Merge fix/hireling-control (Law H.1 hireling control die and markers)"
     }
    ],
    "last24": [
+    {
+     "hash": "7b8aab8",
+     "time": "2026-12-04T00:35:45+01:00",
+     "subject": "offline bundle: rebuild after the Doomed Whisperers merge",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "4372fcb",
+     "time": "2026-12-04T00:33:53+01:00",
+     "subject": "Merge fix/doomed-whisperers (WG Insight markers, setup, forest warriors, Slink, Script the Story)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "07b02f9",
+     "time": "2026-12-04T00:33:25+01:00",
+     "subject": "Whisperers Guild: 20 typed Insight markers, Standard setup, forest warriors, Script the Story, Deeply Rooted",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "50af005",
      "time": "2026-12-04T00:26:47+01:00",
@@ -5475,30 +5501,9 @@
      "subject": "order_of_the_scale HUD: passes test-hud-overflow + slot shapes (name and hand title centred, temple socket ghosted, bonus chips dimmed until",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "a028ede",
-     "time": "2026-12-03T13:48:22+01:00",
-     "subject": "Merge fix-hud-orderforest (overflow + slots pass)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "adf48a7",
-     "time": "2026-12-03T13:48:14+01:00",
-     "subject": "orderforest HUD: overflow pass (name + icon centred below the rim, hand title centred, Undo centred with the off mark pinned, filled Abbeys/",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "e9044ef",
-     "time": "2026-12-03T13:44:31+01:00",
-     "subject": "Merge fix-hud-collegiumalfaromancy (overflow + slots pass)",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 96
+   "last24Count": 97
   },
   "trust": {
    "tests": {
