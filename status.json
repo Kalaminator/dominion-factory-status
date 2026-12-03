@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T22:40:02.757Z",
+ "generatedAt": "2026-12-03T22:50:00.365Z",
  "stages": [
   {
    "id": "reader",
@@ -4831,7 +4831,7 @@
   "release": {
    "live": "dominion-v264",
    "main": "dominion-v264",
-   "commitsSinceLive": 7
+   "commitsSinceLive": 11
   },
   "branches": {
    "list": [
@@ -4905,7 +4905,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T22:40:02.000Z",
+    "lastRun": "2026-12-03T22:50:00.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5021,10 +5021,30 @@
     },
     {
      "date": "2026-12-03",
-     "commits": 73
+     "commits": 77
     }
    ],
    "latest": [
+    {
+     "hash": "96e59fa",
+     "date": "2026-12-03",
+     "subject": "Merge fix/small-rules (Open Closed Path, Crossbow vs coalition, Rest text, Keep in a corner)"
+    },
+    {
+     "hash": "b3c2f05",
+     "date": "2026-12-03",
+     "subject": "Small rules fixes: Open Closed Path (M.4.3), crossbow vs coalition, Rest text, quick-setup Keep in a corner (M38)"
+    },
+    {
+     "hash": "bbd04ad",
+     "date": "2026-12-03",
+     "subject": "Merge fix/missing-rules (M16 Frog Enclave Defense, Vagabond Moving with Ally)"
+    },
+    {
+     "hash": "0d5507f",
+     "date": "2026-12-03",
+     "subject": "Enclave Defense (16.2.2.Ia) and Moving with Ally (9.2.9.II.b)"
+    },
     {
      "hash": "dd86936",
      "date": "2026-12-03",
@@ -5054,29 +5074,37 @@
      "hash": "7ef04d4",
      "date": "2026-12-03",
      "subject": "Keep + Governors block non-battle placement/removal (M29, M39)"
-    },
-    {
-     "hash": "726a11f",
-     "date": "2026-12-03",
-     "subject": "package.json: deploy runs firebase through npx (the global firebase CLI is not installed; the Hetzner step ran, the Firebase step failed wit"
-    },
-    {
-     "hash": "e61fd5e",
-     "date": "2026-12-03",
-     "subject": "sw: SW_VERSION v264 (night-test fixes: 23 fan HUD themes, repainted Pieces panels, 3D board fold gaps)"
-    },
-    {
-     "hash": "1eccb30",
-     "date": "2026-12-03",
-     "subject": "Merge fix-hud-last2 (angry_riverfolk + raggoon hand title fits)"
-    },
-    {
-     "hash": "2e34c53",
-     "date": "2026-12-03",
-     "subject": "raggoon + angry_riverfolk HUD: house 20px Hand title fits the narrow hand column"
     }
    ],
    "last24": [
+    {
+     "hash": "96e59fa",
+     "time": "2026-12-03T23:49:11+01:00",
+     "subject": "Merge fix/small-rules (Open Closed Path, Crossbow vs coalition, Rest text, Keep in a corner)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "b3c2f05",
+     "time": "2026-12-03T23:48:55+01:00",
+     "subject": "Small rules fixes: Open Closed Path (M.4.3), crossbow vs coalition, Rest text, quick-setup Keep in a corner (M38)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "bbd04ad",
+     "time": "2026-12-03T23:45:10+01:00",
+     "subject": "Merge fix/missing-rules (M16 Frog Enclave Defense, Vagabond Moving with Ally)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "0d5507f",
+     "time": "2026-12-03T23:44:38+01:00",
+     "subject": "Enclave Defense (16.2.2.Ia) and Moving with Ally (9.2.9.II.b)",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "dd86936",
      "time": "2026-12-03T23:37:39+01:00",
@@ -5468,37 +5496,9 @@
      "subject": "bristling HUD: Crafted Items line inside its box at every size, name clear of the tab ends; handoff",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "d67338a",
-     "time": "2026-12-03T13:20:25+01:00",
-     "subject": "bristling HUD: Turret chips inside their sockets, columns spread, unbuilt chips struck; name pair centred; ghost rows one line; tablet plate",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "d3da239",
-     "time": "2026-12-03T13:20:00+01:00",
-     "subject": "drop arachnid handoff note",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "16732eb",
-     "time": "2026-12-03T13:20:00+01:00",
-     "subject": "Merge fix-hud-arachnid (overflow + slot shapes pass, sockets repainted)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "0244ae3",
-     "time": "2026-12-03T13:19:48+01:00",
-     "subject": "arachnid HUD: handoff (check-look leftovers)",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 77
+   "last24Count": 81
   },
   "trust": {
    "tests": {
@@ -6322,7 +6322,7 @@
    },
    "calls": {
     "today": 7,
-    "last7": 362,
+    "last7": 360,
     "perFaction": {
      "lupine_pact": 24,
      "dragon_cult": 5,
