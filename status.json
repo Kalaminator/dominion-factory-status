@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T04:50:00.304Z",
+ "generatedAt": "2026-12-03T05:00:36.403Z",
  "stages": [
   {
    "id": "reader",
@@ -4879,7 +4879,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T04:50:00.000Z",
+    "lastRun": "2026-12-03T05:00:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4924,7 +4924,7 @@
     "ok": true,
     "exit": 0,
     "lastRun": "2026-12-03T02:30:36.000Z",
-    "nextRun": null,
+    "nextRun": "2026-12-04T02:30:00.000Z",
     "lastNote": null
    },
    {
@@ -5091,17 +5091,20 @@
   },
   "trust": {
    "tests": {
-    "ran": "2026-11-30T02:30:00Z",
-    "commit": "6b70095",
-    "durationSec": 9769,
-    "total": 230,
-    "passed": 226,
-    "failed": 4,
+    "ran": "2026-12-03T02:30:36Z",
+    "commit": "dbc2507",
+    "durationSec": 8843,
+    "total": 240,
+    "passed": 233,
+    "failed": 7,
     "failures": [
      "test-board3d-fill.js",
+     "test-fan-hud-theme.js",
      "test-hud-overflow.js",
      "test-hud-slot-shapes.js",
-     "test-own-backend.js"
+     "test-lobby-banners.js",
+     "test-own-backend.js",
+     "test-tests-seed-rng.js"
     ],
     "skipped": null
    },
@@ -5164,6 +5167,12 @@
      "ran": "2026-11-30T02:30:00Z",
      "passed": 226,
      "failed": 4,
+     "skipped": null
+    },
+    {
+     "ran": "2026-12-03T02:30:36Z",
+     "passed": 233,
+     "failed": 7,
      "skipped": null
     }
    ],
@@ -5902,7 +5911,7 @@
    },
    "calls": {
     "today": 0,
-    "last7": 464,
+    "last7": 462,
     "perFaction": {
      "lupine_pact": 24,
      "dragon_cult": 5,
