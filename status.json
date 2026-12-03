@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T22:50:00.365Z",
+ "generatedAt": "2026-12-03T23:00:03.855Z",
  "stages": [
   {
    "id": "reader",
@@ -4831,7 +4831,7 @@
   "release": {
    "live": "dominion-v264",
    "main": "dominion-v264",
-   "commitsSinceLive": 11
+   "commitsSinceLive": 15
   },
   "branches": {
    "list": [
@@ -4905,7 +4905,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T22:50:00.000Z",
+    "lastRun": "2026-12-03T23:00:03.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5021,10 +5021,30 @@
     },
     {
      "date": "2026-12-03",
-     "commits": 77
+     "commits": 81
     }
    ],
    "latest": [
+    {
+     "hash": "1b690e9",
+     "date": "2026-12-03",
+     "subject": "Merge fix/enclave-online-keep (Enclave Defense hit split choice, online Keep in a corner)"
+    },
+    {
+     "hash": "dcd257b",
+     "date": "2026-12-03",
+     "subject": "Vault: Doomed Expansion notes from the Law of Doom (factions, vagabonds, maps, decks, turnlings, scenarios) + gap report"
+    },
+    {
+     "hash": "d32c113",
+     "date": "2026-12-03",
+     "subject": "Enclave Defense mix choice (16.2.2.Ib) and online Keep in a corner (6.3.2)"
+    },
+    {
+     "hash": "0785d4c",
+     "date": "2026-12-03",
+     "subject": "Vault/PDF: Law of Doom text (Doomed Expansion PnP); ignore the 1.6 GB PnP source folder"
+    },
     {
      "hash": "96e59fa",
      "date": "2026-12-03",
@@ -5054,29 +5074,37 @@
      "hash": "e58d5dc",
      "date": "2026-12-03",
      "subject": "Hirelings count for rule (H.3.1); coalition partners are not enemies (9.2.8, G.8)"
-    },
-    {
-     "hash": "75dfb5f",
-     "date": "2026-12-03",
-     "subject": "Merge fix/removal-triggers (M4 Field Hospitals on every removal, M31 Fears Come to Pass outside battle)"
-    },
-    {
-     "hash": "ae2cc0c",
-     "date": "2026-12-03",
-     "subject": "Removal triggers on every removal path: Field Hospitals (6.2.3) + Fears Come to Pass (16.2.4)"
-    },
-    {
-     "hash": "6fd33de",
-     "date": "2026-12-03",
-     "subject": "Merge fix/keep-governors (M29 Lizard + M39 Raze vs Keep/Governors)"
-    },
-    {
-     "hash": "7ef04d4",
-     "date": "2026-12-03",
-     "subject": "Keep + Governors block non-battle placement/removal (M29, M39)"
     }
    ],
    "last24": [
+    {
+     "hash": "1b690e9",
+     "time": "2026-12-03T23:58:50+01:00",
+     "subject": "Merge fix/enclave-online-keep (Enclave Defense hit split choice, online Keep in a corner)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "dcd257b",
+     "time": "2026-12-03T23:58:42+01:00",
+     "subject": "Vault: Doomed Expansion notes from the Law of Doom (factions, vagabonds, maps, decks, turnlings, scenarios) + gap report",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "d32c113",
+     "time": "2026-12-03T23:58:33+01:00",
+     "subject": "Enclave Defense mix choice (16.2.2.Ib) and online Keep in a corner (6.3.2)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "0785d4c",
+     "time": "2026-12-03T23:52:48+01:00",
+     "subject": "Vault/PDF: Law of Doom text (Doomed Expansion PnP); ignore the 1.6 GB PnP source folder",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "96e59fa",
      "time": "2026-12-03T23:49:11+01:00",
@@ -5468,37 +5496,9 @@
      "subject": "Merge fix-hud-bristling (track rewards, FAN badge, hand title, phone hint)",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "f67d965",
-     "time": "2026-12-03T13:27:43+01:00",
-     "subject": "bristling HUD: passes test-hud-overflow + slot shapes",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "82cc46f",
-     "time": "2026-12-03T13:22:27+01:00",
-     "subject": "Merge fix-hud-camarilla (Synodes reward emoji 12px)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "ae405d1",
-     "time": "2026-12-03T13:22:19+01:00",
-     "subject": "camarilla HUD: Synodes reward emoji 12px at every size, wrapped in the slot (passes test-hud-overflow + slot shapes)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "fecb859",
-     "time": "2026-12-03T13:22:02+01:00",
-     "subject": "bristling HUD: Crafted Items line inside its box at every size, name clear of the tab ends; handoff",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 81
+   "last24Count": 85
   },
   "trust": {
    "tests": {
