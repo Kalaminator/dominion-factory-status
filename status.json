@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T02:20:03.666Z",
+ "generatedAt": "2026-12-03T02:30:36.402Z",
  "stages": [
   {
    "id": "reader",
@@ -4879,7 +4879,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T02:20:03.000Z",
+    "lastRun": "2026-12-03T02:30:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4923,8 +4923,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": null,
-    "nextRun": "2026-12-03T02:30:00.000Z",
+    "lastRun": "2026-12-03T02:30:36.000Z",
+    "nextRun": null,
     "lastNote": null
    },
    {
@@ -4932,11 +4932,11 @@
     "name": "Online server",
     "every": "always on",
     "on": true,
-    "ok": false,
+    "ok": true,
     "exit": null,
-    "lastRun": "2026-11-30T01:30:33.368Z",
+    "lastRun": "2026-12-03T01:30:13.378Z",
     "nextRun": null,
-    "lastNote": "health answers; last = newest backup copied to the PC (none in 2 days)"
+    "lastNote": "health answers; last = newest backup copied to the PC"
    }
   ],
   "activity": {
