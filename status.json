@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T11:50:03.529Z",
+ "generatedAt": "2026-12-03T12:00:00.358Z",
  "stages": [
   {
    "id": "reader",
@@ -4831,17 +4831,12 @@
   "release": {
    "live": "dominion-v262",
    "main": "dominion-v263",
-   "commitsSinceLive": 2672
+   "commitsSinceLive": 2678
   },
   "branches": {
    "list": [
     {
-     "name": "fix-hud-overflow",
-     "ahead": 2,
-     "date": "2026-12-03"
-    },
-    {
-     "name": "fix-slot-shapes",
+     "name": "fix-hud-pirates2",
      "ahead": 1,
      "date": "2026-12-03"
     },
@@ -4915,7 +4910,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T11:50:03.000Z",
+    "lastRun": "2026-12-03T12:00:00.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5031,10 +5026,40 @@
     },
     {
      "date": "2026-12-03",
-     "commits": 3
+     "commits": 9
     }
    ],
    "latest": [
+    {
+     "hash": "3b58b9a",
+     "date": "2026-12-03",
+     "subject": "test-hud-overflow: factions the factory has not started (not started, parked) only warn in the full sweep"
+    },
+    {
+     "hash": "27e03cf",
+     "date": "2026-12-03",
+     "subject": "Merge fix-slot-shapes (round token sockets, marquistadors Ship track, pirates2 loot icon)"
+    },
+    {
+     "hash": "a7a962c",
+     "date": "2026-12-03",
+     "subject": "Merge fix-hud-overflow (shared HUD overflow fixes)"
+    },
+    {
+     "hash": "552a09f",
+     "date": "2026-12-03",
+     "subject": "HUD slot shapes: round token sockets (tinker, arachnid, host), square grizzly villages, Marquistadors Ship its own token track, Pirates II l"
+    },
+    {
+     "hash": "4b54fc3",
+     "date": "2026-12-03",
+     "subject": "HUD themes: small overflow fixes (shrewd emoji, bonepatrol/crumblingcourt names, nine-sliced plates) + handoff"
+    },
+    {
+     "hash": "53ae9e9",
+     "date": "2026-12-03",
+     "subject": "HUD: shared fixes for test-hud-overflow (state card, house fonts, crafted size, scoreboard)"
+    },
     {
      "hash": "3c5b5c1",
      "date": "2026-12-03",
@@ -5054,39 +5079,51 @@
      "hash": "aec95e1",
      "date": "2026-11-30",
      "subject": "token-log: fan-rules-3 undergrowth_front"
-    },
-    {
-     "hash": "168f20e",
-     "date": "2026-11-30",
-     "subject": "Merge factory/fan-rules-3 (Undergrowth Front, approved)"
-    },
-    {
-     "hash": "ef5848d",
-     "date": "2026-11-30",
-     "subject": "learner undergrowth_front: socket-plate.py counts big wells (+ --plate for the cut stage), plain Pieces plate below 1800"
-    },
-    {
-     "hash": "53a00f0",
-     "date": "2026-11-30",
-     "subject": "factory: approve undergrowth_front (fan-rules-3 pass 1/1)"
-    },
-    {
-     "hash": "776fb02",
-     "date": "2026-11-30",
-     "subject": "factory: CLEAN code undergrowth_front"
-    },
-    {
-     "hash": "6d7526f",
-     "date": "2026-11-30",
-     "subject": "factory: CLEAN artCheck undergrowth_front"
-    },
-    {
-     "hash": "a494d24",
-     "date": "2026-11-30",
-     "subject": "undergrowth_front art fix: Command Post rounded-square tile, Ration flat opaque token"
     }
    ],
    "last24": [
+    {
+     "hash": "3b58b9a",
+     "time": "2026-12-03T12:51:21+01:00",
+     "subject": "test-hud-overflow: factions the factory has not started (not started, parked) only warn in the full sweep",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "27e03cf",
+     "time": "2026-12-03T12:50:48+01:00",
+     "subject": "Merge fix-slot-shapes (round token sockets, marquistadors Ship track, pirates2 loot icon)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "a7a962c",
+     "time": "2026-12-03T12:50:48+01:00",
+     "subject": "Merge fix-hud-overflow (shared HUD overflow fixes)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "552a09f",
+     "time": "2026-12-03T12:49:49+01:00",
+     "subject": "HUD slot shapes: round token sockets (tinker, arachnid, host), square grizzly villages, Marquistadors Ship its own token track, Pirates II l",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "4b54fc3",
+     "time": "2026-12-03T12:48:09+01:00",
+     "subject": "HUD themes: small overflow fixes (shrewd emoji, bonepatrol/crumblingcourt names, nine-sliced plates) + handoff",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "53ae9e9",
+     "time": "2026-12-03T12:45:19+01:00",
+     "subject": "HUD: shared fixes for test-hud-overflow (state card, house fonts, crafted size, scoreboard)",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "3c5b5c1",
      "time": "2026-12-03T12:40:52+01:00",
@@ -5151,7 +5188,7 @@
      "branch": "patrol"
     }
    ],
-   "last24Count": 9
+   "last24Count": 15
   },
   "trust": {
    "tests": {
@@ -5961,32 +5998,32 @@
   },
   "chatgpt": {
    "quota": {
-    "seen": "2026-11-30T12:30:18.260Z",
+    "seen": "2026-12-03T11:56:55.431Z",
     "primary": {
-     "usedPercent": 24,
+     "usedPercent": 1,
      "windowMinutes": 300,
-     "resetsAt": "2026-11-30T15:30:33.000Z"
+     "resetsAt": "2026-12-03T16:54:42.000Z"
     },
     "secondary": {
-     "usedPercent": 50,
+     "usedPercent": 0,
      "windowMinutes": 10080,
-     "resetsAt": "2026-12-03T20:21:26.000Z"
+     "resetsAt": "2026-12-10T11:54:42.000Z"
     }
    },
    "calls": {
-    "today": 0,
+    "today": 2,
     "last7": 442,
     "perFaction": {
      "lupine_pact": 24,
      "dragon_cult": 5,
      "cryptic_circle": 14,
      "angry_riverfolk": 9,
-     "arachnid": 10,
+     "arachnid": 11,
      "arachnidassoc": 7,
      "skunkpany": 9,
      "augury": 5,
      "pirates": 8,
-     "pirates2": 9,
+     "pirates2": 10,
      "blackpaw": 6,
      "blacktail": 7,
      "blossom_empire": 10,
@@ -23607,7 +23644,7 @@
     "agents": 102,
     "first": "2026-11-19",
     "last": "2026-11-23",
-    "pictures": 10,
+    "pictures": 11,
     "failedPictures": 0,
     "isFaction": true,
     "fresh": 15785589,
@@ -24511,7 +24548,7 @@
     "agents": 41,
     "first": "2026-11-19",
     "last": "2026-11-22",
-    "pictures": 9,
+    "pictures": 10,
     "failedPictures": 0,
     "isFaction": true,
     "fresh": 14812393,
