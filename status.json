@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T23:40:36.410Z",
+ "generatedAt": "2026-12-03T23:50:36.405Z",
  "stages": [
   {
    "id": "reader",
@@ -4831,15 +4831,10 @@
   "release": {
    "live": "dominion-v264",
    "main": "dominion-v264",
-   "commitsSinceLive": 30
+   "commitsSinceLive": 36
   },
   "branches": {
    "list": [
-    {
-     "name": "fix/doomed-ee-dm",
-     "ahead": 1,
-     "date": "2026-12-04"
-    },
     {
      "name": "patrol",
      "ahead": 22,
@@ -4910,7 +4905,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T23:40:36.000Z",
+    "lastRun": "2026-12-03T23:50:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5031,6 +5026,31 @@
    ],
    "latest": [
     {
+     "hash": "1ebd25f",
+     "date": "2026-12-04",
+     "subject": "Merge fix/doomed-dark-deck-2 (Abomination suit, Book of Names, Rabbit's Paw, Deadly Deadly Poison, boosters, Frankendeck table)"
+    },
+    {
+     "hash": "5369734",
+     "date": "2026-12-04",
+     "subject": "Vault: Doomed card texts transcribed from the PnP card sheets (doomed-cards.md)"
+    },
+    {
+     "hash": "0cacef5",
+     "date": "2026-12-04",
+     "subject": "Dark Deck: Abomination suit, Book of Names, Rabbit's Paw, Deadly Deadly Poison, Action! booster sheets, Frankendeck table"
+    },
+    {
+     "hash": "50a3d1a",
+     "date": "2026-12-04",
+     "subject": "Merge fix/doomed-ee-dm (EE Allied Without Aid; DM Conquer, treaty hit order, landing clearing)"
+    },
+    {
+     "hash": "b23539f",
+     "date": "2026-12-04",
+     "subject": "Doomed EE: Allied Without Aid (Vagabond moves and fights with Cardinals, Hostile when attacking the End with them)"
+    },
+    {
      "hash": "7b8aab8",
      "date": "2026-12-04",
      "subject": "offline bundle: rebuild after the Doomed Whisperers merge"
@@ -5046,42 +5066,52 @@
      "subject": "Whisperers Guild: 20 typed Insight markers, Standard setup, forest warriors, Script the Story, Deeply Rooted"
     },
     {
+     "hash": "f66e528",
+     "date": "2026-12-04",
+     "subject": "Doomed DM: Conquer moves with no enemy, treaties may take hits first, landing counts enemy pieces where all fit"
+    },
+    {
      "hash": "50af005",
      "date": "2026-12-04",
      "subject": "Merge fix/doomed-dark-deck (Cursed Card + Idol, Dark Dominance, Golden Knight, Action! booster, Frankendeck)"
-    },
-    {
-     "hash": "6ec069a",
-     "date": "2026-12-04",
-     "subject": "Merge fix/doomed-factions-small (WG 12 warriors, 5+ players, Favored removal, hand limit; WW 10; EE New Roost, caravans)"
-    },
-    {
-     "hash": "c1b4664",
-     "date": "2026-12-04",
-     "subject": "Handoff note for fix/doomed-dark-deck"
-    },
-    {
-     "hash": "c978861",
-     "date": "2026-12-04",
-     "subject": "Doomed Dark Deck: Cursed Card + Idol, Dark Dominance, Golden Knight, Action! booster count, Frankendeck recipe"
-    },
-    {
-     "hash": "539be28",
-     "date": "2026-12-04",
-     "subject": "Doomed gaps: WG 12 warriors, 5+ players, Insight for Favored, hand limit; WW 10 warriors; EE New Roost + caravans"
-    },
-    {
-     "hash": "18d6e52",
-     "date": "2026-12-04",
-     "subject": "Merge fix/hireling-choices (H.1.1/H.1.3 human picks, H.2.1 When-Hired for 7 hirelings)"
-    },
-    {
-     "hash": "9bc9bf1",
-     "date": "2026-12-04",
-     "subject": "Hirelings: human picks for H.1.1/H.1.3, H.2.1 When-Hired actions"
     }
    ],
    "last24": [
+    {
+     "hash": "1ebd25f",
+     "time": "2026-12-04T00:45:45+01:00",
+     "subject": "Merge fix/doomed-dark-deck-2 (Abomination suit, Book of Names, Rabbit's Paw, Deadly Deadly Poison, boosters, Frankendeck table)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "5369734",
+     "time": "2026-12-04T00:45:39+01:00",
+     "subject": "Vault: Doomed card texts transcribed from the PnP card sheets (doomed-cards.md)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "0cacef5",
+     "time": "2026-12-04T00:45:23+01:00",
+     "subject": "Dark Deck: Abomination suit, Book of Names, Rabbit's Paw, Deadly Deadly Poison, Action! booster sheets, Frankendeck table",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "50a3d1a",
+     "time": "2026-12-04T00:41:33+01:00",
+     "subject": "Merge fix/doomed-ee-dm (EE Allied Without Aid; DM Conquer, treaty hit order, landing clearing)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "b23539f",
+     "time": "2026-12-04T00:41:13+01:00",
+     "subject": "Doomed EE: Allied Without Aid (Vagabond moves and fights with Cardinals, Hostile when attacking the End with them)",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "7b8aab8",
      "time": "2026-12-04T00:35:45+01:00",
@@ -5100,6 +5130,13 @@
      "hash": "07b02f9",
      "time": "2026-12-04T00:33:25+01:00",
      "subject": "Whisperers Guild: 20 typed Insight markers, Standard setup, forest warriors, Script the Story, Deeply Rooted",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "f66e528",
+     "time": "2026-12-04T00:31:24+01:00",
+     "subject": "Doomed DM: Conquer moves with no enemy, treaties may take hits first, landing counts enemy pieces where all fit",
      "agent": "lead",
      "branch": "main"
     },
@@ -5459,51 +5496,9 @@
      "subject": "tinker HUD: passes test-hud-overflow + slot shapes (Pieces plate repainted as bare oak planks with gen-art, no painted sockets or toolbelt; ",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "a71579d",
-     "time": "2026-12-03T13:56:19+01:00",
-     "subject": "Merge fix-hud-bumblebee (panel repainted without slots, track fill)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "be496ab",
-     "time": "2026-12-03T13:56:10+01:00",
-     "subject": "bumblebee HUD: passes test-hud-overflow + slot shapes",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "41d6014",
-     "time": "2026-12-03T13:50:53+01:00",
-     "subject": "Merge fix-hud-sunskaleidoscope (track badge readable)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "44ab8b7",
-     "time": "2026-12-03T13:50:47+01:00",
-     "subject": "sunskaleidoscope HUD: uncounted track badge dims to .6 with a strike and dotted rim instead of grey; passes test-hud-overflow + slot shapes",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "36554fe",
-     "time": "2026-12-03T13:50:04+01:00",
-     "subject": "Merge fix-hud-order_of_the_scale (overflow + slots pass)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "cc8398d",
-     "time": "2026-12-03T13:49:56+01:00",
-     "subject": "order_of_the_scale HUD: passes test-hud-overflow + slot shapes (name and hand title centred, temple socket ghosted, bonus chips dimmed until",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 97
+   "last24Count": 103
   },
   "trust": {
    "tests": {
