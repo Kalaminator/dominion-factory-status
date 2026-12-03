@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T12:00:00.358Z",
+ "generatedAt": "2026-12-03T12:10:00.837Z",
  "stages": [
   {
    "id": "reader",
@@ -4831,13 +4831,13 @@
   "release": {
    "live": "dominion-v262",
    "main": "dominion-v263",
-   "commitsSinceLive": 2678
+   "commitsSinceLive": 2680
   },
   "branches": {
    "list": [
     {
-     "name": "fix-hud-pirates2",
-     "ahead": 1,
+     "name": "fix-hud-arachnid",
+     "ahead": 2,
      "date": "2026-12-03"
     },
     {
@@ -4910,7 +4910,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T12:00:00.000Z",
+    "lastRun": "2026-12-03T12:10:00.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4921,8 +4921,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T11:35:07.000Z",
-    "nextRun": "2026-12-03T12:05:00.000Z",
+    "lastRun": "2026-12-03T12:05:03.000Z",
+    "nextRun": "2026-12-03T12:35:00.000Z",
     "lastNote": null
    },
    {
@@ -5026,10 +5026,20 @@
     },
     {
      "date": "2026-12-03",
-     "commits": 9
+     "commits": 11
     }
    ],
    "latest": [
+    {
+     "hash": "1a9176d",
+     "date": "2026-12-03",
+     "subject": "Merge fix-hud-pirates2 (round Buried Loot sockets repainted)"
+    },
+    {
+     "hash": "d107d20",
+     "date": "2026-12-03",
+     "subject": "pirates2 HUD: Buried Loot spaces repainted round in the Pieces panel plate (gen-art repaint, token = circle)"
+    },
     {
      "hash": "3b58b9a",
      "date": "2026-12-03",
@@ -5069,19 +5079,23 @@
      "hash": "dbc2507",
      "date": "2026-12-03",
      "subject": "sw: SW_VERSION v263 (45 fan-rules factory merges since v262)"
-    },
-    {
-     "hash": "df9c14f",
-     "date": "2026-12-03",
-     "subject": "Images: move meeple art into Images/Meeples, drop unused cost icons"
-    },
-    {
-     "hash": "aec95e1",
-     "date": "2026-11-30",
-     "subject": "token-log: fan-rules-3 undergrowth_front"
     }
    ],
    "last24": [
+    {
+     "hash": "1a9176d",
+     "time": "2026-12-03T13:06:06+01:00",
+     "subject": "Merge fix-hud-pirates2 (round Buried Loot sockets repainted)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "d107d20",
+     "time": "2026-12-03T12:56:33+01:00",
+     "subject": "pirates2 HUD: Buried Loot spaces repainted round in the Pieces panel plate (gen-art repaint, token = circle)",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "3b58b9a",
      "time": "2026-12-03T12:51:21+01:00",
@@ -5188,7 +5202,7 @@
      "branch": "patrol"
     }
    ],
-   "last24Count": 15
+   "last24Count": 17
   },
   "trust": {
    "tests": {
