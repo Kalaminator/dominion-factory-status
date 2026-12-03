@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T14:10:36.412Z",
+ "generatedAt": "2026-12-03T14:20:36.408Z",
  "stages": [
   {
    "id": "reader",
@@ -4831,7 +4831,7 @@
   "release": {
    "live": "dominion-v262",
    "main": "dominion-v263",
-   "commitsSinceLive": 2726
+   "commitsSinceLive": 2728
   },
   "branches": {
    "list": [
@@ -4910,7 +4910,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T14:10:36.000Z",
+    "lastRun": "2026-12-03T14:20:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5026,10 +5026,20 @@
     },
     {
      "date": "2026-12-03",
-     "commits": 57
+     "commits": 59
     }
    ],
    "latest": [
+    {
+     "hash": "4fc5bd9",
+     "date": "2026-12-03",
+     "subject": "Merge fix-hud-tinker-art (gears, toolbelt, magnifier back on the Pieces panel)"
+    },
+    {
+     "hash": "fad175c",
+     "date": "2026-12-03",
+     "subject": "tinker HUD: Pieces plate repainted with its gears, toolbelt and magnifier back on the right edge (gen-art, current oak plate as target, old "
+    },
     {
      "hash": "b760012",
      "date": "2026-12-03",
@@ -5069,19 +5079,23 @@
      "hash": "c68c039",
      "date": "2026-12-03",
      "subject": "Merge fix-hud-crumblingcourt (phone name centred)"
-    },
-    {
-     "hash": "ddbb5ca",
-     "date": "2026-12-03",
-     "subject": "crumblingcourt HUD: phone faction name fits its tab (header padding 30px, tab padding and rims 8px); passes test-hud-overflow + slot shapes"
-    },
-    {
-     "hash": "c139c49",
-     "date": "2026-12-03",
-     "subject": "Merge fix-hud-doomsayers (End nine-slice keeps player colour)"
     }
    ],
    "last24": [
+    {
+     "hash": "4fc5bd9",
+     "time": "2026-12-03T15:14:05+01:00",
+     "subject": "Merge fix-hud-tinker-art (gears, toolbelt, magnifier back on the Pieces panel)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "fad175c",
+     "time": "2026-12-03T15:13:56+01:00",
+     "subject": "tinker HUD: Pieces plate repainted with its gears, toolbelt and magnifier back on the right edge (gen-art, current oak plate as target, old ",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "b760012",
      "time": "2026-12-03T14:18:09+01:00",
@@ -5487,23 +5501,9 @@
      "subject": "Merge branch 'main' into patrol",
      "agent": "lead",
      "branch": "patrol"
-    },
-    {
-     "hash": "dbc2507",
-     "time": "2026-12-03T00:38:25+01:00",
-     "subject": "sw: SW_VERSION v263 (45 fan-rules factory merges since v262)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "df9c14f",
-     "time": "2026-12-03T00:38:05+01:00",
-     "subject": "Images: move meeple art into Images/Meeples, drop unused cost icons",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 63
+   "last24Count": 65
   },
   "trust": {
    "tests": {
@@ -6313,7 +6313,7 @@
   },
   "chatgpt": {
    "quota": {
-    "seen": "2026-12-03T13:15:31.527Z",
+    "seen": "2026-12-03T14:11:21.593Z",
     "primary": {
      "usedPercent": 5,
      "windowMinutes": 300,
@@ -6326,7 +6326,7 @@
     }
    },
    "calls": {
-    "today": 6,
+    "today": 7,
     "last7": 427,
     "perFaction": {
      "lupine_pact": 24,
@@ -6378,7 +6378,7 @@
      "nocturnal": 5,
      "northclan": 15,
      "battery": 8,
-     "tinker": 8,
+     "tinker": 9,
      "orderforest": 13,
      "order_of_the_scale": 7,
      "owls": 6,
@@ -14015,7 +14015,7 @@
     "agents": 33,
     "first": "2026-11-27",
     "last": "2026-11-27",
-    "pictures": 8,
+    "pictures": 9,
     "failedPictures": 0,
     "isFaction": true,
     "fresh": 3783486,
