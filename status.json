@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T07:10:36.405Z",
+ "generatedAt": "2026-12-03T07:20:36.410Z",
  "stages": [
   {
    "id": "reader",
@@ -4288,6 +4288,20 @@
  "changes": {
   "rows": [
    {
+    "date": "2026-12-03",
+    "agent": "patrol",
+    "element": "blackpaw",
+    "finding": "Phase ghost band (336px art) stretched to 1008px at tablet.",
+    "source": "test-hud-overflow tablet plate squeeze",
+    "action": "blackpaw.css: ghost width 336px between 900 and 1900px.",
+    "commit": "554cbaa",
+    "status": "fixed",
+    "branch": "patrol",
+    "repro": "reproduced",
+    "guard": "node tools/test-hud-overflow.js blackpaw",
+    "cause": "plate-squeeze"
+   },
+   {
     "date": "2026-11-30",
     "agent": "patrol",
     "element": "lupine_pact",
@@ -4626,6 +4640,12 @@
   ],
   "commits": [
    {
+    "hash": "554cbaa",
+    "date": "2026-12-03",
+    "subject": "patrol(blackpaw): keep phase ghost band at its painted width at tablet",
+    "agent": "patrol"
+   },
+   {
     "hash": "d8415eb",
     "date": "2026-12-03",
     "subject": "patrol(pirates): nothing found",
@@ -4811,7 +4831,7 @@
    "list": [
     {
      "name": "patrol",
-     "ahead": 19,
+     "ahead": 21,
      "date": "2026-12-03"
     },
     {
@@ -4879,7 +4899,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T07:10:36.000Z",
+    "lastRun": "2026-12-03T07:20:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4901,9 +4921,9 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T03:17:00.000Z",
-    "nextRun": "2026-12-03T07:17:00.000Z",
-    "lastNote": "2026-12-03T04:17:00+01:00 skip: lock dominion-chromium held"
+    "lastRun": "2026-12-03T07:17:36.000Z",
+    "nextRun": "2026-12-03T11:17:00.000Z",
+    "lastNote": null
    },
    {
     "key": "hardener",
@@ -5052,6 +5072,20 @@
    ],
    "last24": [
     {
+     "hash": "554cbaa",
+     "time": "2026-12-03T08:19:15+01:00",
+     "subject": "patrol(blackpaw): keep phase ghost band at its painted width at tablet",
+     "agent": "patrol",
+     "branch": "patrol"
+    },
+    {
+     "hash": "d006703",
+     "time": "2026-12-03T08:17:36+01:00",
+     "subject": "Merge branch 'main' into patrol",
+     "agent": "lead",
+     "branch": "patrol"
+    },
+    {
      "hash": "dbc2507",
      "time": "2026-12-03T00:38:25+01:00",
      "subject": "sw: SW_VERSION v263 (45 fan-rules factory merges since v262)",
@@ -5087,7 +5121,7 @@
      "branch": "patrol"
     }
    ],
-   "last24Count": 5
+   "last24Count": 7
   },
   "trust": {
    "tests": {
@@ -5911,7 +5945,7 @@
    },
    "calls": {
     "today": 0,
-    "last7": 446,
+    "last7": 445,
     "perFaction": {
      "lupine_pact": 24,
      "dragon_cult": 5,
@@ -25317,6 +25351,16 @@
   "helpers": {
    "runs": [
     {
+     "time": "2026-12-03T07:19:18.674Z",
+     "agent": "patrol",
+     "issues": [],
+     "elements": [],
+     "fresh": 64602,
+     "total": 711004,
+     "costUsd": 0.34029419999999994,
+     "durationMs": 99914
+    },
+    {
      "time": "2026-12-02T23:18:24.313Z",
      "agent": "patrol",
      "issues": [],
@@ -25962,16 +26006,6 @@
      "total": 0,
      "costUsd": 0,
      "durationMs": 489
-    },
-    {
-     "time": "2026-11-23T13:35:56.972Z",
-     "agent": "feedback",
-     "issues": [],
-     "elements": [],
-     "fresh": 53678,
-     "total": 258391,
-     "costUsd": 0.48576660000000005,
-     "durationMs": 31105
     }
    ],
    "perDay": [
@@ -26029,6 +26063,11 @@
      "day": "2026-12-02",
      "fresh": 177213,
      "total": 1020407
+    },
+    {
+     "day": "2026-12-03",
+     "fresh": 64602,
+     "total": 711004
     }
    ],
    "byElement": {
@@ -26117,8 +26156,8 @@
      "runs": 3
     }
    },
-   "fresh": 2997937,
-   "total": 68241683
+   "fresh": 3062539,
+   "total": 68952687
   },
   "check": {
    "wf_f80ad8f3-b88": {
