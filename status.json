@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T03:10:00.563Z",
+ "generatedAt": "2026-12-03T03:20:00.314Z",
  "stages": [
   {
    "id": "reader",
@@ -4879,7 +4879,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T03:10:00.000Z",
+    "lastRun": "2026-12-03T03:20:00.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4901,9 +4901,9 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-02T23:17:36.000Z",
-    "nextRun": "2026-12-03T03:17:00.000Z",
-    "lastNote": null
+    "lastRun": "2026-12-03T03:17:00.000Z",
+    "nextRun": "2026-12-03T07:17:00.000Z",
+    "lastNote": "2026-12-03T04:17:00+01:00 skip: lock dominion-chromium held"
    },
    {
     "key": "hardener",
@@ -5902,7 +5902,7 @@
    },
    "calls": {
     "today": 0,
-    "last7": 478,
+    "last7": 474,
     "perFaction": {
      "lupine_pact": 24,
      "dragon_cult": 5,
