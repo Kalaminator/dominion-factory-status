@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T13:00:10.511Z",
+ "generatedAt": "2026-12-03T13:10:01.752Z",
  "stages": [
   {
    "id": "reader",
@@ -4831,7 +4831,7 @@
   "release": {
    "live": "dominion-v262",
    "main": "dominion-v263",
-   "commitsSinceLive": 2715
+   "commitsSinceLive": 2719
   },
   "branches": {
    "list": [
@@ -4905,7 +4905,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T13:00:10.000Z",
+    "lastRun": "2026-12-03T13:10:01.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4916,8 +4916,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T12:35:01.000Z",
-    "nextRun": "2026-12-03T13:05:00.000Z",
+    "lastRun": "2026-12-03T13:05:36.000Z",
+    "nextRun": "2026-12-03T13:35:00.000Z",
     "lastNote": null
    },
    {
@@ -5021,10 +5021,30 @@
     },
     {
      "date": "2026-12-03",
-     "commits": 46
+     "commits": 50
     }
    ],
    "latest": [
+    {
+     "hash": "c68c039",
+     "date": "2026-12-03",
+     "subject": "Merge fix-hud-crumblingcourt (phone name centred)"
+    },
+    {
+     "hash": "ddbb5ca",
+     "date": "2026-12-03",
+     "subject": "crumblingcourt HUD: phone faction name fits its tab (header padding 30px, tab padding and rims 8px); passes test-hud-overflow + slot shapes"
+    },
+    {
+     "hash": "c139c49",
+     "date": "2026-12-03",
+     "subject": "Merge fix-hud-doomsayers (End nine-slice keeps player colour)"
+    },
+    {
+     "hash": "5be4da5",
+     "date": "2026-12-03",
+     "subject": "doomsayers HUD: passes test-hud-overflow + slot shapes (End plate drawn as a nine-slice border-image, the player colour blended over it by a"
+    },
     {
      "hash": "20e9345",
      "date": "2026-12-03",
@@ -5054,29 +5074,37 @@
      "hash": "be496ab",
      "date": "2026-12-03",
      "subject": "bumblebee HUD: passes test-hud-overflow + slot shapes"
-    },
-    {
-     "hash": "41d6014",
-     "date": "2026-12-03",
-     "subject": "Merge fix-hud-sunskaleidoscope (track badge readable)"
-    },
-    {
-     "hash": "44ab8b7",
-     "date": "2026-12-03",
-     "subject": "sunskaleidoscope HUD: uncounted track badge dims to .6 with a strike and dotted rim instead of grey; passes test-hud-overflow + slot shapes"
-    },
-    {
-     "hash": "36554fe",
-     "date": "2026-12-03",
-     "subject": "Merge fix-hud-order_of_the_scale (overflow + slots pass)"
-    },
-    {
-     "hash": "cc8398d",
-     "date": "2026-12-03",
-     "subject": "order_of_the_scale HUD: passes test-hud-overflow + slot shapes (name and hand title centred, temple socket ghosted, bonus chips dimmed until"
     }
    ],
    "last24": [
+    {
+     "hash": "c68c039",
+     "time": "2026-12-03T14:05:14+01:00",
+     "subject": "Merge fix-hud-crumblingcourt (phone name centred)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "ddbb5ca",
+     "time": "2026-12-03T14:04:28+01:00",
+     "subject": "crumblingcourt HUD: phone faction name fits its tab (header padding 30px, tab padding and rims 8px); passes test-hud-overflow + slot shapes",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "c139c49",
+     "time": "2026-12-03T14:01:34+01:00",
+     "subject": "Merge fix-hud-doomsayers (End nine-slice keeps player colour)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "5be4da5",
+     "time": "2026-12-03T14:01:27+01:00",
+     "subject": "doomsayers HUD: passes test-hud-overflow + slot shapes (End plate drawn as a nine-slice border-image, the player colour blended over it by a",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "20e9345",
      "time": "2026-12-03T13:59:48+01:00",
@@ -5442,7 +5470,7 @@
      "branch": "patrol"
     }
    ],
-   "last24Count": 52
+   "last24Count": 56
   },
   "trust": {
    "tests": {
@@ -6252,28 +6280,28 @@
   },
   "chatgpt": {
    "quota": {
-    "seen": "2026-12-03T12:55:11.270Z",
+    "seen": "2026-12-03T13:08:22.526Z",
     "primary": {
-     "usedPercent": 3,
+     "usedPercent": 4,
      "windowMinutes": 300,
      "resetsAt": "2026-12-03T16:54:42.000Z"
     },
     "secondary": {
-     "usedPercent": 0,
+     "usedPercent": 1,
      "windowMinutes": 10080,
      "resetsAt": "2026-12-10T11:54:42.000Z"
     }
    },
    "calls": {
-    "today": 4,
-    "last7": 436,
+    "today": 5,
+    "last7": 437,
     "perFaction": {
      "lupine_pact": 24,
      "dragon_cult": 5,
      "cryptic_circle": 14,
      "angry_riverfolk": 9,
      "arachnid": 11,
-     "arachnidassoc": 7,
+     "arachnidassoc": 8,
      "skunkpany": 9,
      "augury": 5,
      "pirates": 8,
@@ -23650,7 +23678,7 @@
     "agents": 76,
     "first": "2026-11-19",
     "last": "2026-11-22",
-    "pictures": 7,
+    "pictures": 8,
     "failedPictures": 0,
     "isFaction": true,
     "fresh": 10839831,
