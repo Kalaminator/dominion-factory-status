@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T23:00:03.855Z",
+ "generatedAt": "2026-12-03T23:10:36.408Z",
  "stages": [
   {
    "id": "reader",
@@ -4831,7 +4831,7 @@
   "release": {
    "live": "dominion-v264",
    "main": "dominion-v264",
-   "commitsSinceLive": 15
+   "commitsSinceLive": 20
   },
   "branches": {
    "list": [
@@ -4905,7 +4905,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T23:00:03.000Z",
+    "lastRun": "2026-12-03T23:10:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4916,8 +4916,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T22:35:36.000Z",
-    "nextRun": "2026-12-03T23:05:00.000Z",
+    "lastRun": "2026-12-03T23:05:01.000Z",
+    "nextRun": "2026-12-03T23:35:00.000Z",
     "lastNote": null
    },
    {
@@ -4969,7 +4969,7 @@
    "perDay": [
     {
      "date": "2026-11-20",
-     "commits": 145
+     "commits": 144
     },
     {
      "date": "2026-11-21",
@@ -5026,6 +5026,31 @@
    ],
    "latest": [
     {
+     "hash": "7048662",
+     "date": "2026-12-04",
+     "subject": "Merge fix/expansion-labels (EXPANSIONS registry + expansionOf, every element labelled, guard test)"
+    },
+    {
+     "hash": "877e3a5",
+     "date": "2026-12-04",
+     "subject": "Expansion labels: one EXPANSIONS registry, exp:<id> on every element"
+    },
+    {
+     "hash": "7313265",
+     "date": "2026-12-04",
+     "subject": "Merge fix/hireling-control (Law H.1 hireling control die and markers)"
+    },
+    {
+     "hash": "e88e6ee",
+     "date": "2026-12-04",
+     "subject": "hireling control die: faces from the official digital game's sprites (1g+1r, 2g+1r, 2g+2r), even split pending the physical die"
+    },
+    {
+     "hash": "2814741",
+     "date": "2026-12-04",
+     "subject": "Hireling control by the Law (H.1, M22): supply, 4/8/12 markers, control die, hand-over"
+    },
+    {
      "hash": "1b690e9",
      "date": "2026-12-03",
      "subject": "Merge fix/enclave-online-keep (Enclave Defense hit split choice, online Keep in a corner)"
@@ -5049,34 +5074,44 @@
      "hash": "96e59fa",
      "date": "2026-12-03",
      "subject": "Merge fix/small-rules (Open Closed Path, Crossbow vs coalition, Rest text, Keep in a corner)"
-    },
-    {
-     "hash": "b3c2f05",
-     "date": "2026-12-03",
-     "subject": "Small rules fixes: Open Closed Path (M.4.3), crossbow vs coalition, Rest text, quick-setup Keep in a corner (M38)"
-    },
-    {
-     "hash": "bbd04ad",
-     "date": "2026-12-03",
-     "subject": "Merge fix/missing-rules (M16 Frog Enclave Defense, Vagabond Moving with Ally)"
-    },
-    {
-     "hash": "0d5507f",
-     "date": "2026-12-03",
-     "subject": "Enclave Defense (16.2.2.Ia) and Moving with Ally (9.2.9.II.b)"
-    },
-    {
-     "hash": "dd86936",
-     "date": "2026-12-03",
-     "subject": "Merge fix/hireling-rule-coalition (M13 hirelings count for rule, M41 coalition partners are not enemies)"
-    },
-    {
-     "hash": "e58d5dc",
-     "date": "2026-12-03",
-     "subject": "Hirelings count for rule (H.3.1); coalition partners are not enemies (9.2.8, G.8)"
     }
    ],
    "last24": [
+    {
+     "hash": "7048662",
+     "time": "2026-12-04T00:09:45+01:00",
+     "subject": "Merge fix/expansion-labels (EXPANSIONS registry + expansionOf, every element labelled, guard test)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "877e3a5",
+     "time": "2026-12-04T00:09:27+01:00",
+     "subject": "Expansion labels: one EXPANSIONS registry, exp:<id> on every element",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "7313265",
+     "time": "2026-12-04T00:03:30+01:00",
+     "subject": "Merge fix/hireling-control (Law H.1 hireling control die and markers)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "e88e6ee",
+     "time": "2026-12-04T00:03:30+01:00",
+     "subject": "hireling control die: faces from the official digital game's sprites (1g+1r, 2g+1r, 2g+2r), even split pending the physical die",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "2814741",
+     "time": "2026-12-04T00:00:37+01:00",
+     "subject": "Hireling control by the Law (H.1, M22): supply, 4/8/12 markers, control die, hand-over",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "1b690e9",
      "time": "2026-12-03T23:58:50+01:00",
@@ -5461,44 +5496,9 @@
      "subject": "collegiumalfaromancy HUD: track slots spread, bonus chip inside the raise slot, dimmed until full",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "0c713f2",
-     "time": "2026-12-03T13:32:05+01:00",
-     "subject": "Merge fix-hud-caninecommonwealth (centring, badge, pieces fill, hint plate)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "67f2038",
-     "time": "2026-12-03T13:31:55+01:00",
-     "subject": "caninecommonwealth HUD: passes test-hud-overflow + slot shapes",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "bce58a7",
-     "time": "2026-12-03T13:30:11+01:00",
-     "subject": "Merge fix-hud-cirque (Accolades faces stay in their column)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "d8f4f5e",
-     "time": "2026-12-03T13:30:05+01:00",
-     "subject": "cirque HUD: Accolade faces wrap two to a row inside their column (passes test-hud-overflow + slot shapes)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "99bb46c",
-     "time": "2026-12-03T13:27:51+01:00",
-     "subject": "Merge fix-hud-bristling (track rewards, FAN badge, hand title, phone hint)",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 85
+   "last24Count": 90
   },
   "trust": {
    "tests": {
