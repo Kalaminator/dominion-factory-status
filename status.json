@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T19:30:36.417Z",
+ "generatedAt": "2026-12-03T19:40:36.412Z",
  "stages": [
   {
    "id": "reader",
@@ -4830,8 +4830,8 @@
  "overview": {
   "release": {
    "live": "dominion-v262",
-   "main": "dominion-v263",
-   "commitsSinceLive": 2732
+   "main": "dominion-v264",
+   "commitsSinceLive": 2735
   },
   "branches": {
    "list": [
@@ -4905,7 +4905,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T19:30:36.000Z",
+    "lastRun": "2026-12-03T19:40:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4916,8 +4916,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T19:05:36.000Z",
-    "nextRun": "2026-12-03T19:35:00.000Z",
+    "lastRun": "2026-12-03T19:35:00.000Z",
+    "nextRun": "2026-12-03T20:05:00.000Z",
     "lastNote": null
    },
    {
@@ -5021,10 +5021,25 @@
     },
     {
      "date": "2026-12-03",
-     "commits": 63
+     "commits": 66
     }
    ],
    "latest": [
+    {
+     "hash": "e61fd5e",
+     "date": "2026-12-03",
+     "subject": "sw: SW_VERSION v264 (night-test fixes: 23 fan HUD themes, repainted Pieces panels, 3D board fold gaps)"
+    },
+    {
+     "hash": "1eccb30",
+     "date": "2026-12-03",
+     "subject": "Merge fix-hud-last2 (angry_riverfolk + raggoon hand title fits)"
+    },
+    {
+     "hash": "2e34c53",
+     "date": "2026-12-03",
+     "subject": "raggoon + angry_riverfolk HUD: house 20px Hand title fits the narrow hand column"
+    },
     {
      "hash": "fc7bbd7",
      "date": "2026-12-03",
@@ -5059,24 +5074,30 @@
      "hash": "b760012",
      "date": "2026-12-03",
      "subject": "drop stale overflow handoff note (all listed factions fixed)"
-    },
-    {
-     "hash": "1fc99a5",
-     "date": "2026-12-03",
-     "subject": "Merge fix-hud-skunkpany (panel repainted without sockets)"
-    },
-    {
-     "hash": "4844f26",
-     "date": "2026-12-03",
-     "subject": "skunkpany HUD: passes test-hud-overflow + slot shapes"
-    },
-    {
-     "hash": "e8ef453",
-     "date": "2026-12-03",
-     "subject": "Merge fix-hud-arachnidassoc (panel repainted without sockets)"
     }
    ],
    "last24": [
+    {
+     "hash": "e61fd5e",
+     "time": "2026-12-03T20:38:47+01:00",
+     "subject": "sw: SW_VERSION v264 (night-test fixes: 23 fan HUD themes, repainted Pieces panels, 3D board fold gaps)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "1eccb30",
+     "time": "2026-12-03T20:37:11+01:00",
+     "subject": "Merge fix-hud-last2 (angry_riverfolk + raggoon hand title fits)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "2e34c53",
+     "time": "2026-12-03T20:37:01+01:00",
+     "subject": "raggoon + angry_riverfolk HUD: house 20px Hand title fits the narrow hand column",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "fc7bbd7",
      "time": "2026-12-03T18:36:35+01:00",
@@ -5475,30 +5496,9 @@
      "subject": "Merge fix-hud-overflow (shared HUD overflow fixes)",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "552a09f",
-     "time": "2026-12-03T12:49:49+01:00",
-     "subject": "HUD slot shapes: round token sockets (tinker, arachnid, host), square grizzly villages, Marquistadors Ship its own token track, Pirates II l",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "4b54fc3",
-     "time": "2026-12-03T12:48:09+01:00",
-     "subject": "HUD themes: small overflow fixes (shrewd emoji, bonepatrol/crumblingcourt names, nine-sliced plates) + handoff",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "53ae9e9",
-     "time": "2026-12-03T12:45:19+01:00",
-     "subject": "HUD: shared fixes for test-hud-overflow (state card, house fonts, crafted size, scoreboard)",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 67
+   "last24Count": 70
   },
   "trust": {
    "tests": {
