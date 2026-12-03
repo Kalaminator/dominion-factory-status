@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T12:20:00.556Z",
+ "generatedAt": "2026-12-03T12:30:01.102Z",
  "stages": [
   {
    "id": "reader",
@@ -4831,7 +4831,7 @@
   "release": {
    "live": "dominion-v262",
    "main": "dominion-v263",
-   "commitsSinceLive": 2685
+   "commitsSinceLive": 2691
   },
   "branches": {
    "list": [
@@ -4905,7 +4905,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T12:20:00.000Z",
+    "lastRun": "2026-12-03T12:30:00.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5021,10 +5021,40 @@
     },
     {
      "date": "2026-12-03",
-     "commits": 16
+     "commits": 22
     }
    ],
    "latest": [
+    {
+     "hash": "99bb46c",
+     "date": "2026-12-03",
+     "subject": "Merge fix-hud-bristling (track rewards, FAN badge, hand title, phone hint)"
+    },
+    {
+     "hash": "f67d965",
+     "date": "2026-12-03",
+     "subject": "bristling HUD: passes test-hud-overflow + slot shapes"
+    },
+    {
+     "hash": "82cc46f",
+     "date": "2026-12-03",
+     "subject": "Merge fix-hud-camarilla (Synodes reward emoji 12px)"
+    },
+    {
+     "hash": "ae405d1",
+     "date": "2026-12-03",
+     "subject": "camarilla HUD: Synodes reward emoji 12px at every size, wrapped in the slot (passes test-hud-overflow + slot shapes)"
+    },
+    {
+     "hash": "fecb859",
+     "date": "2026-12-03",
+     "subject": "bristling HUD: Crafted Items line inside its box at every size, name clear of the tab ends; handoff"
+    },
+    {
+     "hash": "d67338a",
+     "date": "2026-12-03",
+     "subject": "bristling HUD: Turret chips inside their sockets, columns spread, unbuilt chips struck; name pair centred; ghost rows one line; tablet plate"
+    },
     {
      "hash": "d3da239",
      "date": "2026-12-03",
@@ -5044,39 +5074,51 @@
      "hash": "4df9dad",
      "date": "2026-12-03",
      "subject": "arachnid HUD: track rows centred in the repainted Pieces well at 1080 (40px cells), rows clear of the rim below it"
-    },
-    {
-     "hash": "fb891c8",
-     "date": "2026-12-03",
-     "subject": "arachnid HUD: passes test-hud-overflow + slot shapes"
-    },
-    {
-     "hash": "1a9176d",
-     "date": "2026-12-03",
-     "subject": "Merge fix-hud-pirates2 (round Buried Loot sockets repainted)"
-    },
-    {
-     "hash": "d107d20",
-     "date": "2026-12-03",
-     "subject": "pirates2 HUD: Buried Loot spaces repainted round in the Pieces panel plate (gen-art repaint, token = circle)"
-    },
-    {
-     "hash": "3b58b9a",
-     "date": "2026-12-03",
-     "subject": "test-hud-overflow: factions the factory has not started (not started, parked) only warn in the full sweep"
-    },
-    {
-     "hash": "27e03cf",
-     "date": "2026-12-03",
-     "subject": "Merge fix-slot-shapes (round token sockets, marquistadors Ship track, pirates2 loot icon)"
-    },
-    {
-     "hash": "a7a962c",
-     "date": "2026-12-03",
-     "subject": "Merge fix-hud-overflow (shared HUD overflow fixes)"
     }
    ],
    "last24": [
+    {
+     "hash": "99bb46c",
+     "time": "2026-12-03T13:27:51+01:00",
+     "subject": "Merge fix-hud-bristling (track rewards, FAN badge, hand title, phone hint)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "f67d965",
+     "time": "2026-12-03T13:27:43+01:00",
+     "subject": "bristling HUD: passes test-hud-overflow + slot shapes",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "82cc46f",
+     "time": "2026-12-03T13:22:27+01:00",
+     "subject": "Merge fix-hud-camarilla (Synodes reward emoji 12px)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "ae405d1",
+     "time": "2026-12-03T13:22:19+01:00",
+     "subject": "camarilla HUD: Synodes reward emoji 12px at every size, wrapped in the slot (passes test-hud-overflow + slot shapes)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "fecb859",
+     "time": "2026-12-03T13:22:02+01:00",
+     "subject": "bristling HUD: Crafted Items line inside its box at every size, name clear of the tab ends; handoff",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "d67338a",
+     "time": "2026-12-03T13:20:25+01:00",
+     "subject": "bristling HUD: Turret chips inside their sockets, columns spread, unbuilt chips struck; name pair centred; ghost rows one line; tablet plate",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "d3da239",
      "time": "2026-12-03T13:20:00+01:00",
@@ -5232,7 +5274,7 @@
      "branch": "patrol"
     }
    ],
-   "last24Count": 22
+   "last24Count": 28
   },
   "trust": {
    "tests": {
@@ -6056,7 +6098,7 @@
    },
    "calls": {
     "today": 2,
-    "last7": 439,
+    "last7": 436,
     "perFaction": {
      "lupine_pact": 24,
      "dragon_cult": 5,
