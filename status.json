@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T11:10:36.409Z",
+ "generatedAt": "2026-12-03T11:20:36.428Z",
  "stages": [
   {
    "id": "reader",
@@ -4640,6 +4640,12 @@
   ],
   "commits": [
    {
+    "hash": "c6e04cc",
+    "date": "2026-12-03",
+    "subject": "patrol(pirates2): Loot track emoji at least 12px",
+    "agent": "patrol"
+   },
+   {
     "hash": "554cbaa",
     "date": "2026-12-03",
     "subject": "patrol(blackpaw): keep phase ghost band at its painted width at tablet",
@@ -4831,7 +4837,7 @@
    "list": [
     {
      "name": "patrol",
-     "ahead": 21,
+     "ahead": 22,
      "date": "2026-12-03"
     },
     {
@@ -4899,7 +4905,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T11:10:36.000Z",
+    "lastRun": "2026-12-03T11:20:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4921,8 +4927,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T07:17:36.000Z",
-    "nextRun": "2026-12-03T11:17:00.000Z",
+    "lastRun": "2026-12-03T11:17:36.000Z",
+    "nextRun": "2026-12-03T15:17:00.000Z",
     "lastNote": null
    },
    {
@@ -5072,6 +5078,13 @@
    ],
    "last24": [
     {
+     "hash": "c6e04cc",
+     "time": "2026-12-03T12:18:42+01:00",
+     "subject": "patrol(pirates2): Loot track emoji at least 12px",
+     "agent": "patrol",
+     "branch": "patrol"
+    },
+    {
      "hash": "554cbaa",
      "time": "2026-12-03T08:19:15+01:00",
      "subject": "patrol(blackpaw): keep phase ghost band at its painted width at tablet",
@@ -5121,7 +5134,7 @@
      "branch": "patrol"
     }
    ],
-   "last24Count": 7
+   "last24Count": 8
   },
   "trust": {
    "tests": {
@@ -25351,6 +25364,16 @@
   "helpers": {
    "runs": [
     {
+     "time": "2026-12-03T11:18:45.370Z",
+     "agent": "patrol",
+     "issues": [],
+     "elements": [],
+     "fresh": 68551,
+     "total": 880045,
+     "costUsd": 0.37213539999999995,
+     "durationMs": 66591
+    },
+    {
      "time": "2026-12-03T07:19:18.674Z",
      "agent": "patrol",
      "issues": [],
@@ -25996,16 +26019,6 @@
      "total": 327428,
      "costUsd": 0.5127666,
      "durationMs": 34679
-    },
-    {
-     "time": "2026-11-24T11:17:23.464Z",
-     "agent": "patrol",
-     "issues": [],
-     "elements": [],
-     "fresh": 0,
-     "total": 0,
-     "costUsd": 0,
-     "durationMs": 489
     }
    ],
    "perDay": [
@@ -26066,8 +26079,8 @@
     },
     {
      "day": "2026-12-03",
-     "fresh": 64602,
-     "total": 711004
+     "fresh": 133153,
+     "total": 1591049
     }
    ],
    "byElement": {
@@ -26156,8 +26169,8 @@
      "runs": 3
     }
    },
-   "fresh": 3062539,
-   "total": 68952687
+   "fresh": 3131090,
+   "total": 69832732
   },
   "check": {
    "wf_f80ad8f3-b88": {
