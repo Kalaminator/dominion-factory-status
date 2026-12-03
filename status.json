@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T19:40:36.412Z",
+ "generatedAt": "2026-12-03T19:50:36.411Z",
  "stages": [
   {
    "id": "reader",
@@ -4829,9 +4829,9 @@
  },
  "overview": {
   "release": {
-   "live": "dominion-v262",
+   "live": "dominion-v264",
    "main": "dominion-v264",
-   "commitsSinceLive": 2735
+   "commitsSinceLive": 1
   },
   "branches": {
    "list": [
@@ -4905,7 +4905,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T19:40:36.000Z",
+    "lastRun": "2026-12-03T19:50:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5021,10 +5021,15 @@
     },
     {
      "date": "2026-12-03",
-     "commits": 66
+     "commits": 67
     }
    ],
    "latest": [
+    {
+     "hash": "726a11f",
+     "date": "2026-12-03",
+     "subject": "package.json: deploy runs firebase through npx (the global firebase CLI is not installed; the Hetzner step ran, the Firebase step failed wit"
+    },
     {
      "hash": "e61fd5e",
      "date": "2026-12-03",
@@ -5069,14 +5074,16 @@
      "hash": "43fbcee",
      "date": "2026-12-03",
      "subject": "board3d fill: hide page chrome, pin quality, fold the sea surface, exact hole source"
-    },
-    {
-     "hash": "b760012",
-     "date": "2026-12-03",
-     "subject": "drop stale overflow handoff note (all listed factions fixed)"
     }
    ],
    "last24": [
+    {
+     "hash": "726a11f",
+     "time": "2026-12-03T20:41:43+01:00",
+     "subject": "package.json: deploy runs firebase through npx (the global firebase CLI is not installed; the Hetzner step ran, the Firebase step failed wit",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "e61fd5e",
      "time": "2026-12-03T20:38:47+01:00",
@@ -5489,16 +5496,9 @@
      "subject": "Merge fix-slot-shapes (round token sockets, marquistadors Ship track, pirates2 loot icon)",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "a7a962c",
-     "time": "2026-12-03T12:50:48+01:00",
-     "subject": "Merge fix-hud-overflow (shared HUD overflow fixes)",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 70
+   "last24Count": 71
   },
   "trust": {
    "tests": {
