@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T12:30:01.102Z",
+ "generatedAt": "2026-12-03T12:40:02.995Z",
  "stages": [
   {
    "id": "reader",
@@ -4831,10 +4831,15 @@
   "release": {
    "live": "dominion-v262",
    "main": "dominion-v263",
-   "commitsSinceLive": 2691
+   "commitsSinceLive": 2698
   },
   "branches": {
    "list": [
+    {
+     "name": "fix-hud-collegiumalfaromancy",
+     "ahead": 2,
+     "date": "2026-12-03"
+    },
     {
      "name": "patrol",
      "ahead": 22,
@@ -4905,7 +4910,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T12:30:00.000Z",
+    "lastRun": "2026-12-03T12:40:02.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4916,8 +4921,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T12:05:03.000Z",
-    "nextRun": "2026-12-03T12:35:00.000Z",
+    "lastRun": "2026-12-03T12:35:01.000Z",
+    "nextRun": "2026-12-03T13:05:00.000Z",
     "lastNote": null
    },
    {
@@ -5021,10 +5026,45 @@
     },
     {
      "date": "2026-12-03",
-     "commits": 22
+     "commits": 29
     }
    ],
    "latest": [
+    {
+     "hash": "ebc1716",
+     "date": "2026-12-03",
+     "subject": "Merge fix-hud-croakers (overflow + slots pass)"
+    },
+    {
+     "hash": "9e9d978",
+     "date": "2026-12-03",
+     "subject": "croakers HUD: 768-high abilities strip keeps a name and the fold button above the frame band; passes test-hud-overflow + slot shapes"
+    },
+    {
+     "hash": "880fefb",
+     "date": "2026-12-03",
+     "subject": "croakers HUD: overflow pass (titles off the rim and centred, crafted plate, track spread, badges, ghost row, tablet/phone plates)"
+    },
+    {
+     "hash": "0c713f2",
+     "date": "2026-12-03",
+     "subject": "Merge fix-hud-caninecommonwealth (centring, badge, pieces fill, hint plate)"
+    },
+    {
+     "hash": "67f2038",
+     "date": "2026-12-03",
+     "subject": "caninecommonwealth HUD: passes test-hud-overflow + slot shapes"
+    },
+    {
+     "hash": "bce58a7",
+     "date": "2026-12-03",
+     "subject": "Merge fix-hud-cirque (Accolades faces stay in their column)"
+    },
+    {
+     "hash": "d8f4f5e",
+     "date": "2026-12-03",
+     "subject": "cirque HUD: Accolade faces wrap two to a row inside their column (passes test-hud-overflow + slot shapes)"
+    },
     {
      "hash": "99bb46c",
      "date": "2026-12-03",
@@ -5039,44 +5079,58 @@
      "hash": "82cc46f",
      "date": "2026-12-03",
      "subject": "Merge fix-hud-camarilla (Synodes reward emoji 12px)"
-    },
-    {
-     "hash": "ae405d1",
-     "date": "2026-12-03",
-     "subject": "camarilla HUD: Synodes reward emoji 12px at every size, wrapped in the slot (passes test-hud-overflow + slot shapes)"
-    },
-    {
-     "hash": "fecb859",
-     "date": "2026-12-03",
-     "subject": "bristling HUD: Crafted Items line inside its box at every size, name clear of the tab ends; handoff"
-    },
-    {
-     "hash": "d67338a",
-     "date": "2026-12-03",
-     "subject": "bristling HUD: Turret chips inside their sockets, columns spread, unbuilt chips struck; name pair centred; ghost rows one line; tablet plate"
-    },
-    {
-     "hash": "d3da239",
-     "date": "2026-12-03",
-     "subject": "drop arachnid handoff note"
-    },
-    {
-     "hash": "16732eb",
-     "date": "2026-12-03",
-     "subject": "Merge fix-hud-arachnid (overflow + slot shapes pass, sockets repainted)"
-    },
-    {
-     "hash": "0244ae3",
-     "date": "2026-12-03",
-     "subject": "arachnid HUD: handoff (check-look leftovers)"
-    },
-    {
-     "hash": "4df9dad",
-     "date": "2026-12-03",
-     "subject": "arachnid HUD: track rows centred in the repainted Pieces well at 1080 (40px cells), rows clear of the rim below it"
     }
    ],
    "last24": [
+    {
+     "hash": "ebc1716",
+     "time": "2026-12-03T13:40:05+01:00",
+     "subject": "Merge fix-hud-croakers (overflow + slots pass)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "9e9d978",
+     "time": "2026-12-03T13:39:56+01:00",
+     "subject": "croakers HUD: 768-high abilities strip keeps a name and the fold button above the frame band; passes test-hud-overflow + slot shapes",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "880fefb",
+     "time": "2026-12-03T13:37:34+01:00",
+     "subject": "croakers HUD: overflow pass (titles off the rim and centred, crafted plate, track spread, badges, ghost row, tablet/phone plates)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "0c713f2",
+     "time": "2026-12-03T13:32:05+01:00",
+     "subject": "Merge fix-hud-caninecommonwealth (centring, badge, pieces fill, hint plate)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "67f2038",
+     "time": "2026-12-03T13:31:55+01:00",
+     "subject": "caninecommonwealth HUD: passes test-hud-overflow + slot shapes",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "bce58a7",
+     "time": "2026-12-03T13:30:11+01:00",
+     "subject": "Merge fix-hud-cirque (Accolades faces stay in their column)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "d8f4f5e",
+     "time": "2026-12-03T13:30:05+01:00",
+     "subject": "cirque HUD: Accolade faces wrap two to a row inside their column (passes test-hud-overflow + slot shapes)",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "99bb46c",
      "time": "2026-12-03T13:27:51+01:00",
@@ -5274,7 +5328,7 @@
      "branch": "patrol"
     }
    ],
-   "last24Count": 28
+   "last24Count": 35
   },
   "trust": {
    "tests": {
