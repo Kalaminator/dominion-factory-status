@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T12:40:02.995Z",
+ "generatedAt": "2026-12-03T12:50:14.331Z",
  "stages": [
   {
    "id": "reader",
@@ -4831,15 +4831,10 @@
   "release": {
    "live": "dominion-v262",
    "main": "dominion-v263",
-   "commitsSinceLive": 2698
+   "commitsSinceLive": 2707
   },
   "branches": {
    "list": [
-    {
-     "name": "fix-hud-collegiumalfaromancy",
-     "ahead": 2,
-     "date": "2026-12-03"
-    },
     {
      "name": "patrol",
      "ahead": 22,
@@ -4910,7 +4905,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T12:40:02.000Z",
+    "lastRun": "2026-12-03T12:50:14.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5026,10 +5021,45 @@
     },
     {
      "date": "2026-12-03",
-     "commits": 29
+     "commits": 38
     }
    ],
    "latest": [
+    {
+     "hash": "36554fe",
+     "date": "2026-12-03",
+     "subject": "Merge fix-hud-order_of_the_scale (overflow + slots pass)"
+    },
+    {
+     "hash": "cc8398d",
+     "date": "2026-12-03",
+     "subject": "order_of_the_scale HUD: passes test-hud-overflow + slot shapes (name and hand title centred, temple socket ghosted, bonus chips dimmed until"
+    },
+    {
+     "hash": "a028ede",
+     "date": "2026-12-03",
+     "subject": "Merge fix-hud-orderforest (overflow + slots pass)"
+    },
+    {
+     "hash": "adf48a7",
+     "date": "2026-12-03",
+     "subject": "orderforest HUD: overflow pass (name + icon centred below the rim, hand title centred, Undo centred with the off mark pinned, filled Abbeys/"
+    },
+    {
+     "hash": "e9044ef",
+     "date": "2026-12-03",
+     "subject": "Merge fix-hud-collegiumalfaromancy (overflow + slots pass)"
+    },
+    {
+     "hash": "34285cc",
+     "date": "2026-12-03",
+     "subject": "collegiumalfaromancy HUD: passes test-hud-overflow (FAN badge sized and clear of the name, Undo label clear of its arrow)"
+    },
+    {
+     "hash": "87eb8ef",
+     "date": "2026-12-03",
+     "subject": "collegiumalfaromancy HUD: Undo arrow pinned left, crafted line inside its box, phone bonus chip column + hint row"
+    },
     {
      "hash": "ebc1716",
      "date": "2026-12-03",
@@ -5041,47 +5071,61 @@
      "subject": "croakers HUD: 768-high abilities strip keeps a name and the fold button above the frame band; passes test-hud-overflow + slot shapes"
     },
     {
-     "hash": "880fefb",
+     "hash": "204aa3a",
      "date": "2026-12-03",
-     "subject": "croakers HUD: overflow pass (titles off the rim and centred, crafted plate, track spread, badges, ghost row, tablet/phone plates)"
-    },
-    {
-     "hash": "0c713f2",
-     "date": "2026-12-03",
-     "subject": "Merge fix-hud-caninecommonwealth (centring, badge, pieces fill, hint plate)"
-    },
-    {
-     "hash": "67f2038",
-     "date": "2026-12-03",
-     "subject": "caninecommonwealth HUD: passes test-hud-overflow + slot shapes"
-    },
-    {
-     "hash": "bce58a7",
-     "date": "2026-12-03",
-     "subject": "Merge fix-hud-cirque (Accolades faces stay in their column)"
-    },
-    {
-     "hash": "d8f4f5e",
-     "date": "2026-12-03",
-     "subject": "cirque HUD: Accolade faces wrap two to a row inside their column (passes test-hud-overflow + slot shapes)"
-    },
-    {
-     "hash": "99bb46c",
-     "date": "2026-12-03",
-     "subject": "Merge fix-hud-bristling (track rewards, FAN badge, hand title, phone hint)"
-    },
-    {
-     "hash": "f67d965",
-     "date": "2026-12-03",
-     "subject": "bristling HUD: passes test-hud-overflow + slot shapes"
-    },
-    {
-     "hash": "82cc46f",
-     "date": "2026-12-03",
-     "subject": "Merge fix-hud-camarilla (Synodes reward emoji 12px)"
+     "subject": "collegiumalfaromancy HUD: FAN badge on the tab rim, name pair centred, hand title centred, abilities tab and wide bars as 9-slices, laptop a"
     }
    ],
    "last24": [
+    {
+     "hash": "36554fe",
+     "time": "2026-12-03T13:50:04+01:00",
+     "subject": "Merge fix-hud-order_of_the_scale (overflow + slots pass)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "cc8398d",
+     "time": "2026-12-03T13:49:56+01:00",
+     "subject": "order_of_the_scale HUD: passes test-hud-overflow + slot shapes (name and hand title centred, temple socket ghosted, bonus chips dimmed until",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "a028ede",
+     "time": "2026-12-03T13:48:22+01:00",
+     "subject": "Merge fix-hud-orderforest (overflow + slots pass)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "adf48a7",
+     "time": "2026-12-03T13:48:14+01:00",
+     "subject": "orderforest HUD: overflow pass (name + icon centred below the rim, hand title centred, Undo centred with the off mark pinned, filled Abbeys/",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "e9044ef",
+     "time": "2026-12-03T13:44:31+01:00",
+     "subject": "Merge fix-hud-collegiumalfaromancy (overflow + slots pass)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "34285cc",
+     "time": "2026-12-03T13:43:19+01:00",
+     "subject": "collegiumalfaromancy HUD: passes test-hud-overflow (FAN badge sized and clear of the name, Undo label clear of its arrow)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "87eb8ef",
+     "time": "2026-12-03T13:40:34+01:00",
+     "subject": "collegiumalfaromancy HUD: Undo arrow pinned left, crafted line inside its box, phone bonus chip column + hint row",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "ebc1716",
      "time": "2026-12-03T13:40:05+01:00",
@@ -5097,9 +5141,23 @@
      "branch": "main"
     },
     {
+     "hash": "204aa3a",
+     "time": "2026-12-03T13:38:38+01:00",
+     "subject": "collegiumalfaromancy HUD: FAN badge on the tab rim, name pair centred, hand title centred, abilities tab and wide bars as 9-slices, laptop a",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
      "hash": "880fefb",
      "time": "2026-12-03T13:37:34+01:00",
      "subject": "croakers HUD: overflow pass (titles off the rim and centred, crafted plate, track spread, badges, ghost row, tablet/phone plates)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "05bad93",
+     "time": "2026-12-03T13:33:15+01:00",
+     "subject": "collegiumalfaromancy HUD: track slots spread, bonus chip inside the raise slot, dimmed until full",
      "agent": "lead",
      "branch": "main"
     },
@@ -5328,7 +5386,7 @@
      "branch": "patrol"
     }
    ],
-   "last24Count": 35
+   "last24Count": 44
   },
   "trust": {
    "tests": {
