@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T12:10:00.837Z",
+ "generatedAt": "2026-12-03T12:20:00.556Z",
  "stages": [
   {
    "id": "reader",
@@ -4831,15 +4831,10 @@
   "release": {
    "live": "dominion-v262",
    "main": "dominion-v263",
-   "commitsSinceLive": 2680
+   "commitsSinceLive": 2685
   },
   "branches": {
    "list": [
-    {
-     "name": "fix-hud-arachnid",
-     "ahead": 2,
-     "date": "2026-12-03"
-    },
     {
      "name": "patrol",
      "ahead": 22,
@@ -4910,7 +4905,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T12:10:00.000Z",
+    "lastRun": "2026-12-03T12:20:00.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5026,10 +5021,35 @@
     },
     {
      "date": "2026-12-03",
-     "commits": 11
+     "commits": 16
     }
    ],
    "latest": [
+    {
+     "hash": "d3da239",
+     "date": "2026-12-03",
+     "subject": "drop arachnid handoff note"
+    },
+    {
+     "hash": "16732eb",
+     "date": "2026-12-03",
+     "subject": "Merge fix-hud-arachnid (overflow + slot shapes pass, sockets repainted)"
+    },
+    {
+     "hash": "0244ae3",
+     "date": "2026-12-03",
+     "subject": "arachnid HUD: handoff (check-look leftovers)"
+    },
+    {
+     "hash": "4df9dad",
+     "date": "2026-12-03",
+     "subject": "arachnid HUD: track rows centred in the repainted Pieces well at 1080 (40px cells), rows clear of the rim below it"
+    },
+    {
+     "hash": "fb891c8",
+     "date": "2026-12-03",
+     "subject": "arachnid HUD: passes test-hud-overflow + slot shapes"
+    },
     {
      "hash": "1a9176d",
      "date": "2026-12-03",
@@ -5054,34 +5074,44 @@
      "hash": "a7a962c",
      "date": "2026-12-03",
      "subject": "Merge fix-hud-overflow (shared HUD overflow fixes)"
-    },
-    {
-     "hash": "552a09f",
-     "date": "2026-12-03",
-     "subject": "HUD slot shapes: round token sockets (tinker, arachnid, host), square grizzly villages, Marquistadors Ship its own token track, Pirates II l"
-    },
-    {
-     "hash": "4b54fc3",
-     "date": "2026-12-03",
-     "subject": "HUD themes: small overflow fixes (shrewd emoji, bonepatrol/crumblingcourt names, nine-sliced plates) + handoff"
-    },
-    {
-     "hash": "53ae9e9",
-     "date": "2026-12-03",
-     "subject": "HUD: shared fixes for test-hud-overflow (state card, house fonts, crafted size, scoreboard)"
-    },
-    {
-     "hash": "3c5b5c1",
-     "date": "2026-12-03",
-     "subject": "tests: fix 3 night-test failures"
-    },
-    {
-     "hash": "dbc2507",
-     "date": "2026-12-03",
-     "subject": "sw: SW_VERSION v263 (45 fan-rules factory merges since v262)"
     }
    ],
    "last24": [
+    {
+     "hash": "d3da239",
+     "time": "2026-12-03T13:20:00+01:00",
+     "subject": "drop arachnid handoff note",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "16732eb",
+     "time": "2026-12-03T13:20:00+01:00",
+     "subject": "Merge fix-hud-arachnid (overflow + slot shapes pass, sockets repainted)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "0244ae3",
+     "time": "2026-12-03T13:19:48+01:00",
+     "subject": "arachnid HUD: handoff (check-look leftovers)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "4df9dad",
+     "time": "2026-12-03T13:09:41+01:00",
+     "subject": "arachnid HUD: track rows centred in the repainted Pieces well at 1080 (40px cells), rows clear of the rim below it",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "fb891c8",
+     "time": "2026-12-03T13:06:46+01:00",
+     "subject": "arachnid HUD: passes test-hud-overflow + slot shapes",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "1a9176d",
      "time": "2026-12-03T13:06:06+01:00",
@@ -5202,7 +5232,7 @@
      "branch": "patrol"
     }
    ],
-   "last24Count": 17
+   "last24Count": 22
   },
   "trust": {
    "tests": {
@@ -6026,7 +6056,7 @@
    },
    "calls": {
     "today": 2,
-    "last7": 442,
+    "last7": 439,
     "perFaction": {
      "lupine_pact": 24,
      "dragon_cult": 5,
