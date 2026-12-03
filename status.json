@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T14:50:36.412Z",
+ "generatedAt": "2026-12-03T15:00:36.415Z",
  "stages": [
   {
    "id": "reader",
@@ -4831,15 +4831,10 @@
   "release": {
    "live": "dominion-v262",
    "main": "dominion-v263",
-   "commitsSinceLive": 2728
+   "commitsSinceLive": 2731
   },
   "branches": {
    "list": [
-    {
-     "name": "fix-board3d-fill",
-     "ahead": 2,
-     "date": "2026-12-03"
-    },
     {
      "name": "patrol",
      "ahead": 22,
@@ -4910,7 +4905,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T14:50:36.000Z",
+    "lastRun": "2026-12-03T15:00:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5026,10 +5021,15 @@
     },
     {
      "date": "2026-12-03",
-     "commits": 59
+     "commits": 62
     }
    ],
    "latest": [
+    {
+     "hash": "c61b03a",
+     "date": "2026-12-03",
+     "subject": "Merge fix-board3d-fill (test hides overlays, sea + object fold gaps fixed, 1 h limit)"
+    },
     {
      "hash": "4fc5bd9",
      "date": "2026-12-03",
@@ -5039,6 +5039,16 @@
      "hash": "fad175c",
      "date": "2026-12-03",
      "subject": "tinker HUD: Pieces plate repainted with its gears, toolbelt and magnifier back on the right edge (gen-art, current oak plate as target, old "
+    },
+    {
+     "hash": "84ad9a1",
+     "date": "2026-12-03",
+     "subject": "board3d: fold objects whose footprint reaches the bleed band; fill test gets 1 h in the sweep"
+    },
+    {
+     "hash": "43fbcee",
+     "date": "2026-12-03",
+     "subject": "board3d fill: hide page chrome, pin quality, fold the sea surface, exact hole source"
     },
     {
      "hash": "b760012",
@@ -5064,24 +5074,16 @@
      "hash": "c7c1f50",
      "date": "2026-12-03",
      "subject": "arachnidassoc HUD: passes test-hud-overflow + slot shapes"
-    },
-    {
-     "hash": "618489a",
-     "date": "2026-12-03",
-     "subject": "Merge fix-hud-marquistadors (Ship beside Outposts, panel fits)"
-    },
-    {
-     "hash": "66c5b76",
-     "date": "2026-12-03",
-     "subject": "marquistadors HUD: Ship track beside the Outposts in one grid row, so the Pieces panel fits at 4k/qhd/wide-desktop; passes test-hud-overflow"
-    },
-    {
-     "hash": "c68c039",
-     "date": "2026-12-03",
-     "subject": "Merge fix-hud-crumblingcourt (phone name centred)"
     }
    ],
    "last24": [
+    {
+     "hash": "c61b03a",
+     "time": "2026-12-03T15:50:59+01:00",
+     "subject": "Merge fix-board3d-fill (test hides overlays, sea + object fold gaps fixed, 1 h limit)",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "4fc5bd9",
      "time": "2026-12-03T15:14:05+01:00",
@@ -5093,6 +5095,20 @@
      "hash": "fad175c",
      "time": "2026-12-03T15:13:56+01:00",
      "subject": "tinker HUD: Pieces plate repainted with its gears, toolbelt and magnifier back on the right edge (gen-art, current oak plate as target, old ",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "84ad9a1",
+     "time": "2026-12-03T15:09:11+01:00",
+     "subject": "board3d: fold objects whose footprint reaches the bleed band; fill test gets 1 h in the sweep",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "43fbcee",
+     "time": "2026-12-03T14:29:12+01:00",
+     "subject": "board3d fill: hide page chrome, pin quality, fold the sea surface, exact hole source",
      "agent": "lead",
      "branch": "main"
     },
@@ -5480,30 +5496,9 @@
      "subject": "tests: fix 3 night-test failures",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "c6e04cc",
-     "time": "2026-12-03T12:18:42+01:00",
-     "subject": "patrol(pirates2): Loot track emoji at least 12px",
-     "agent": "patrol",
-     "branch": "patrol"
-    },
-    {
-     "hash": "554cbaa",
-     "time": "2026-12-03T08:19:15+01:00",
-     "subject": "patrol(blackpaw): keep phase ghost band at its painted width at tablet",
-     "agent": "patrol",
-     "branch": "patrol"
-    },
-    {
-     "hash": "d006703",
-     "time": "2026-12-03T08:17:36+01:00",
-     "subject": "Merge branch 'main' into patrol",
-     "agent": "lead",
-     "branch": "patrol"
     }
    ],
-   "last24Count": 65
+   "last24Count": 68
   },
   "trust": {
    "tests": {
