@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T18:20:36.416Z",
+ "generatedAt": "2026-12-03T18:30:36.409Z",
  "stages": [
   {
    "id": "reader",
@@ -4905,7 +4905,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T18:20:36.000Z",
+    "lastRun": "2026-12-03T18:30:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -6322,7 +6322,7 @@
    },
    "calls": {
     "today": 7,
-    "last7": 411,
+    "last7": 409,
     "perFaction": {
      "lupine_pact": 24,
      "dragon_cult": 5,
