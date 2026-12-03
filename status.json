@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T11:40:36.412Z",
+ "generatedAt": "2026-12-03T11:50:03.529Z",
  "stages": [
   {
    "id": "reader",
@@ -4831,10 +4831,20 @@
   "release": {
    "live": "dominion-v262",
    "main": "dominion-v263",
-   "commitsSinceLive": 2671
+   "commitsSinceLive": 2672
   },
   "branches": {
    "list": [
+    {
+     "name": "fix-hud-overflow",
+     "ahead": 2,
+     "date": "2026-12-03"
+    },
+    {
+     "name": "fix-slot-shapes",
+     "ahead": 1,
+     "date": "2026-12-03"
+    },
     {
      "name": "patrol",
      "ahead": 22,
@@ -4905,7 +4915,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T11:40:36.000Z",
+    "lastRun": "2026-12-03T11:50:03.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5021,10 +5031,15 @@
     },
     {
      "date": "2026-12-03",
-     "commits": 2
+     "commits": 3
     }
    ],
    "latest": [
+    {
+     "hash": "3c5b5c1",
+     "date": "2026-12-03",
+     "subject": "tests: fix 3 night-test failures"
+    },
     {
      "hash": "dbc2507",
      "date": "2026-12-03",
@@ -5069,14 +5084,16 @@
      "hash": "a494d24",
      "date": "2026-11-30",
      "subject": "undergrowth_front art fix: Command Post rounded-square tile, Ration flat opaque token"
-    },
-    {
-     "hash": "60a9f37",
-     "date": "2026-11-30",
-     "subject": "undergrowth_front art: ant warrior head, command post, warehouse, ration"
     }
    ],
    "last24": [
+    {
+     "hash": "3c5b5c1",
+     "time": "2026-12-03T12:40:52+01:00",
+     "subject": "tests: fix 3 night-test failures",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "c6e04cc",
      "time": "2026-12-03T12:18:42+01:00",
@@ -5134,7 +5151,7 @@
      "branch": "patrol"
     }
    ],
-   "last24Count": 8
+   "last24Count": 9
   },
   "trust": {
    "tests": {
@@ -5958,7 +5975,7 @@
    },
    "calls": {
     "today": 0,
-    "last7": 443,
+    "last7": 442,
     "perFaction": {
      "lupine_pact": 24,
      "dragon_cult": 5,
