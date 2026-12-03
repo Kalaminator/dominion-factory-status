@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T23:20:36.404Z",
+ "generatedAt": "2026-12-03T23:30:36.413Z",
  "stages": [
   {
    "id": "reader",
@@ -4831,7 +4831,7 @@
   "release": {
    "live": "dominion-v264",
    "main": "dominion-v264",
-   "commitsSinceLive": 22
+   "commitsSinceLive": 27
   },
   "branches": {
    "list": [
@@ -4905,7 +4905,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T23:20:36.000Z",
+    "lastRun": "2026-12-03T23:30:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5026,6 +5026,31 @@
    ],
    "latest": [
     {
+     "hash": "50af005",
+     "date": "2026-12-04",
+     "subject": "Merge fix/doomed-dark-deck (Cursed Card + Idol, Dark Dominance, Golden Knight, Action! booster, Frankendeck)"
+    },
+    {
+     "hash": "6ec069a",
+     "date": "2026-12-04",
+     "subject": "Merge fix/doomed-factions-small (WG 12 warriors, 5+ players, Favored removal, hand limit; WW 10; EE New Roost, caravans)"
+    },
+    {
+     "hash": "c1b4664",
+     "date": "2026-12-04",
+     "subject": "Handoff note for fix/doomed-dark-deck"
+    },
+    {
+     "hash": "c978861",
+     "date": "2026-12-04",
+     "subject": "Doomed Dark Deck: Cursed Card + Idol, Dark Dominance, Golden Knight, Action! booster count, Frankendeck recipe"
+    },
+    {
+     "hash": "539be28",
+     "date": "2026-12-04",
+     "subject": "Doomed gaps: WG 12 warriors, 5+ players, Insight for Favored, hand limit; WW 10 warriors; EE New Roost + caravans"
+    },
+    {
      "hash": "18d6e52",
      "date": "2026-12-04",
      "subject": "Merge fix/hireling-choices (H.1.1/H.1.3 human picks, H.2.1 When-Hired for 7 hirelings)"
@@ -5049,34 +5074,44 @@
      "hash": "7313265",
      "date": "2026-12-04",
      "subject": "Merge fix/hireling-control (Law H.1 hireling control die and markers)"
-    },
-    {
-     "hash": "e88e6ee",
-     "date": "2026-12-04",
-     "subject": "hireling control die: faces from the official digital game's sprites (1g+1r, 2g+1r, 2g+2r), even split pending the physical die"
-    },
-    {
-     "hash": "2814741",
-     "date": "2026-12-04",
-     "subject": "Hireling control by the Law (H.1, M22): supply, 4/8/12 markers, control die, hand-over"
-    },
-    {
-     "hash": "1b690e9",
-     "date": "2026-12-03",
-     "subject": "Merge fix/enclave-online-keep (Enclave Defense hit split choice, online Keep in a corner)"
-    },
-    {
-     "hash": "dcd257b",
-     "date": "2026-12-03",
-     "subject": "Vault: Doomed Expansion notes from the Law of Doom (factions, vagabonds, maps, decks, turnlings, scenarios) + gap report"
-    },
-    {
-     "hash": "d32c113",
-     "date": "2026-12-03",
-     "subject": "Enclave Defense mix choice (16.2.2.Ib) and online Keep in a corner (6.3.2)"
     }
    ],
    "last24": [
+    {
+     "hash": "50af005",
+     "time": "2026-12-04T00:26:47+01:00",
+     "subject": "Merge fix/doomed-dark-deck (Cursed Card + Idol, Dark Dominance, Golden Knight, Action! booster, Frankendeck)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "6ec069a",
+     "time": "2026-12-04T00:23:20+01:00",
+     "subject": "Merge fix/doomed-factions-small (WG 12 warriors, 5+ players, Favored removal, hand limit; WW 10; EE New Roost, caravans)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "c1b4664",
+     "time": "2026-12-04T00:23:20+01:00",
+     "subject": "Handoff note for fix/doomed-dark-deck",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "c978861",
+     "time": "2026-12-04T00:23:11+01:00",
+     "subject": "Doomed Dark Deck: Cursed Card + Idol, Dark Dominance, Golden Knight, Action! booster count, Frankendeck recipe",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "539be28",
+     "time": "2026-12-04T00:23:08+01:00",
+     "subject": "Doomed gaps: WG 12 warriors, 5+ players, Insight for Favored, hand limit; WW 10 warriors; EE New Roost + caravans",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "18d6e52",
      "time": "2026-12-04T00:13:01+01:00",
@@ -5461,44 +5496,9 @@
      "subject": "Merge fix-hud-collegiumalfaromancy (overflow + slots pass)",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "34285cc",
-     "time": "2026-12-03T13:43:19+01:00",
-     "subject": "collegiumalfaromancy HUD: passes test-hud-overflow (FAN badge sized and clear of the name, Undo label clear of its arrow)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "87eb8ef",
-     "time": "2026-12-03T13:40:34+01:00",
-     "subject": "collegiumalfaromancy HUD: Undo arrow pinned left, crafted line inside its box, phone bonus chip column + hint row",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "ebc1716",
-     "time": "2026-12-03T13:40:05+01:00",
-     "subject": "Merge fix-hud-croakers (overflow + slots pass)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "9e9d978",
-     "time": "2026-12-03T13:39:56+01:00",
-     "subject": "croakers HUD: 768-high abilities strip keeps a name and the fold button above the frame band; passes test-hud-overflow + slot shapes",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "204aa3a",
-     "time": "2026-12-03T13:38:38+01:00",
-     "subject": "collegiumalfaromancy HUD: FAN badge on the tab rim, name pair centred, hand title centred, abilities tab and wide bars as 9-slices, laptop a",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 91
+   "last24Count": 96
   },
   "trust": {
    "tests": {
@@ -6322,7 +6322,7 @@
    },
    "calls": {
     "today": 7,
-    "last7": 358,
+    "last7": 357,
     "perFaction": {
      "lupine_pact": 24,
      "dragon_cult": 5,
