@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T12:50:14.331Z",
+ "generatedAt": "2026-12-03T13:00:10.511Z",
  "stages": [
   {
    "id": "reader",
@@ -4831,7 +4831,7 @@
   "release": {
    "live": "dominion-v262",
    "main": "dominion-v263",
-   "commitsSinceLive": 2707
+   "commitsSinceLive": 2715
   },
   "branches": {
    "list": [
@@ -4905,7 +4905,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T12:50:14.000Z",
+    "lastRun": "2026-12-03T13:00:10.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5021,10 +5021,50 @@
     },
     {
      "date": "2026-12-03",
-     "commits": 38
+     "commits": 46
     }
    ],
    "latest": [
+    {
+     "hash": "20e9345",
+     "date": "2026-12-03",
+     "subject": "Merge fix-hud-farmlands (End plate shape on tablet, phone pill)"
+    },
+    {
+     "hash": "0f191e4",
+     "date": "2026-12-03",
+     "subject": "farmlands HUD: End keeps its board shape on tablet, offline pill 9-slice on phone; passes test-hud-overflow + slot shapes"
+    },
+    {
+     "hash": "568f689",
+     "date": "2026-12-03",
+     "subject": "Merge fix-hud-tinker (Pieces plate repainted, slots spread)"
+    },
+    {
+     "hash": "0dc3f8b",
+     "date": "2026-12-03",
+     "subject": "tinker HUD: passes test-hud-overflow + slot shapes (Pieces plate repainted as bare oak planks with gen-art, no painted sockets or toolbelt; "
+    },
+    {
+     "hash": "a71579d",
+     "date": "2026-12-03",
+     "subject": "Merge fix-hud-bumblebee (panel repainted without slots, track fill)"
+    },
+    {
+     "hash": "be496ab",
+     "date": "2026-12-03",
+     "subject": "bumblebee HUD: passes test-hud-overflow + slot shapes"
+    },
+    {
+     "hash": "41d6014",
+     "date": "2026-12-03",
+     "subject": "Merge fix-hud-sunskaleidoscope (track badge readable)"
+    },
+    {
+     "hash": "44ab8b7",
+     "date": "2026-12-03",
+     "subject": "sunskaleidoscope HUD: uncounted track badge dims to .6 with a strike and dotted rim instead of grey; passes test-hud-overflow + slot shapes"
+    },
     {
      "hash": "36554fe",
      "date": "2026-12-03",
@@ -5034,49 +5074,65 @@
      "hash": "cc8398d",
      "date": "2026-12-03",
      "subject": "order_of_the_scale HUD: passes test-hud-overflow + slot shapes (name and hand title centred, temple socket ghosted, bonus chips dimmed until"
-    },
-    {
-     "hash": "a028ede",
-     "date": "2026-12-03",
-     "subject": "Merge fix-hud-orderforest (overflow + slots pass)"
-    },
-    {
-     "hash": "adf48a7",
-     "date": "2026-12-03",
-     "subject": "orderforest HUD: overflow pass (name + icon centred below the rim, hand title centred, Undo centred with the off mark pinned, filled Abbeys/"
-    },
-    {
-     "hash": "e9044ef",
-     "date": "2026-12-03",
-     "subject": "Merge fix-hud-collegiumalfaromancy (overflow + slots pass)"
-    },
-    {
-     "hash": "34285cc",
-     "date": "2026-12-03",
-     "subject": "collegiumalfaromancy HUD: passes test-hud-overflow (FAN badge sized and clear of the name, Undo label clear of its arrow)"
-    },
-    {
-     "hash": "87eb8ef",
-     "date": "2026-12-03",
-     "subject": "collegiumalfaromancy HUD: Undo arrow pinned left, crafted line inside its box, phone bonus chip column + hint row"
-    },
-    {
-     "hash": "ebc1716",
-     "date": "2026-12-03",
-     "subject": "Merge fix-hud-croakers (overflow + slots pass)"
-    },
-    {
-     "hash": "9e9d978",
-     "date": "2026-12-03",
-     "subject": "croakers HUD: 768-high abilities strip keeps a name and the fold button above the frame band; passes test-hud-overflow + slot shapes"
-    },
-    {
-     "hash": "204aa3a",
-     "date": "2026-12-03",
-     "subject": "collegiumalfaromancy HUD: FAN badge on the tab rim, name pair centred, hand title centred, abilities tab and wide bars as 9-slices, laptop a"
     }
    ],
    "last24": [
+    {
+     "hash": "20e9345",
+     "time": "2026-12-03T13:59:48+01:00",
+     "subject": "Merge fix-hud-farmlands (End plate shape on tablet, phone pill)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "0f191e4",
+     "time": "2026-12-03T13:59:42+01:00",
+     "subject": "farmlands HUD: End keeps its board shape on tablet, offline pill 9-slice on phone; passes test-hud-overflow + slot shapes",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "568f689",
+     "time": "2026-12-03T13:57:44+01:00",
+     "subject": "Merge fix-hud-tinker (Pieces plate repainted, slots spread)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "0dc3f8b",
+     "time": "2026-12-03T13:57:35+01:00",
+     "subject": "tinker HUD: passes test-hud-overflow + slot shapes (Pieces plate repainted as bare oak planks with gen-art, no painted sockets or toolbelt; ",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "a71579d",
+     "time": "2026-12-03T13:56:19+01:00",
+     "subject": "Merge fix-hud-bumblebee (panel repainted without slots, track fill)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "be496ab",
+     "time": "2026-12-03T13:56:10+01:00",
+     "subject": "bumblebee HUD: passes test-hud-overflow + slot shapes",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "41d6014",
+     "time": "2026-12-03T13:50:53+01:00",
+     "subject": "Merge fix-hud-sunskaleidoscope (track badge readable)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "44ab8b7",
+     "time": "2026-12-03T13:50:47+01:00",
+     "subject": "sunskaleidoscope HUD: uncounted track badge dims to .6 with a strike and dotted rim instead of grey; passes test-hud-overflow + slot shapes",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "36554fe",
      "time": "2026-12-03T13:50:04+01:00",
@@ -5386,7 +5442,7 @@
      "branch": "patrol"
     }
    ],
-   "last24Count": 44
+   "last24Count": 52
   },
   "trust": {
    "tests": {
@@ -6196,9 +6252,9 @@
   },
   "chatgpt": {
    "quota": {
-    "seen": "2026-12-03T11:56:55.431Z",
+    "seen": "2026-12-03T12:55:11.270Z",
     "primary": {
-     "usedPercent": 1,
+     "usedPercent": 3,
      "windowMinutes": 300,
      "resetsAt": "2026-12-03T16:54:42.000Z"
     },
@@ -6209,7 +6265,7 @@
     }
    },
    "calls": {
-    "today": 2,
+    "today": 4,
     "last7": 436,
     "perFaction": {
      "lupine_pact": 24,
@@ -6229,7 +6285,7 @@
      "bonepatrol": 7,
      "boroughkings": 7,
      "bristling": 11,
-     "bumblebee": 11,
+     "bumblebee": 12,
      "camarilla": 7,
      "caninecommonwealth": 4,
      "caninerepublic": 9,
@@ -6261,7 +6317,7 @@
      "nocturnal": 5,
      "northclan": 15,
      "battery": 8,
-     "tinker": 7,
+     "tinker": 8,
      "orderforest": 13,
      "order_of_the_scale": 7,
      "owls": 6,
@@ -10886,7 +10942,7 @@
     "agents": 85,
     "first": "2026-11-23",
     "last": "2026-11-24",
-    "pictures": 11,
+    "pictures": 12,
     "failedPictures": 0,
     "isFaction": true,
     "fresh": 20207414,
@@ -13898,7 +13954,7 @@
     "agents": 33,
     "first": "2026-11-27",
     "last": "2026-11-27",
-    "pictures": 7,
+    "pictures": 8,
     "failedPictures": 0,
     "isFaction": true,
     "fresh": 3783486,
