@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T00:10:36.409Z",
+ "generatedAt": "2026-12-04T00:20:36.406Z",
  "stages": [
   {
    "id": "reader",
@@ -4831,13 +4831,13 @@
   "release": {
    "live": "dominion-v264",
    "main": "dominion-v264",
-   "commitsSinceLive": 44
+   "commitsSinceLive": 49
   },
   "branches": {
    "list": [
     {
-     "name": "fix/doomed-vagabond",
-     "ahead": 1,
+     "name": "fix/doomed-turnlings-2",
+     "ahead": 3,
      "date": "2026-12-04"
     },
     {
@@ -4910,7 +4910,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T00:10:36.000Z",
+    "lastRun": "2026-12-04T00:20:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5026,14 +5026,39 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 29
+     "commits": 34
     }
    ],
    "latest": [
     {
+     "hash": "a4d7be9",
+     "date": "2026-12-04",
+     "subject": "Merge fix/doomed-vagabond-2 (6 Doomed Captain abilities, Naifs seat option)"
+    },
+    {
+     "hash": "f55267a",
+     "date": "2026-12-04",
+     "subject": "Naifs of the Deep Woods: Knaves seat option with the Alliance warriors (Doomed)"
+    },
+    {
+     "hash": "2c2b058",
+     "date": "2026-12-04",
+     "subject": "Doomed Knave Captains: wire Bard, Barkeep, Berserker, Blacksmith, Swindler, Zealot abilities"
+    },
+    {
+     "hash": "d911286",
+     "date": "2026-12-04",
+     "subject": "Merge fix/doomed-vagabond (7 Doomed Vagabond characters, Doomed Captains data)"
+    },
+    {
      "hash": "f334998",
      "date": "2026-12-04",
      "subject": "Merge fix/doomed-turnlings (turnling gain rule, 8 Doomed turnlings part 1)"
+    },
+    {
+     "hash": "482431e",
+     "date": "2026-12-04",
+     "subject": "Doomed Vagabond characters: Bard, Barkeep, Berserker, Blacksmith, Swindler, Zealot, Grouch (+ Doomed Captain data)"
     },
     {
      "hash": "f0a9b3e",
@@ -5054,38 +5079,48 @@
      "hash": "83fc1e6",
      "date": "2026-12-04",
      "subject": "Merge fix/doomed-inferno (15-clearing Inferno, staircases, Lake of Fyre, Harrcifur, cover piece, 7p max)"
-    },
-    {
-     "hash": "52592cf",
-     "date": "2026-12-04",
-     "subject": "Doomed Inferno map: 15 clearings in 3 rings from the PnP board, purgatories, Lake of Fyre, Harrcifur, corners, cover piece"
-    },
-    {
-     "hash": "fb6b420",
-     "date": "2026-12-04",
-     "subject": "Merge fix/doomed-whisperers-2 (WG Triggering Insight, Deeply Rooted, Salvage by suit, live Favored, Midnight Moves, Withheld Knowledge)"
-    },
-    {
-     "hash": "6cc6143",
-     "date": "2026-12-04",
-     "subject": "Whisperers Guild: Triggering Insight interrupts, Deeply Rooted rule, Salvage by suit, live Favored, Midnight Moves, Withheld Knowledge"
-    },
-    {
-     "hash": "1ebd25f",
-     "date": "2026-12-04",
-     "subject": "Merge fix/doomed-dark-deck-2 (Abomination suit, Book of Names, Rabbit's Paw, Deadly Deadly Poison, boosters, Frankendeck table)"
-    },
-    {
-     "hash": "5369734",
-     "date": "2026-12-04",
-     "subject": "Vault: Doomed card texts transcribed from the PnP card sheets (doomed-cards.md)"
     }
    ],
    "last24": [
     {
+     "hash": "a4d7be9",
+     "time": "2026-12-04T01:19:20+01:00",
+     "subject": "Merge fix/doomed-vagabond-2 (6 Doomed Captain abilities, Naifs seat option)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "f55267a",
+     "time": "2026-12-04T01:18:56+01:00",
+     "subject": "Naifs of the Deep Woods: Knaves seat option with the Alliance warriors (Doomed)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "2c2b058",
+     "time": "2026-12-04T01:16:20+01:00",
+     "subject": "Doomed Knave Captains: wire Bard, Barkeep, Berserker, Blacksmith, Swindler, Zealot abilities",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "d911286",
+     "time": "2026-12-04T01:10:44+01:00",
+     "subject": "Merge fix/doomed-vagabond (7 Doomed Vagabond characters, Doomed Captains data)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
      "hash": "f334998",
      "time": "2026-12-04T01:09:19+01:00",
      "subject": "Merge fix/doomed-turnlings (turnling gain rule, 8 Doomed turnlings part 1)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "482431e",
+     "time": "2026-12-04T01:09:19+01:00",
+     "subject": "Doomed Vagabond characters: Bard, Barkeep, Berserker, Blacksmith, Swindler, Zealot, Grouch (+ Doomed Captain data)",
      "agent": "lead",
      "branch": "main"
     },
@@ -5466,44 +5501,9 @@
      "subject": "Merge fix-hud-skunkpany (panel repainted without sockets)",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "4844f26",
-     "time": "2026-12-03T14:17:38+01:00",
-     "subject": "skunkpany HUD: passes test-hud-overflow + slot shapes",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "e8ef453",
-     "time": "2026-12-03T14:12:16+01:00",
-     "subject": "Merge fix-hud-arachnidassoc (panel repainted without sockets)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "c7c1f50",
-     "time": "2026-12-03T14:12:07+01:00",
-     "subject": "arachnidassoc HUD: passes test-hud-overflow + slot shapes",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "618489a",
-     "time": "2026-12-03T14:11:08+01:00",
-     "subject": "Merge fix-hud-marquistadors (Ship beside Outposts, panel fits)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "66c5b76",
-     "time": "2026-12-03T14:11:00+01:00",
-     "subject": "marquistadors HUD: Ship track beside the Outposts in one grid row, so the Pieces panel fits at 4k/qhd/wide-desktop; passes test-hud-overflow",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 111
+   "last24Count": 116
   },
   "trust": {
    "tests": {
@@ -6327,7 +6327,7 @@
    },
    "calls": {
     "today": 0,
-    "last7": 357,
+    "last7": 355,
     "perFaction": {
      "lupine_pact": 24,
      "dragon_cult": 5,
