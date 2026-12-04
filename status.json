@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T08:20:36.410Z",
+ "generatedAt": "2026-12-04T08:30:36.402Z",
  "stages": [
   {
    "id": "reader",
@@ -4845,7 +4845,7 @@
   "release": {
    "live": "dominion-v264",
    "main": "dominion-v264",
-   "commitsSinceLive": 100
+   "commitsSinceLive": 102
   },
   "branches": {
    "list": [
@@ -4919,7 +4919,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T08:20:36.000Z",
+    "lastRun": "2026-12-04T08:30:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5035,10 +5035,20 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 85
+     "commits": 87
     }
    ],
    "latest": [
+    {
+     "hash": "0ddd209",
+     "date": "2026-12-04",
+     "subject": "Merge art-inferno (Inferno skin, thumb, ground, 3D board for the 15-clearing layout; pit levels nest like a basin)"
+    },
+    {
+     "hash": "0ac1e5a",
+     "date": "2026-12-04",
+     "subject": "art(inferno): re-bake for the 15-clearing 3-ring layout; pit terraces nest like a basin (no cliff tongue off the edge)"
+    },
     {
      "hash": "73395b2",
      "date": "2026-12-04",
@@ -5078,19 +5088,23 @@
      "hash": "5f90a6d",
      "date": "2026-12-04",
      "subject": "Merge fix/doomed-final-2 (lent Cardinals defend, replaced-warrior picker, bot Cure-All + Grunts borrowing)"
-    },
-    {
-     "hash": "1008466",
-     "date": "2026-12-04",
-     "subject": "Turnlings: lent Cardinals defend, human picks whose warrior a Cardinal/Infected replaces, bots borrow Grunts and use Cure-All"
-    },
-    {
-     "hash": "c2160f0",
-     "date": "2026-12-04",
-     "subject": "Merge fix/doomed-final (Deep Woods human setup picks + online setup Settle, Demand face II free placement, OPEN notes)"
     }
    ],
    "last24": [
+    {
+     "hash": "0ddd209",
+     "time": "2026-12-04T09:28:07+01:00",
+     "subject": "Merge art-inferno (Inferno skin, thumb, ground, 3D board for the 15-clearing layout; pit levels nest like a basin)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "0ac1e5a",
+     "time": "2026-12-04T09:27:50+01:00",
+     "subject": "art(inferno): re-bake for the 15-clearing 3-ring layout; pit terraces nest like a basin (no cliff tongue off the edge)",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "73395b2",
      "time": "2026-12-04T03:01:01+01:00",
@@ -5496,23 +5510,9 @@
      "subject": "Doomed turnlings: H.1.1 turnling gain rule + the 8 Doomed turnlings (Law of Doom section 8)",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "c928fe4",
-     "time": "2026-12-04T01:01:31+01:00",
-     "subject": "Merge fix/doomed-whisperers-3 (Midnight Instigate, Carnage on buildings/tokens, revealFromHand, Craft by crafting piece)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "e625735",
-     "time": "2026-12-04T01:01:14+01:00",
-     "subject": "Whisperers Guild: Midnight Instigate, Carnage on buildings/tokens, Favored on reveals, Craft by activated piece",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 165
+   "last24Count": 167
   },
   "trust": {
    "tests": {
