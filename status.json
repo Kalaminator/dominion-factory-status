@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T00:40:36.417Z",
+ "generatedAt": "2026-12-04T00:50:36.405Z",
  "stages": [
   {
    "id": "reader",
@@ -3207,6 +3207,20 @@
    "shotAt": "2026-11-18T21:15:11.759Z"
   },
   {
+   "key": "spaceballs",
+   "name": "Spaceballs",
+   "group": "Maps",
+   "what": "Custom map.",
+   "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   }
+  },
+  {
    "key": "gloom",
    "name": "Gloom",
    "group": "Maps",
@@ -4831,13 +4845,13 @@
   "release": {
    "live": "dominion-v264",
    "main": "dominion-v264",
-   "commitsSinceLive": 59
+   "commitsSinceLive": 63
   },
   "branches": {
    "list": [
     {
-     "name": "fix/doomed-legends",
-     "ahead": 1,
+     "name": "fix/doomed-legends-2",
+     "ahead": 2,
      "date": "2026-12-04"
     },
     {
@@ -4910,7 +4924,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T00:40:36.000Z",
+    "lastRun": "2026-12-04T00:50:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5026,10 +5040,30 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 44
+     "commits": 48
     }
    ],
    "latest": [
+    {
+     "hash": "9ba9bee",
+     "date": "2026-12-04",
+     "subject": "Merge fix/doomed-maps-other (Spaceballs, Urban + Legends from the PnP boards, Unsettled limit, Maximum Corvige, Twelve Colonies, start-corne"
+    },
+    {
+     "hash": "697892d",
+     "date": "2026-12-04",
+     "subject": "Doomed maps: Spaceballs giant map, Urban + Legends from the PnP boards, Deep Woods Golden Reminders"
+    },
+    {
+     "hash": "a9dde71",
+     "date": "2026-12-04",
+     "subject": "Merge fix/doomed-legends (Legends scenario space, Castles & Catacombs, lobby option)"
+    },
+    {
+     "hash": "d1b6aaa",
+     "date": "2026-12-04",
+     "subject": "Legends scenarios: lobby option, scenario space, Castles & Catacombs (Law of Doom D5.0, D5.1)"
+    },
     {
      "hash": "bf3b614",
      "date": "2026-12-04",
@@ -5059,29 +5093,37 @@
      "hash": "b372d39",
      "date": "2026-12-04",
      "subject": "Doomed Vagabond board: seat option (4+ players), Collect Bounty quests, Freshen Quests, Despot Infamy, Hostile deal"
-    },
-    {
-     "hash": "1b9f987",
-     "date": "2026-12-04",
-     "subject": "Merge fix/doomed-turnlings-2 (turnling move effects, human pickers, Corporate Overreach, Fine Swine, Flame, second battles)"
-    },
-    {
-     "hash": "4417a2f",
-     "date": "2026-12-04",
-     "subject": "Vault: turnlings implementation notes for fix/doomed-turnlings-2"
-    },
-    {
-     "hash": "9a51d89",
-     "date": "2026-12-04",
-     "subject": "Doomed turnlings: card choices with a human picker, Corporate Overreach, Flame move, Fine Swine hits + removal, move-and-battle options, Fra"
-    },
-    {
-     "hash": "a4d7be9",
-     "date": "2026-12-04",
-     "subject": "Merge fix/doomed-vagabond-2 (6 Doomed Captain abilities, Naifs seat option)"
     }
    ],
    "last24": [
+    {
+     "hash": "9ba9bee",
+     "time": "2026-12-04T01:48:33+01:00",
+     "subject": "Merge fix/doomed-maps-other (Spaceballs, Urban + Legends from the PnP boards, Unsettled limit, Maximum Corvige, Twelve Colonies, start-corne",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "697892d",
+     "time": "2026-12-04T01:48:14+01:00",
+     "subject": "Doomed maps: Spaceballs giant map, Urban + Legends from the PnP boards, Deep Woods Golden Reminders",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "a9dde71",
+     "time": "2026-12-04T01:40:57+01:00",
+     "subject": "Merge fix/doomed-legends (Legends scenario space, Castles & Catacombs, lobby option)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "d1b6aaa",
+     "time": "2026-12-04T01:40:31+01:00",
+     "subject": "Legends scenarios: lobby option, scenario space, Castles & Catacombs (Law of Doom D5.0, D5.1)",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "bf3b614",
      "time": "2026-12-04T01:33:59+01:00",
@@ -5473,37 +5515,9 @@
      "subject": "Removal triggers on every removal path: Field Hospitals (6.2.3) + Fears Come to Pass (16.2.4)",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "6fd33de",
-     "time": "2026-12-03T23:32:00+01:00",
-     "subject": "Merge fix/keep-governors (M29 Lizard + M39 Raze vs Keep/Governors)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "7ef04d4",
-     "time": "2026-12-03T23:31:41+01:00",
-     "subject": "Keep + Governors block non-battle placement/removal (M29, M39)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "726a11f",
-     "time": "2026-12-03T20:41:43+01:00",
-     "subject": "package.json: deploy runs firebase through npx (the global firebase CLI is not installed; the Hetzner step ran, the Firebase step failed wit",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "e61fd5e",
-     "time": "2026-12-03T20:38:47+01:00",
-     "subject": "sw: SW_VERSION v264 (night-test fixes: 23 fan HUD themes, repainted Pieces panels, 3D board fold gaps)",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 126
+   "last24Count": 130
   },
   "trust": {
    "tests": {
@@ -6327,7 +6341,7 @@
    },
    "calls": {
     "today": 0,
-    "last7": 351,
+    "last7": 341,
     "perFaction": {
      "lupine_pact": 24,
      "dragon_cult": 5,
