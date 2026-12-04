@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T01:30:36.409Z",
+ "generatedAt": "2026-12-04T01:40:36.516Z",
  "stages": [
   {
    "id": "reader",
@@ -4845,7 +4845,7 @@
   "release": {
    "live": "dominion-v264",
    "main": "dominion-v264",
-   "commitsSinceLive": 85
+   "commitsSinceLive": 91
   },
   "branches": {
    "list": [
@@ -4919,7 +4919,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T01:30:36.000Z",
+    "lastRun": "2026-12-04T01:40:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4930,8 +4930,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T01:05:36.000Z",
-    "nextRun": "2026-12-04T01:35:00.000Z",
+    "lastRun": "2026-12-04T01:35:36.000Z",
+    "nextRun": "2026-12-04T02:05:00.000Z",
     "lastNote": null
    },
    {
@@ -5035,10 +5035,40 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 70
+     "commits": 76
     }
    ],
    "latest": [
+    {
+     "hash": "c2160f0",
+     "date": "2026-12-04",
+     "subject": "Merge fix/doomed-final (Deep Woods human setup picks + online setup Settle, Demand face II free placement, OPEN notes)"
+    },
+    {
+     "hash": "e444153",
+     "date": "2026-12-04",
+     "subject": "Corporate Overreach II: free (cost-ignoring) building or token for any faction (freePlaceOptions/freePlace); log OPEN: empty Doomed quest de"
+    },
+    {
+     "hash": "443dd83",
+     "date": "2026-12-04",
+     "subject": "test-lobby-slingshot-row: call the page global through window (lint no-undef); bundle rebuild"
+    },
+    {
+     "hash": "4dd635c",
+     "date": "2026-12-04",
+     "subject": "Merge fix/doomed-legends-6 (Friendship Ring, Bonafied Prince, The Precious, Power of the Schwartz, Seizure outside battle, Lil' Inferno rive"
+    },
+    {
+     "hash": "de18a6a",
+     "date": "2026-12-04",
+     "subject": "Legends: Friendship Ring, Bonafied Prince, The Precious, Power of the Schwartz; Seizure outside battle; Inferno Fyre river cut"
+    },
+    {
+     "hash": "67dfded",
+     "date": "2026-12-04",
+     "subject": "Deep Woods setup (DW.2): human seats pick the Settler card and the cards they return; online host deals 5 and runs the setup Settle"
+    },
     {
      "hash": "7fa2242",
      "date": "2026-12-04",
@@ -5058,39 +5088,51 @@
      "hash": "c0464b6",
      "date": "2026-12-04",
      "subject": "Vagabond + Eyrie's End Cardinals: human splits hits between Cardinals and items, may leave them out attacking the End (EE.2.3.II)"
-    },
-    {
-     "hash": "d15fcae",
-     "date": "2026-12-04",
-     "subject": "Marquistadors: defender splits hits between treaties and warriors (Law of Doom DM.2.3.I example C)"
-    },
-    {
-     "hash": "acd0e69",
-     "date": "2026-12-04",
-     "subject": "Merge fix/doomed-legends-5 (My Lil' Inferno, Catacombs challenge, Pickpockets, Seizure option, 4 Ring rules, rare-item choice, ruin fill ord"
-    },
-    {
-     "hash": "89ad98c",
-     "date": "2026-12-04",
-     "subject": "Legends: weapons' \"you may\" (Slaymore/Chainsaw save, Mauler random discard) and Investigate clearing/card picker for humans"
-    },
-    {
-     "hash": "df76542",
-     "date": "2026-12-04",
-     "subject": "Merge fix/doomed-deepwoods (all clearings Unsettled, wild/1 slot, 2-piece cap everywhere, Settler tile draw, setup Settle)"
-    },
-    {
-     "hash": "4c89d8e",
-     "date": "2026-12-04",
-     "subject": "Deep Woods map rules: Unsettled = wild + 1 slot, 2-piece cap on every move/placement, random tile draw, setup draw 5/6 + Settle + keep 3"
-    },
-    {
-     "hash": "c78a7e0",
-     "date": "2026-12-04",
-     "subject": "lobby: Solar Slingshots row wraps on phones (ran 256px past a 390px screen) + real-Chromium guard"
     }
    ],
    "last24": [
+    {
+     "hash": "c2160f0",
+     "time": "2026-12-04T02:40:07+01:00",
+     "subject": "Merge fix/doomed-final (Deep Woods human setup picks + online setup Settle, Demand face II free placement, OPEN notes)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "e444153",
+     "time": "2026-12-04T02:38:31+01:00",
+     "subject": "Corporate Overreach II: free (cost-ignoring) building or token for any faction (freePlaceOptions/freePlace); log OPEN: empty Doomed quest de",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "443dd83",
+     "time": "2026-12-04T02:38:20+01:00",
+     "subject": "test-lobby-slingshot-row: call the page global through window (lint no-undef); bundle rebuild",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "4dd635c",
+     "time": "2026-12-04T02:37:27+01:00",
+     "subject": "Merge fix/doomed-legends-6 (Friendship Ring, Bonafied Prince, The Precious, Power of the Schwartz, Seizure outside battle, Lil' Inferno rive",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "de18a6a",
+     "time": "2026-12-04T02:37:14+01:00",
+     "subject": "Legends: Friendship Ring, Bonafied Prince, The Precious, Power of the Schwartz; Seizure outside battle; Inferno Fyre river cut",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "67dfded",
+     "time": "2026-12-04T02:35:23+01:00",
+     "subject": "Deep Woods setup (DW.2): human seats pick the Settler card and the cards they return; online host deals 5 and runs the setup Settle",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "7fa2242",
      "time": "2026-12-04T02:29:43+01:00",
@@ -5468,51 +5510,9 @@
      "subject": "Doomed EE: Allied Without Aid (Vagabond moves and fights with Cardinals, Hostile when attacking the End with them)",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "7b8aab8",
-     "time": "2026-12-04T00:35:45+01:00",
-     "subject": "offline bundle: rebuild after the Doomed Whisperers merge",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "4372fcb",
-     "time": "2026-12-04T00:33:53+01:00",
-     "subject": "Merge fix/doomed-whisperers (WG Insight markers, setup, forest warriors, Slink, Script the Story)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "07b02f9",
-     "time": "2026-12-04T00:33:25+01:00",
-     "subject": "Whisperers Guild: 20 typed Insight markers, Standard setup, forest warriors, Script the Story, Deeply Rooted",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "f66e528",
-     "time": "2026-12-04T00:31:24+01:00",
-     "subject": "Doomed DM: Conquer moves with no enemy, treaties may take hits first, landing counts enemy pieces where all fit",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "50af005",
-     "time": "2026-12-04T00:26:47+01:00",
-     "subject": "Merge fix/doomed-dark-deck (Cursed Card + Idol, Dark Dominance, Golden Knight, Action! booster, Frankendeck)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "6ec069a",
-     "time": "2026-12-04T00:23:20+01:00",
-     "subject": "Merge fix/doomed-factions-small (WG 12 warriors, 5+ players, Favored removal, hand limit; WW 10; EE New Roost, caravans)",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 152
+   "last24Count": 158
   },
   "trust": {
    "tests": {
