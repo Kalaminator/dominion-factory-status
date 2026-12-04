@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T13:00:07.235Z",
+ "generatedAt": "2026-12-04T13:10:36.463Z",
  "stages": [
   {
    "id": "reader",
@@ -4725,7 +4725,7 @@
   "release": {
    "live": "dominion-v266",
    "main": "dominion-v266",
-   "commitsSinceLive": 35
+   "commitsSinceLive": 39
   },
   "branches": {
    "list": [
@@ -4799,7 +4799,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T13:00:07.000Z",
+    "lastRun": "2026-12-04T13:10:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4810,9 +4810,9 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T12:35:36.000Z",
-    "nextRun": "2026-12-04T13:05:00.000Z",
-    "lastNote": "2026-12-04T13:36:22+01:00 end: exit 0"
+    "lastRun": "2026-12-04T13:05:36.000Z",
+    "nextRun": "2026-12-04T13:35:00.000Z",
+    "lastNote": "2026-12-04T14:06:55+01:00 end: exit 0"
    },
    {
     "key": "patrol",
@@ -4915,10 +4915,30 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 135
+     "commits": 139
     }
    ],
    "latest": [
+    {
+     "hash": "0e72ec8",
+     "date": "2026-12-04",
+     "subject": "Merge fix/out-misc (Grouch Scram! as the Doomed reprint with legal moves only, Lizard gardens craft by their printed suit, Bone Patrol Spani"
+    },
+    {
+     "hash": "8ea206c",
+     "date": "2026-12-04",
+     "subject": "fix(outsiders): Grouch Scram! moves are legal for each enemy (Doom D7.7.2), Lizard gardens craft with their own suit, Bone Patrol Spanish ab"
+    },
+    {
+     "hash": "6ba2f15",
+     "date": "2026-12-04",
+     "subject": "Merge fix/out-wm-3 (Winged Menace: Guano as its own defenseless player, one shared Guano check on every move/placement, bots use Dark Passag"
+    },
+    {
+     "hash": "56f4629",
+     "date": "2026-12-04",
+     "subject": "fix(wingedmenace): Guano as its own defenseless player, Guano check on every move/placement, bots use Dark Passage"
+    },
     {
      "hash": "1a01482",
      "date": "2026-12-04",
@@ -4948,112 +4968,120 @@
      "hash": "dce8541",
      "date": "2026-12-04",
      "subject": "art(wastelands): re-bake skin, thumb, ground + 3D board for the Outsiders layout"
-    },
-    {
-     "hash": "6d198ca",
-     "date": "2026-12-04",
-     "subject": "Merge fix/online-play (online loader refills empty lists at any depth: Eyrie Decree stall; live 2-browser check tools/test-online-play-live."
-    },
-    {
-     "hash": "19f0916",
-     "date": "2026-12-04",
-     "subject": "test-online-play-live: rev/tx/rejection probes, docs; worries: online Advanced Setup, Vagabond pick not awaited"
-    },
-    {
-     "hash": "40a25a6",
-     "date": "2026-12-04",
-     "subject": "Merge fix/out-ur-deck (Upstarts & Renegades: printed craft costs, 7 cards as printed; part 1)"
-    },
-    {
-     "hash": "55188a1",
-     "date": "2026-12-04",
-     "subject": "fix(U&R deck): printed craft costs, Birdy Boom-Boom!, Escorts reach, Prophetic Sight, Salt Factory, Cobbler Commander, Trailblazers, Field M"
     }
    ],
    "last24": [
+    {
+     "hash": "0e72ec8",
+     "time": "2026-12-04T14:07:15+01:00",
+     "subject": "Merge fix/out-misc (Grouch Scram! as the Doomed reprint with legal moves only, Lizard gardens craft by their printed suit, Bone Patrol Spani",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "8ea206c",
+     "time": "2026-12-04T14:07:05+01:00",
+     "subject": "fix(outsiders): Grouch Scram! moves are legal for each enemy (Doom D7.7.2), Lizard gardens craft with their own suit, Bone Patrol Spanish ab",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "6ba2f15",
+     "time": "2026-12-04T14:01:12+01:00",
+     "subject": "Merge fix/out-wm-3 (Winged Menace: Guano as its own defenseless player, one shared Guano check on every move/placement, bots use Dark Passag",
+     "agent": "lead",
+     "branch": "feedback"
+    },
+    {
+     "hash": "56f4629",
+     "time": "2026-12-04T14:00:47+01:00",
+     "subject": "fix(wingedmenace): Guano as its own defenseless player, Guano check on every move/placement, bots use Dark Passage",
+     "agent": "lead",
+     "branch": "feedback"
+    },
     {
      "hash": "1a01482",
      "time": "2026-12-04T13:59:50+01:00",
      "subject": "Merge fix/online-play-2 (online: wait for every seat's setup choices before the first turn; live check waits for Firebase sync)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "8b02043",
      "time": "2026-12-04T13:58:33+01:00",
      "subject": "online: wait for every seat's quick-setup choices before the first action; live check waits for the relay",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "668f3c0",
      "time": "2026-12-04T13:58:29+01:00",
      "subject": "Merge feat/visits (visitor counter: Caddy access log on the Dominion site, hourly daily.json, Overview card on the status page)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "fc29bdb",
      "time": "2026-12-04T13:58:14+01:00",
      "subject": "feat(visits): server visit counter (Caddy log + hourly script) and Visitors card on the factory Overview",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "2b3bca9",
      "time": "2026-12-04T13:49:37+01:00",
      "subject": "Merge art-wastelands (Wastelands skin v2, thumb, ground, 3D board for the Outsiders 12-clearing layout)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "dce8541",
      "time": "2026-12-04T13:49:24+01:00",
      "subject": "art(wastelands): re-bake skin, thumb, ground + 3D board for the Outsiders layout",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "6d198ca",
      "time": "2026-12-04T13:47:24+01:00",
      "subject": "Merge fix/online-play (online loader refills empty lists at any depth: Eyrie Decree stall; live 2-browser check tools/test-online-play-live.",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "19f0916",
      "time": "2026-12-04T13:46:53+01:00",
      "subject": "test-online-play-live: rev/tx/rejection probes, docs; worries: online Advanced Setup, Vagabond pick not awaited",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "40a25a6",
      "time": "2026-12-04T13:42:10+01:00",
      "subject": "Merge fix/out-ur-deck (Upstarts & Renegades: printed craft costs, 7 cards as printed; part 1)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "55188a1",
      "time": "2026-12-04T13:41:51+01:00",
      "subject": "fix(U&R deck): printed craft costs, Birdy Boom-Boom!, Escorts reach, Prophetic Sight, Salt Factory, Cobbler Commander, Trailblazers, Field M",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "9e4565b",
      "time": "2026-12-04T13:35:51+01:00",
      "subject": "maps3d: drop the stale Wastelands 3D board (old 13-clearing layout; the game no longer lists it until a re-bake)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "e5c97e3",
      "time": "2026-12-04T13:34:19+01:00",
      "subject": "fix(online): refill nested wire holes (half-empty Eyrie Decree threw on decreeAdd); live two-browser play check",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "fa1cd06",
@@ -5360,34 +5388,6 @@
      "hash": "986ed70",
      "time": "2026-12-04T02:54:50+01:00",
      "subject": "Corporate Overreach II: free placement offers every faction's pieces",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "8c44b89",
-     "time": "2026-12-04T02:51:01+01:00",
-     "subject": "Deep Woods online setup: each seat picks its Settle cards and the 3 to keep on its own screen (QS_HANDLERS.dwsettle, reverse turn order)",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "5f90a6d",
-     "time": "2026-12-04T02:46:54+01:00",
-     "subject": "Merge fix/doomed-final-2 (lent Cardinals defend, replaced-warrior picker, bot Cure-All + Grunts borrowing)",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "1008466",
-     "time": "2026-12-04T02:46:28+01:00",
-     "subject": "Turnlings: lent Cardinals defend, human picks whose warrior a Cardinal/Infected replaces, bots borrow Grunts and use Cure-All",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "c2160f0",
-     "time": "2026-12-04T02:40:07+01:00",
-     "subject": "Merge fix/doomed-final (Deep Woods human setup picks + online setup Settle, Demand face II free placement, OPEN notes)",
      "agent": "lead",
      "branch": "feedback"
     }
@@ -6481,6 +6481,48 @@
  "feedbackAvailable": true,
  "questions": [
   {
+   "number": 170,
+   "state": "open",
+   "title": "[online] Firebase relays a write to the other client slowly at times: up to 13 s between one cli...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Online moves sometimes take up to 13 seconds to show on the other screen. Work on that?\nChoice A (built now): Leave it; no move is lost, it is only slow.\nChoice B: Look for a faster way to send moves (for example our own server).\n\n---\nFirebase relays a write to the other client slowly at times: up to 13 s between one client's push and the other client showing it (live check, 2 Chromium pages). Harmless for correctness (the clients converge and no write is lost), but a human opponent sees a frozen board meanwhile. The \"stale GS\" seen in about 1 run in 2 was this lag read too early by the check, not a game bug.\n\nLedger rows: tools/test-online-play-live.js \"slowest sync\"\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: aadb8e7479ed\n"
+  },
+  {
+   "number": 169,
+   "state": "open",
+   "title": "[online] Live online check 2026-12-04 (fix/online-play-2): in Woodland vs Vagabond the bot brain...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Online, the Woodland and Vagabond bots barely act. Look into it?\nChoice A (built now): Leave it for now.\nChoice B: Check if they are this passive in solo too, then fix the bots.\n\n---\nLive online check 2026-12-04 (fix/online-play-2): in Woodland vs Vagabond the bot brain barely acts (4 rounds: 0 moves, 0 battles, 0 recruits; the Vagabond only refreshes and ends phases, the Woodland only mobilizes and crafts). Marquise vs Eyrie plays normally (battles 4, builds 10). Not yet known whether the Woodland/Vagabond bot is this passive in solo too, or only online.\n\nLedger rows: tools/test-online-play-live.js woodland,vagabond 4\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: c5484deb5156\n"
+  },
+  {
+   "number": 168,
+   "state": "open",
+   "title": "[visits] The visit counter leaves out the lead's browsers by home IP (95.39.x, in /etc/dominion-...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: The visit counter skips your home address, but that address can change, and repeat visits may not count. Is that OK?\nChoice A (built now): Keep it; update the skip list by hand when your address changes.\nChoice B: Find a better way (for example a cookie) to skip your visits and count repeat visits.\n\n---\nThe visit counter leaves out the lead's browsers by home IP (95.39.x, in /etc/dominion-visits/exclude-ips on the server). That IP is dynamic: when it changes, the lead's own visits count until the file is updated. Also counts only page loads of / (the PWA served from the service worker cache may not hit the server on a repeat visit, so repeat visits are undercounted).\n\nLedger rows: server/visits/README.md\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 4d0472753130\n"
+  },
+  {
    "number": 167,
    "state": "open",
    "title": "[online] A Vagabond's quick-setup character pick is not waited for online: the first seat can pl...",
@@ -6490,12 +6532,9 @@
     },
     {
      "name": "q:open"
-    },
-    {
-     "name": "q:raw"
     }
    ],
-   "body": "A Vagabond's quick-setup character pick is not waited for online: the first seat can play its whole turn (and the Vagabond seat can even act) while the pick modal is still open. The Law finishes setup before turn 1.\n\nLedger rows: tools/test-online-play-live.js (woodland,vagabond)\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: f77347314608"
+   "body": "Plain: Online, a game can start before the Vagabond picks a character. Make the game wait for the pick?\nChoice A: The game does not wait for the pick.\nChoice B (built now): The game waits until every setup pick is done, as the Law says (fixed in commit 8b02043, not live yet).\n\n---\nA Vagabond's quick-setup character pick is not waited for online: the first seat can play its whole turn (and the Vagabond seat can even act) while the pick modal is still open. The Law finishes setup before turn 1.\n\nLedger rows: tools/test-online-play-live.js (woodland,vagabond)\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: f77347314608\n"
   },
   {
    "number": 166,
@@ -6507,12 +6546,9 @@
     },
     {
      "name": "q:open"
-    },
-    {
-     "name": "q:raw"
     }
    ],
-   "body": "Online games have no Advanced Setup at all: hostStartOnline always uses quick setup (setupUnits + placeStartingBuildings), so \"Advanced Setup ON for both humans\" cannot be played online yet. Building it means running the setup queue with each seat answered on its own client.\n\nLedger rows: tools/test-online-play-live.js, fix/online-play HANDOFF.md\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 8c2b7d1e69f1"
+   "body": "Plain: Online games always use quick setup. Build Advanced Setup for online games?\nChoice A (built now): Online games use quick setup only.\nChoice B: Build Advanced Setup online, each player picks on their own screen.\n\n---\nOnline games have no Advanced Setup at all: hostStartOnline always uses quick setup (setupUnits + placeStartingBuildings), so \"Advanced Setup ON for both humans\" cannot be played online yet. Building it means running the setup queue with each seat answered on its own client.\n\nLedger rows: tools/test-online-play-live.js, fix/online-play HANDOFF.md\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 8c2b7d1e69f1\n"
   },
   {
    "number": 165,
@@ -6524,12 +6560,9 @@
     },
     {
      "name": "q:open"
-    },
-    {
-     "name": "q:raw"
     }
    ],
-   "body": "The Upstarts & Renegades breakdown sheet puts Sabotage!, Prophetic Sight, Cooperative Housing and Goon for Hire under a \"Wild\" cost without a pip count. Built as read, please confirm: one card of any suit.\n\nLedger rows: Vault/decision-log.md ur-wild-cost\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: c49ab82a3aa0"
+   "body": "Plain: Some Upstarts & Renegades cards cost \"Wild\" with no number. Is that one card of any suit?\nChoice A (built now): Yes, the cost is one card of any suit.\nChoice B: No, the cost is something else (tell me in a comment).\n\n---\nThe Upstarts & Renegades breakdown sheet puts Sabotage!, Prophetic Sight, Cooperative Housing and Goon for Hire under a \"Wild\" cost without a pip count. Built as read, please confirm: one card of any suit.\n\nLedger rows: Vault/decision-log.md ur-wild-cost\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: c49ab82a3aa0\n"
   },
   {
    "number": 164,
@@ -6541,12 +6574,9 @@
     },
     {
      "name": "q:open"
-    },
-    {
-     "name": "q:raw"
     }
    ],
-   "body": "The re-baked Wastelands skin (desert, river + drain, all 21 roads) does not paint the four cat statues or the Walled City walls: Wildweave has no prop or wall layer for them outside the Gorge. The Barren Trails look like normal roads in the art (the board draws its water-drop mark on them). In the 3D board the river runs over the clearing discs it links and a bridge sprite sits on City Fountain. Add statue/wall art (a new Wildweave feature)?\n\nLedger rows: Vault/maps/wastelands.md\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 0402c12bae74"
+   "body": "Plain: The new Wastelands art has no cat statues and no city walls. Add a new art feature to paint them?\nChoice A (built now): Keep the art as it is; the board marks show these spots.\nChoice B: Build statue and wall art in the art tool, and fix the 3D river and bridge.\n\n---\nThe re-baked Wastelands skin (desert, river + drain, all 21 roads) does not paint the four cat statues or the Walled City walls: Wildweave has no prop or wall layer for them outside the Gorge. The Barren Trails look like normal roads in the art (the board draws its water-drop mark on them). In the 3D board the river runs over the clearing discs it links and a bridge sprite sits on City Fountain. Add statue/wall art (a new Wildweave feature)?\n\nLedger rows: Vault/maps/wastelands.md\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 0402c12bae74\n"
   },
   {
    "number": 163,
@@ -6558,12 +6588,9 @@
     },
     {
      "name": "q:open"
-    },
-    {
-     "name": "q:raw"
     }
    ],
-   "body": "The Wastelands skin, thumb and 3D board show the old 13-clearing layout; the map now draws as a plain board. Re-bake the skin for the new layout?\n\nLedger rows: Vault/maps/wastelands.md\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: f97cf4cd376d"
+   "body": "Plain: The Wastelands map art still shows the old layout. Paint new art for the new layout?\nChoice A (built now): Keep the plain board with no painted art.\nChoice B: Paint new art (skin, thumb and 3D board) for the new layout.\n\n---\nThe Wastelands skin, thumb and 3D board show the old 13-clearing layout; the map now draws as a plain board. Re-bake the skin for the new layout?\n\nLedger rows: Vault/maps/wastelands.md\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: f97cf4cd376d\n"
   },
   {
    "number": 162,
@@ -6575,12 +6602,9 @@
     },
     {
      "name": "q:open"
-    },
-    {
-     "name": "q:raw"
     }
    ],
-   "body": "Wastelands Water: the turn's Water is taken automatically, Surrender (Water instead of the VP) is a standing toggle on the action panel, and Seizure counts only pieces removed in battle. Built as read, please confirm, or a per-piece prompt and non-battle removals are next.\n\nLedger rows: Vault/decision-log.md Wastelands\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 4d7beb9c6fd8"
+   "body": "Plain: In Wastelands, is the Water rule right as built?\nChoice A (built now): Water is taken by itself each turn, Surrender is an on/off switch, and Seizure counts only pieces lost in battle.\nChoice B: Ask for each piece, and count pieces removed outside battle too.\n\n---\nWastelands Water: the turn's Water is taken automatically, Surrender (Water instead of the VP) is a standing toggle on the action panel, and Seizure counts only pieces removed in battle. Built as read, please confirm, or a per-piece prompt and non-battle removals are next.\n\nLedger rows: Vault/decision-log.md Wastelands\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 4d7beb9c6fd8\n"
   },
   {
    "number": 161,
@@ -26737,6 +26761,16 @@
   "helpers": {
    "runs": [
     {
+     "time": "2026-12-04T13:06:55.721Z",
+     "agent": "feedback",
+     "issues": [],
+     "elements": [],
+     "fresh": 59011,
+     "total": 482619,
+     "costUsd": 0.5892856,
+     "durationMs": 71629
+    },
+    {
      "time": "2026-12-04T12:36:22.854Z",
      "agent": "feedback",
      "issues": [],
@@ -27382,16 +27416,6 @@
      "total": 262119,
      "costUsd": 0.4940788,
      "durationMs": 30865
-    },
-    {
-     "time": "2026-11-25T11:17:23.731Z",
-     "agent": "patrol",
-     "issues": [],
-     "elements": [],
-     "fresh": 53150,
-     "total": 322083,
-     "costUsd": 0.24478329999999998,
-     "durationMs": 21114
     }
    ],
    "perDay": [
@@ -27457,8 +27481,8 @@
     },
     {
      "day": "2026-12-04",
-     "fresh": 134571,
-     "total": 1253219
+     "fresh": 193582,
+     "total": 1735838
     }
    ],
    "byElement": {
@@ -27547,8 +27571,8 @@
      "runs": 3
     }
    },
-   "fresh": 3265661,
-   "total": 71085951
+   "fresh": 3324672,
+   "total": 71568570
   },
   "check": {
    "wf_f80ad8f3-b88": {
