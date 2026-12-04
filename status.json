@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T00:20:36.406Z",
+ "generatedAt": "2026-12-04T00:30:36.413Z",
  "stages": [
   {
    "id": "reader",
@@ -4831,13 +4831,18 @@
   "release": {
    "live": "dominion-v264",
    "main": "dominion-v264",
-   "commitsSinceLive": 49
+   "commitsSinceLive": 53
   },
   "branches": {
    "list": [
     {
-     "name": "fix/doomed-turnlings-2",
-     "ahead": 3,
+     "name": "fix/doomed-dv-board",
+     "ahead": 1,
+     "date": "2026-12-04"
+    },
+    {
+     "name": "fix/doomed-turnlings-3",
+     "ahead": 1,
      "date": "2026-12-04"
     },
     {
@@ -4910,7 +4915,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T00:20:36.000Z",
+    "lastRun": "2026-12-04T00:30:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5026,10 +5031,25 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 34
+     "commits": 38
     }
    ],
    "latest": [
+    {
+     "hash": "1b9f987",
+     "date": "2026-12-04",
+     "subject": "Merge fix/doomed-turnlings-2 (turnling move effects, human pickers, Corporate Overreach, Fine Swine, Flame, second battles)"
+    },
+    {
+     "hash": "4417a2f",
+     "date": "2026-12-04",
+     "subject": "Vault: turnlings implementation notes for fix/doomed-turnlings-2"
+    },
+    {
+     "hash": "9a51d89",
+     "date": "2026-12-04",
+     "subject": "Doomed turnlings: card choices with a human picker, Corporate Overreach, Flame move, Fine Swine hits + removal, move-and-battle options, Fra"
+    },
     {
      "hash": "a4d7be9",
      "date": "2026-12-04",
@@ -5046,6 +5066,11 @@
      "subject": "Doomed Knave Captains: wire Bard, Barkeep, Berserker, Blacksmith, Swindler, Zealot abilities"
     },
     {
+     "hash": "d1c7069",
+     "date": "2026-12-04",
+     "subject": "Doomed turnlings: move passives (Bug carry, Caravan carry + draw, Golden Knight hit on entry, Infectious Spirit placement)"
+    },
+    {
      "hash": "d911286",
      "date": "2026-12-04",
      "subject": "Merge fix/doomed-vagabond (7 Doomed Vagabond characters, Doomed Captains data)"
@@ -5059,29 +5084,30 @@
      "hash": "482431e",
      "date": "2026-12-04",
      "subject": "Doomed Vagabond characters: Bard, Barkeep, Berserker, Blacksmith, Swindler, Zealot, Grouch (+ Doomed Captain data)"
-    },
-    {
-     "hash": "f0a9b3e",
-     "date": "2026-12-04",
-     "subject": "Doomed turnlings: H.1.1 turnling gain rule + the 8 Doomed turnlings (Law of Doom section 8)"
-    },
-    {
-     "hash": "c928fe4",
-     "date": "2026-12-04",
-     "subject": "Merge fix/doomed-whisperers-3 (Midnight Instigate, Carnage on buildings/tokens, revealFromHand, Craft by crafting piece)"
-    },
-    {
-     "hash": "e625735",
-     "date": "2026-12-04",
-     "subject": "Whisperers Guild: Midnight Instigate, Carnage on buildings/tokens, Favored on reveals, Craft by activated piece"
-    },
-    {
-     "hash": "83fc1e6",
-     "date": "2026-12-04",
-     "subject": "Merge fix/doomed-inferno (15-clearing Inferno, staircases, Lake of Fyre, Harrcifur, cover piece, 7p max)"
     }
    ],
    "last24": [
+    {
+     "hash": "1b9f987",
+     "time": "2026-12-04T01:20:52+01:00",
+     "subject": "Merge fix/doomed-turnlings-2 (turnling move effects, human pickers, Corporate Overreach, Fine Swine, Flame, second battles)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "4417a2f",
+     "time": "2026-12-04T01:19:43+01:00",
+     "subject": "Vault: turnlings implementation notes for fix/doomed-turnlings-2",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "9a51d89",
+     "time": "2026-12-04T01:19:29+01:00",
+     "subject": "Doomed turnlings: card choices with a human picker, Corporate Overreach, Flame move, Fine Swine hits + removal, move-and-battle options, Fra",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "a4d7be9",
      "time": "2026-12-04T01:19:20+01:00",
@@ -5100,6 +5126,13 @@
      "hash": "2c2b058",
      "time": "2026-12-04T01:16:20+01:00",
      "subject": "Doomed Knave Captains: wire Bard, Barkeep, Berserker, Blacksmith, Swindler, Zealot abilities",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "d1c7069",
+     "time": "2026-12-04T01:14:59+01:00",
+     "subject": "Doomed turnlings: move passives (Bug carry, Caravan carry + draw, Golden Knight hit on entry, Infectious Spirit placement)",
      "agent": "lead",
      "branch": "main"
     },
@@ -5473,37 +5506,9 @@
      "subject": "tinker HUD: Pieces plate repainted with its gears, toolbelt and magnifier back on the right edge (gen-art, current oak plate as target, old ",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "84ad9a1",
-     "time": "2026-12-03T15:09:11+01:00",
-     "subject": "board3d: fold objects whose footprint reaches the bleed band; fill test gets 1 h in the sweep",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "43fbcee",
-     "time": "2026-12-03T14:29:12+01:00",
-     "subject": "board3d fill: hide page chrome, pin quality, fold the sea surface, exact hole source",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "b760012",
-     "time": "2026-12-03T14:18:09+01:00",
-     "subject": "drop stale overflow handoff note (all listed factions fixed)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "1fc99a5",
-     "time": "2026-12-03T14:17:45+01:00",
-     "subject": "Merge fix-hud-skunkpany (panel repainted without sockets)",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 116
+   "last24Count": 120
   },
   "trust": {
    "tests": {
@@ -6327,7 +6332,7 @@
    },
    "calls": {
     "today": 0,
-    "last7": 355,
+    "last7": 354,
     "perFaction": {
      "lupine_pact": 24,
      "dragon_cult": 5,
