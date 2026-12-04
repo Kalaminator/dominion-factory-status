@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T09:40:36.425Z",
+ "generatedAt": "2026-12-04T09:50:36.435Z",
  "stages": [
   {
    "id": "reader",
@@ -4845,7 +4845,7 @@
   "release": {
    "live": "dominion-v264",
    "main": "dominion-v265",
-   "commitsSinceLive": 112
+   "commitsSinceLive": 113
   },
   "branches": {
    "list": [
@@ -4919,7 +4919,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T09:40:36.000Z",
+    "lastRun": "2026-12-04T09:50:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5035,10 +5035,15 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 97
+     "commits": 98
     }
    ],
    "latest": [
+    {
+     "hash": "e7788c2",
+     "date": "2026-12-04",
+     "subject": "fix(online): no online game could start (Firebase refused cost: undefined)"
+    },
     {
      "hash": "9928bbc",
      "date": "2026-12-04",
@@ -5083,14 +5088,16 @@
      "hash": "f092fd9",
      "date": "2026-12-04",
      "subject": "Merge art-urban (Urban skin, thumb, ground, 3D board for the PnP layout; river branches stop at a 3-way junction)"
-    },
-    {
-     "hash": "4bde710",
-     "date": "2026-12-04",
-     "subject": "art(urban): re-bake skin, thumb, ground and 3D board for the PnP layout (12 clearings round Old Town, 3-branch canal)"
     }
    ],
    "last24": [
+    {
+     "hash": "e7788c2",
+     "time": "2026-12-04T10:47:25+01:00",
+     "subject": "fix(online): no online game could start (Firebase refused cost: undefined)",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "9928bbc",
      "time": "2026-12-04T10:10:14+01:00",
@@ -5503,16 +5510,9 @@
      "subject": "Doomed Vagabond board: seat option (4+ players), Collect Bounty quests, Freshen Quests, Despot Infamy, Hostile deal",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "1b9f987",
-     "time": "2026-12-04T01:20:52+01:00",
-     "subject": "Merge fix/doomed-turnlings-2 (turnling move effects, human pickers, Corporate Overreach, Fine Swine, Flame, second battles)",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 177
+   "last24Count": 178
   },
   "trust": {
    "tests": {
