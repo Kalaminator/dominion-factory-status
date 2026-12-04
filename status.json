@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T03:10:00.308Z",
+ "generatedAt": "2026-12-04T03:20:00.558Z",
  "stages": [
   {
    "id": "reader",
@@ -4919,7 +4919,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T03:10:00.000Z",
+    "lastRun": "2026-12-04T03:20:00.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4941,9 +4941,9 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T23:17:36.000Z",
-    "nextRun": "2026-12-04T03:17:00.000Z",
-    "lastNote": "2026-12-04T00:17:36+01:00 merge conflict with main"
+    "lastRun": "2026-12-04T03:17:00.000Z",
+    "nextRun": "2026-12-04T07:17:00.000Z",
+    "lastNote": "2026-12-04T04:17:00+01:00 skip: lock dominion-chromium held"
    },
    {
     "key": "hardener",
@@ -6336,7 +6336,7 @@
    },
    "calls": {
     "today": 0,
-    "last7": 329,
+    "last7": 327,
     "perFaction": {
      "lupine_pact": 24,
      "dragon_cult": 5,
