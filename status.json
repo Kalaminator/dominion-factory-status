@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T10:00:36.423Z",
+ "generatedAt": "2026-12-04T10:10:36.418Z",
  "stages": [
   {
    "id": "reader",
@@ -4843,9 +4843,9 @@
  },
  "overview": {
   "release": {
-   "live": "dominion-v264",
-   "main": "dominion-v265",
-   "commitsSinceLive": 113
+   "live": "dominion-v266",
+   "main": "dominion-v266",
+   "commitsSinceLive": 0
   },
   "branches": {
    "list": [
@@ -4919,7 +4919,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T10:00:36.000Z",
+    "lastRun": "2026-12-04T10:10:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4930,8 +4930,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T09:35:36.000Z",
-    "nextRun": "2026-12-04T10:05:00.000Z",
+    "lastRun": "2026-12-04T10:05:36.000Z",
+    "nextRun": "2026-12-04T10:35:00.000Z",
     "lastNote": null
    },
    {
@@ -5035,10 +5035,20 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 98
+     "commits": 100
     }
    ],
    "latest": [
+    {
+     "hash": "d4ffcb7",
+     "date": "2026-12-04",
+     "subject": "Deploy: SW v266 (Doomed Expansion + online start fix)"
+    },
+    {
+     "hash": "2eafd92",
+     "date": "2026-12-04",
+     "subject": "fix(fan HUD): Craft tile off when no hand card can be crafted (4 factions)"
+    },
     {
      "hash": "e7788c2",
      "date": "2026-12-04",
@@ -5078,19 +5088,23 @@
      "hash": "9babd29",
      "date": "2026-12-04",
      "subject": "Merge art-spaceballs (Spaceballs 2D skin + thumb: sky biome space control)"
-    },
-    {
-     "hash": "78ddc97",
-     "date": "2026-12-04",
-     "subject": "art(spaceballs): first skin + thumb, planets in a starfield (Wildweave sky biome, new space control)"
-    },
-    {
-     "hash": "f092fd9",
-     "date": "2026-12-04",
-     "subject": "Merge art-urban (Urban skin, thumb, ground, 3D board for the PnP layout; river branches stop at a 3-way junction)"
     }
    ],
    "last24": [
+    {
+     "hash": "d4ffcb7",
+     "time": "2026-12-04T11:03:03+01:00",
+     "subject": "Deploy: SW v266 (Doomed Expansion + online start fix)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "2eafd92",
+     "time": "2026-12-04T11:02:05+01:00",
+     "subject": "fix(fan HUD): Craft tile off when no hand card can be crafted (4 factions)",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "e7788c2",
      "time": "2026-12-04T10:47:25+01:00",
@@ -5496,23 +5510,9 @@
      "subject": "Merge fix/doomed-turnlings-3 (Cardinals as warriors, Forest Connections, Cure-All, borrow Grunts, turnling pickers)",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "4303e32",
-     "time": "2026-12-04T01:30:27+01:00",
-     "subject": "Doomed turnlings: Cardinals as own warriors, Forest Connections, Miracle Cure-All use, enemies borrowing Grunts, human pickers (Golden Pig, ",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "b372d39",
-     "time": "2026-12-04T01:29:43+01:00",
-     "subject": "Doomed Vagabond board: seat option (4+ players), Collect Bounty quests, Freshen Quests, Despot Infamy, Hostile deal",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 178
+   "last24Count": 180
   },
   "trust": {
    "tests": {
