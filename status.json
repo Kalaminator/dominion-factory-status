@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T12:20:20.001Z",
+ "generatedAt": "2026-12-04T12:30:11.010Z",
  "stages": [
   {
    "id": "reader",
@@ -4725,15 +4725,10 @@
   "release": {
    "live": "dominion-v266",
    "main": "dominion-v266",
-   "commitsSinceLive": 15
+   "commitsSinceLive": 21
   },
   "branches": {
    "list": [
-    {
-     "name": "fix/classic-rules",
-     "ahead": 4,
-     "date": "2026-12-04"
-    },
     {
      "name": "patrol",
      "ahead": 22,
@@ -4804,7 +4799,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T12:20:19.000Z",
+    "lastRun": "2026-12-04T12:30:10.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4920,10 +4915,20 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 115
+     "commits": 121
     }
    ],
    "latest": [
+    {
+     "hash": "d9fdedc",
+     "date": "2026-12-04",
+     "subject": "test-online-draft: load lobbyFactionKey from state-lobby.js (classic-rules merge)"
+    },
+    {
+     "hash": "1384382",
+     "date": "2026-12-04",
+     "subject": "Merge fix/classic-rules (one game collection: Official/Ultimate selector gone, every faction/map/deck/hireling shown; Classic rules switch i"
+    },
     {
      "hash": "7b7b48f",
      "date": "2026-12-04",
@@ -4945,6 +4950,16 @@
      "subject": "fix(Twelve Colonies, Old Man Tinker): failed Law leaves the game, Omnius pawn, quick setup, Do-Over card, Made of Metal pick"
     },
     {
+     "hash": "d0a6659",
+     "date": "2026-12-04",
+     "subject": "docs(worries): two Classic rules questions for the user"
+    },
+    {
+     "hash": "7816d9c",
+     "date": "2026-12-04",
+     "subject": "fix(lobby): Game Settings summary 'Classic rules · 30 VP' fits the 390px phone in Spanish"
+    },
+    {
      "hash": "3d54e52",
      "date": "2026-12-04",
      "subject": "docs/factory/worries.md: 55 open questions + worries for the status page (Doomed, Outsiders, art, tests)"
@@ -4953,29 +4968,23 @@
      "hash": "8f25fce",
      "date": "2026-12-04",
      "subject": "status page: Rules atlas + Fan Law tabs; WORRY rows from docs/factory/worries.md"
-    },
-    {
-     "hash": "bfe8eb1",
-     "date": "2026-12-04",
-     "subject": "Merge fix/out-bp-of (Bone Patrol Guard Dogs + quick setup, Order of the Forest High Priests to The Altar on sweeps, Altar bird, quick setup;"
-    },
-    {
-     "hash": "7d9a3b4",
-     "date": "2026-12-04",
-     "subject": "fix(Bone Patrol, Order of the Forest): Guard Dogs needs the giver's pieces, quick setups per Law, Martyrs on sweeps, Bird martyr"
-    },
-    {
-     "hash": "0b9c134",
-     "date": "2026-12-04",
-     "subject": "Merge fix/out-wm-2 (Winged Menace: Nexus + Caves, tracks, Spawn, Scatter, Swoop, Explore, Bite, Dark Passage, Advanced Setup card; Guano par"
-    },
-    {
-     "hash": "6372f45",
-     "date": "2026-12-04",
-     "subject": "fix(Winged Menace): Nexus clearing + Caves, Spawn/tracks, Guano, Scatter, Swoop, Explore, Bite, Dark Passage, Advanced Setup"
     }
    ],
    "last24": [
+    {
+     "hash": "d9fdedc",
+     "time": "2026-12-04T13:26:29+01:00",
+     "subject": "test-online-draft: load lobbyFactionKey from state-lobby.js (classic-rules merge)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "1384382",
+     "time": "2026-12-04T13:24:20+01:00",
+     "subject": "Merge fix/classic-rules (one game collection: Official/Ultimate selector gone, every faction/map/deck/hireling shown; Classic rules switch i",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "7b7b48f",
      "time": "2026-12-04T13:19:46+01:00",
@@ -5001,6 +5010,20 @@
      "hash": "a8cba87",
      "time": "2026-12-04T13:07:32+01:00",
      "subject": "fix(Twelve Colonies, Old Man Tinker): failed Law leaves the game, Omnius pawn, quick setup, Do-Over card, Made of Metal pick",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "d0a6659",
+     "time": "2026-12-04T13:05:10+01:00",
+     "subject": "docs(worries): two Classic rules questions for the user",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "7816d9c",
+     "time": "2026-12-04T13:05:03+01:00",
+     "subject": "fix(lobby): Game Settings summary 'Classic rules · 30 VP' fits the 390px phone in Spanish",
      "agent": "lead",
      "branch": "main"
     },
@@ -5031,6 +5054,20 @@
      "subject": "fix(Bone Patrol, Order of the Forest): Guard Dogs needs the giver's pieces, quick setups per Law, Martyrs on sweeps, Bird martyr",
      "agent": "lead",
      "branch": "feedback"
+    },
+    {
+     "hash": "508a319",
+     "time": "2026-12-04T12:53:06+01:00",
+     "subject": "fix(lobby): landmark usability waits for board-helpers.js at boot (Classic rules summary threw)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "71e826f",
+     "time": "2026-12-04T12:52:13+01:00",
+     "subject": "feat(lobby): one collection + a Classic rules setting",
+     "agent": "lead",
+     "branch": "main"
     },
     {
      "hash": "0b9c134",
@@ -5353,51 +5390,9 @@
      "subject": "Deep Woods map rules: Unsettled = wild + 1 slot, 2-piece cap on every move/placement, random tile draw, setup draw 5/6 + Settle + keep 3",
      "agent": "lead",
      "branch": "feedback"
-    },
-    {
-     "hash": "c78a7e0",
-     "time": "2026-12-04T02:19:58+01:00",
-     "subject": "lobby: Solar Slingshots row wraps on phones (ran 256px past a 390px screen) + real-Chromium guard",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "353927a",
-     "time": "2026-12-04T02:18:58+01:00",
-     "subject": "Legends: My Lil' Inferno gateways, Catacombs challenge, Pickpockets, Seizure building capture, Ring powers, rare-item pick, ruins after Adva",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "7fb94dd",
-     "time": "2026-12-04T02:08:52+01:00",
-     "subject": "Merge fix/doomed-legends-4 (Hunt the Legend, monster weapons, monster hits on buildings/tokens, bot Appease, Shadowmaw)",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "fc82d3e",
-     "time": "2026-12-04T02:08:18+01:00",
-     "subject": "Legends: Hunt the Legend (D5.4), Legendary Weapons (card backs), monster hits on buildings/tokens, bots Appease, Shadowmaw with a Rabbit's P",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "dd516a3",
-     "time": "2026-12-04T02:02:25+01:00",
-     "subject": "Merge fix/doomed-leftovers-maps (Supernova + slingshot choice, Deep Woods Settle, Twelve Colonies type by seat count)",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "f84415a",
-     "time": "2026-12-04T02:00:17+01:00",
-     "subject": "Deep Woods Settle action (DW.5), humans and bots",
-     "agent": "lead",
-     "branch": "feedback"
     }
    ],
-   "last24Count": 179
+   "last24Count": 178
   },
   "trust": {
    "tests": {
@@ -6319,6 +6314,57 @@
  },
  "feedbackAvailable": true,
  "questions": [
+  {
+   "number": 159,
+   "state": "open",
+   "title": "[deepwoods] S.1.7 with bots: the clearing tiles carry no suit, so a game without Settling needs sui...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    },
+    {
+     "name": "q:raw"
+    }
+   ],
+   "body": "S.1.7 with bots: the clearing tiles carry no suit, so a game without Settling needs suits from somewhere. Built as read, please confirm: the 12 clearing markers (4 per suit) are dealt at random, the tiles lie faceup by Priority Number. Online games still use Settling.\n\nLedger rows: Vault/decision-log.md Deep Woods bots\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 03d8007b4210"
+  },
+  {
+   "number": 158,
+   "state": "open",
+   "title": "[deepwoods] S.1.5 \"clearings touching bridges are linked by rivers\".",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    },
+    {
+     "name": "q:raw"
+    }
+   ],
+   "body": "S.1.5 \"clearings touching bridges are linked by rivers\". Built as read, please confirm: the bridges sit on the edges of clearings 8, 12, 10 and 6, and the river links them along its course (8-12, 12-10, 10-6); clearings 1, 9, 11 and 3 at the far ends of the bridges are not river clearings.\n\nLedger rows: Vault/decision-log.md Deep Woods river\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: e972ff60fba9"
+  },
+  {
+   "number": 157,
+   "state": "open",
+   "title": "[deepwoods] Law of Outsiders S.1.4 \"spend a card to take a matching Settler\": the Settler (one of t...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    },
+    {
+     "name": "q:raw"
+    }
+   ],
+   "body": "Law of Outsiders S.1.4 \"spend a card to take a matching Settler\": the Settler (one of the 12 clearing markers, 4 per suit) becomes the clearing's suit. Built as read, please confirm: the card must be of the Settler's suit, and a bird card takes a Settler of any suit still left.\n\nLedger rows: Vault/decision-log.md Deep Woods Settler\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 4d2d99e75072"
+  },
   {
    "number": 156,
    "state": "open",
