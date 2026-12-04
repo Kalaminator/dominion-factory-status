@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T00:50:36.405Z",
+ "generatedAt": "2026-12-04T01:00:36.415Z",
  "stages": [
   {
    "id": "reader",
@@ -4845,12 +4845,12 @@
   "release": {
    "live": "dominion-v264",
    "main": "dominion-v264",
-   "commitsSinceLive": 63
+   "commitsSinceLive": 69
   },
   "branches": {
    "list": [
     {
-     "name": "fix/doomed-legends-2",
+     "name": "fix/doomed-leftovers-maps",
      "ahead": 2,
      "date": "2026-12-04"
     },
@@ -4924,7 +4924,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T00:50:36.000Z",
+    "lastRun": "2026-12-04T01:00:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5040,14 +5040,44 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 48
+     "commits": 54
     }
    ],
    "latest": [
     {
+     "hash": "9690475",
+     "date": "2026-12-04",
+     "subject": "Merge fix/doomed-legends-3 (Dark Rituals + Legendary Monsters)"
+    },
+    {
+     "hash": "ff6a0ee",
+     "date": "2026-12-04",
+     "subject": "Legends: Dark Rituals (D5.3) + Legendary Monsters (D5.M): health/GHOST, Block + Pay to Appease, roam each Evening, slay + weapon, Control th"
+    },
+    {
+     "hash": "0ba8b75",
+     "date": "2026-12-04",
+     "subject": "Merge fix/doomed-legends-2 (Fifth Ruin, Ring capture rules + lobby choice, Castles survivor move-out, Spanish labels)"
+    },
+    {
+     "hash": "b3510a6",
+     "date": "2026-12-04",
+     "subject": "test-setup-card-fixes: Vagabond pool read from VAGABOND_CHARS (19 with the Doomed characters), not a hard-coded 12"
+    },
+    {
+     "hash": "644f317",
+     "date": "2026-12-04",
+     "subject": "Legends Castles D5.1 I: the survivor over 3 may move out at no cost (human picker, bot moves out)"
+    },
+    {
      "hash": "9ba9bee",
      "date": "2026-12-04",
      "subject": "Merge fix/doomed-maps-other (Spaceballs, Urban + Legends from the PnP boards, Unsettled limit, Maximum Corvige, Twelve Colonies, start-corne"
+    },
+    {
+     "hash": "1f86e67",
+     "date": "2026-12-04",
+     "subject": "Legends: The Fifth Ruin (D5.2) and Ring capture rules (D5.R.3), Ring Rule lobby choice synced online, Spanish labels"
     },
     {
      "hash": "697892d",
@@ -5063,43 +5093,55 @@
      "hash": "d1b6aaa",
      "date": "2026-12-04",
      "subject": "Legends scenarios: lobby option, scenario space, Castles & Catacombs (Law of Doom D5.0, D5.1)"
-    },
-    {
-     "hash": "bf3b614",
-     "date": "2026-12-04",
-     "subject": "wildweave: the pit reads Doomed Inferno purgatories as its stairs (art only, no re-bake yet)"
-    },
-    {
-     "hash": "f9d4ac6",
-     "date": "2026-12-04",
-     "subject": "Merge fix/doomed-dv-board (Doomed Vagabond board: Collect Bounty, Freshen Quests, Deal, Despot Infamy; Captain pickers)"
-    },
-    {
-     "hash": "d82970e",
-     "date": "2026-12-04",
-     "subject": "Doomed Captains: human pickers for Blacksmith, Swindler and Zealot choices; offline bundle"
-    },
-    {
-     "hash": "21ad6fd",
-     "date": "2026-12-04",
-     "subject": "Merge fix/doomed-turnlings-3 (Cardinals as warriors, Forest Connections, Cure-All, borrow Grunts, turnling pickers)"
-    },
-    {
-     "hash": "4303e32",
-     "date": "2026-12-04",
-     "subject": "Doomed turnlings: Cardinals as own warriors, Forest Connections, Miracle Cure-All use, enemies borrowing Grunts, human pickers (Golden Pig, "
-    },
-    {
-     "hash": "b372d39",
-     "date": "2026-12-04",
-     "subject": "Doomed Vagabond board: seat option (4+ players), Collect Bounty quests, Freshen Quests, Despot Infamy, Hostile deal"
     }
    ],
    "last24": [
     {
+     "hash": "9690475",
+     "time": "2026-12-04T01:59:05+01:00",
+     "subject": "Merge fix/doomed-legends-3 (Dark Rituals + Legendary Monsters)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "ff6a0ee",
+     "time": "2026-12-04T01:58:38+01:00",
+     "subject": "Legends: Dark Rituals (D5.3) + Legendary Monsters (D5.M): health/GHOST, Block + Pay to Appease, roam each Evening, slay + weapon, Control th",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "0ba8b75",
+     "time": "2026-12-04T01:51:11+01:00",
+     "subject": "Merge fix/doomed-legends-2 (Fifth Ruin, Ring capture rules + lobby choice, Castles survivor move-out, Spanish labels)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "b3510a6",
+     "time": "2026-12-04T01:51:00+01:00",
+     "subject": "test-setup-card-fixes: Vagabond pool read from VAGABOND_CHARS (19 with the Doomed characters), not a hard-coded 12",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "644f317",
+     "time": "2026-12-04T01:50:29+01:00",
+     "subject": "Legends Castles D5.1 I: the survivor over 3 may move out at no cost (human picker, bot moves out)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
      "hash": "9ba9bee",
      "time": "2026-12-04T01:48:33+01:00",
      "subject": "Merge fix/doomed-maps-other (Spaceballs, Urban + Legends from the PnP boards, Unsettled limit, Maximum Corvige, Twelve Colonies, start-corne",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "1f86e67",
+     "time": "2026-12-04T01:48:14+01:00",
+     "subject": "Legends: The Fifth Ruin (D5.2) and Ring capture rules (D5.R.3), Ring Rule lobby choice synced online, Spanish labels",
      "agent": "lead",
      "branch": "main"
     },
@@ -5473,51 +5515,9 @@
      "subject": "Small rules fixes: Open Closed Path (M.4.3), crossbow vs coalition, Rest text, quick-setup Keep in a corner (M38)",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "bbd04ad",
-     "time": "2026-12-03T23:45:10+01:00",
-     "subject": "Merge fix/missing-rules (M16 Frog Enclave Defense, Vagabond Moving with Ally)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "0d5507f",
-     "time": "2026-12-03T23:44:38+01:00",
-     "subject": "Enclave Defense (16.2.2.Ia) and Moving with Ally (9.2.9.II.b)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "dd86936",
-     "time": "2026-12-03T23:37:39+01:00",
-     "subject": "Merge fix/hireling-rule-coalition (M13 hirelings count for rule, M41 coalition partners are not enemies)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "e58d5dc",
-     "time": "2026-12-03T23:36:49+01:00",
-     "subject": "Hirelings count for rule (H.3.1); coalition partners are not enemies (9.2.8, G.8)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "75dfb5f",
-     "time": "2026-12-03T23:34:22+01:00",
-     "subject": "Merge fix/removal-triggers (M4 Field Hospitals on every removal, M31 Fears Come to Pass outside battle)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "ae2cc0c",
-     "time": "2026-12-03T23:34:03+01:00",
-     "subject": "Removal triggers on every removal path: Field Hospitals (6.2.3) + Fears Come to Pass (16.2.4)",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 130
+   "last24Count": 136
   },
   "trust": {
    "tests": {
