@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T11:50:36.436Z",
+ "generatedAt": "2026-12-04T12:00:36.431Z",
  "stages": [
   {
    "id": "reader",
@@ -4845,10 +4845,15 @@
   "release": {
    "live": "dominion-v266",
    "main": "dominion-v266",
-   "commitsSinceLive": 7
+   "commitsSinceLive": 9
   },
   "branches": {
    "list": [
+    {
+     "name": "fix/classic-rules",
+     "ahead": 2,
+     "date": "2026-12-04"
+    },
     {
      "name": "patrol",
      "ahead": 22,
@@ -4919,7 +4924,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T11:50:36.000Z",
+    "lastRun": "2026-12-04T12:00:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5035,10 +5040,20 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 107
+     "commits": 109
     }
    ],
    "latest": [
+    {
+     "hash": "bfe8eb1",
+     "date": "2026-12-04",
+     "subject": "Merge fix/out-bp-of (Bone Patrol Guard Dogs + quick setup, Order of the Forest High Priests to The Altar on sweeps, Altar bird, quick setup;"
+    },
+    {
+     "hash": "7d9a3b4",
+     "date": "2026-12-04",
+     "subject": "fix(Bone Patrol, Order of the Forest): Guard Dogs needs the giver's pieces, quick setups per Law, Martyrs on sweeps, Bird martyr"
+    },
     {
      "hash": "0b9c134",
      "date": "2026-12-04",
@@ -5078,19 +5093,23 @@
      "hash": "d4ffcb7",
      "date": "2026-12-04",
      "subject": "Deploy: SW v266 (Doomed Expansion + online start fix)"
-    },
-    {
-     "hash": "2eafd92",
-     "date": "2026-12-04",
-     "subject": "fix(fan HUD): Craft tile off when no hand card can be crafted (4 factions)"
-    },
-    {
-     "hash": "e7788c2",
-     "date": "2026-12-04",
-     "subject": "fix(online): no online game could start (Firebase refused cost: undefined)"
     }
    ],
    "last24": [
+    {
+     "hash": "bfe8eb1",
+     "time": "2026-12-04T12:57:18+01:00",
+     "subject": "Merge fix/out-bp-of (Bone Patrol Guard Dogs + quick setup, Order of the Forest High Priests to The Altar on sweeps, Altar bird, quick setup;",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "7d9a3b4",
+     "time": "2026-12-04T12:57:04+01:00",
+     "subject": "fix(Bone Patrol, Order of the Forest): Guard Dogs needs the giver's pieces, quick setups per Law, Martyrs on sweeps, Bird martyr",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "0b9c134",
      "time": "2026-12-04T12:48:38+01:00",
@@ -5496,23 +5515,9 @@
      "subject": "Legends Castles D5.1 I: the survivor over 3 may move out at no cost (human picker, bot moves out)",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "9ba9bee",
-     "time": "2026-12-04T01:48:33+01:00",
-     "subject": "Merge fix/doomed-maps-other (Spaceballs, Urban + Legends from the PnP boards, Unsettled limit, Maximum Corvige, Twelve Colonies, start-corne",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "1f86e67",
-     "time": "2026-12-04T01:48:14+01:00",
-     "subject": "Legends: The Fifth Ruin (D5.2) and Ring capture rules (D5.R.3), Ring Rule lobby choice synced online, Spanish labels",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 182
+   "last24Count": 180
   },
   "trust": {
    "tests": {
