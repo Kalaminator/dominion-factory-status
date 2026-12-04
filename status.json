@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T08:40:17.980Z",
+ "generatedAt": "2026-12-04T08:50:36.411Z",
  "stages": [
   {
    "id": "reader",
@@ -4845,7 +4845,7 @@
   "release": {
    "live": "dominion-v264",
    "main": "dominion-v264",
-   "commitsSinceLive": 104
+   "commitsSinceLive": 107
   },
   "branches": {
    "list": [
@@ -4919,7 +4919,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T08:40:17.000Z",
+    "lastRun": "2026-12-04T08:50:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5035,10 +5035,25 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 89
+     "commits": 92
     }
    ],
    "latest": [
+    {
+     "hash": "b2026ae",
+     "date": "2026-12-04",
+     "subject": "skin hashes: re-record Inferno + Urban after the user-approved Doomed re-bakes"
+    },
+    {
+     "hash": "9babd29",
+     "date": "2026-12-04",
+     "subject": "Merge art-spaceballs (Spaceballs 2D skin + thumb: sky biome space control)"
+    },
+    {
+     "hash": "78ddc97",
+     "date": "2026-12-04",
+     "subject": "art(spaceballs): first skin + thumb, planets in a starfield (Wildweave sky biome, new space control)"
+    },
     {
      "hash": "f092fd9",
      "date": "2026-12-04",
@@ -5073,24 +5088,30 @@
      "hash": "5bfaa6d",
      "date": "2026-12-04",
      "subject": "Merge fix/doomed-dv-online (DV Deal any time + online, bot Doomed board, Con bounty, Berserker choice, online Deep Woods per-seat picks)"
-    },
-    {
-     "hash": "f6dc8a5",
-     "date": "2026-12-04",
-     "subject": "Doomed Vagabond: Deal any time + asked on the partner's own screen, bot picks the board and offers deals, Con scores Collect Bounties; Berse"
-    },
-    {
-     "hash": "9dfcfbe",
-     "date": "2026-12-04",
-     "subject": "Merge fix/doomed-free-place (Overreach II free placement offers every faction's pieces)"
-    },
-    {
-     "hash": "986ed70",
-     "date": "2026-12-04",
-     "subject": "Corporate Overreach II: free placement offers every faction's pieces"
     }
    ],
    "last24": [
+    {
+     "hash": "b2026ae",
+     "time": "2026-12-04T09:45:54+01:00",
+     "subject": "skin hashes: re-record Inferno + Urban after the user-approved Doomed re-bakes",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "9babd29",
+     "time": "2026-12-04T09:45:47+01:00",
+     "subject": "Merge art-spaceballs (Spaceballs 2D skin + thumb: sky biome space control)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "78ddc97",
+     "time": "2026-12-04T09:45:30+01:00",
+     "subject": "art(spaceballs): first skin + thumb, planets in a starfield (Wildweave sky biome, new space control)",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "f092fd9",
      "time": "2026-12-04T09:35:31+01:00",
@@ -5489,30 +5510,9 @@
      "subject": "Doomed Knave Captains: wire Bard, Barkeep, Berserker, Blacksmith, Swindler, Zealot abilities",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "d1c7069",
-     "time": "2026-12-04T01:14:59+01:00",
-     "subject": "Doomed turnlings: move passives (Bug carry, Caravan carry + draw, Golden Knight hit on entry, Infectious Spirit placement)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "d911286",
-     "time": "2026-12-04T01:10:44+01:00",
-     "subject": "Merge fix/doomed-vagabond (7 Doomed Vagabond characters, Doomed Captains data)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "f334998",
-     "time": "2026-12-04T01:09:19+01:00",
-     "subject": "Merge fix/doomed-turnlings (turnling gain rule, 8 Doomed turnlings part 1)",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 169
+   "last24Count": 172
   },
   "trust": {
    "tests": {
