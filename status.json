@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T11:40:36.423Z",
+ "generatedAt": "2026-12-04T11:50:36.436Z",
  "stages": [
   {
    "id": "reader",
@@ -4845,7 +4845,7 @@
   "release": {
    "live": "dominion-v266",
    "main": "dominion-v266",
-   "commitsSinceLive": 5
+   "commitsSinceLive": 7
   },
   "branches": {
    "list": [
@@ -4919,7 +4919,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T11:40:36.000Z",
+    "lastRun": "2026-12-04T11:50:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5035,10 +5035,20 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 105
+     "commits": 107
     }
    ],
    "latest": [
+    {
+     "hash": "0b9c134",
+     "date": "2026-12-04",
+     "subject": "Merge fix/out-wm-2 (Winged Menace: Nexus + Caves, tracks, Spawn, Scatter, Swoop, Explore, Bite, Dark Passage, Advanced Setup card; Guano par"
+    },
+    {
+     "hash": "6372f45",
+     "date": "2026-12-04",
+     "subject": "fix(Winged Menace): Nexus clearing + Caves, Spawn/tracks, Guano, Scatter, Swoop, Explore, Bite, Dark Passage, Advanced Setup"
+    },
     {
      "hash": "40e1b97",
      "date": "2026-12-04",
@@ -5078,19 +5088,23 @@
      "hash": "e7788c2",
      "date": "2026-12-04",
      "subject": "fix(online): no online game could start (Firebase refused cost: undefined)"
-    },
-    {
-     "hash": "9928bbc",
-     "date": "2026-12-04",
-     "subject": "deploy-hetzner: fail when the host is not a Firebase Auth authorized domain"
-    },
-    {
-     "hash": "0ba31ea",
-     "date": "2026-12-04",
-     "subject": "tests: fix 4 night-test failures from the Doomed work"
     }
    ],
    "last24": [
+    {
+     "hash": "0b9c134",
+     "time": "2026-12-04T12:48:38+01:00",
+     "subject": "Merge fix/out-wm-2 (Winged Menace: Nexus + Caves, tracks, Spawn, Scatter, Swoop, Explore, Bite, Dark Passage, Advanced Setup card; Guano par",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "6372f45",
+     "time": "2026-12-04T12:46:53+01:00",
+     "subject": "fix(Winged Menace): Nexus clearing + Caves, Spawn/tracks, Guano, Scatter, Swoop, Explore, Bite, Dark Passage, Advanced Setup",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "40e1b97",
      "time": "2026-12-04T12:37:17+01:00",
@@ -5496,23 +5510,9 @@
      "subject": "Legends: The Fifth Ruin (D5.2) and Ring capture rules (D5.R.3), Ring Rule lobby choice synced online, Spanish labels",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "697892d",
-     "time": "2026-12-04T01:48:14+01:00",
-     "subject": "Doomed maps: Spaceballs giant map, Urban + Legends from the PnP boards, Deep Woods Golden Reminders",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "a9dde71",
-     "time": "2026-12-04T01:40:57+01:00",
-     "subject": "Merge fix/doomed-legends (Legends scenario space, Castles & Catacombs, lobby option)",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 184
+   "last24Count": 182
   },
   "trust": {
    "tests": {
