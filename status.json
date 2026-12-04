@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T01:10:36.429Z",
+ "generatedAt": "2026-12-04T01:20:36.449Z",
  "stages": [
   {
    "id": "reader",
@@ -4845,10 +4845,15 @@
   "release": {
    "live": "dominion-v264",
    "main": "dominion-v264",
-   "commitsSinceLive": 74
+   "commitsSinceLive": 77
   },
   "branches": {
    "list": [
+    {
+     "name": "fix/doomed-legends-5",
+     "ahead": 1,
+     "date": "2026-12-04"
+    },
     {
      "name": "patrol",
      "ahead": 22,
@@ -4919,7 +4924,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T01:10:36.000Z",
+    "lastRun": "2026-12-04T01:20:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5035,10 +5040,25 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 59
+     "commits": 62
     }
    ],
    "latest": [
+    {
+     "hash": "df76542",
+     "date": "2026-12-04",
+     "subject": "Merge fix/doomed-deepwoods (all clearings Unsettled, wild/1 slot, 2-piece cap everywhere, Settler tile draw, setup Settle)"
+    },
+    {
+     "hash": "4c89d8e",
+     "date": "2026-12-04",
+     "subject": "Deep Woods map rules: Unsettled = wild + 1 slot, 2-piece cap on every move/placement, random tile draw, setup draw 5/6 + Settle + keep 3"
+    },
+    {
+     "hash": "c78a7e0",
+     "date": "2026-12-04",
+     "subject": "lobby: Solar Slingshots row wraps on phones (ran 256px past a 390px screen) + real-Chromium guard"
+    },
     {
      "hash": "7fb94dd",
      "date": "2026-12-04",
@@ -5073,24 +5093,30 @@
      "hash": "710889d",
      "date": "2026-12-04",
      "subject": "Spaceballs Solar Slingshot choice + Supernova lobby toggle; Twelve Colonies type in the lobby carousel"
-    },
-    {
-     "hash": "0ba8b75",
-     "date": "2026-12-04",
-     "subject": "Merge fix/doomed-legends-2 (Fifth Ruin, Ring capture rules + lobby choice, Castles survivor move-out, Spanish labels)"
-    },
-    {
-     "hash": "b3510a6",
-     "date": "2026-12-04",
-     "subject": "test-setup-card-fixes: Vagabond pool read from VAGABOND_CHARS (19 with the Doomed characters), not a hard-coded 12"
-    },
-    {
-     "hash": "644f317",
-     "date": "2026-12-04",
-     "subject": "Legends Castles D5.1 I: the survivor over 3 may move out at no cost (human picker, bot moves out)"
     }
    ],
    "last24": [
+    {
+     "hash": "df76542",
+     "time": "2026-12-04T02:20:27+01:00",
+     "subject": "Merge fix/doomed-deepwoods (all clearings Unsettled, wild/1 slot, 2-piece cap everywhere, Settler tile draw, setup Settle)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "4c89d8e",
+     "time": "2026-12-04T02:20:16+01:00",
+     "subject": "Deep Woods map rules: Unsettled = wild + 1 slot, 2-piece cap on every move/placement, random tile draw, setup draw 5/6 + Settle + keep 3",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "c78a7e0",
+     "time": "2026-12-04T02:19:58+01:00",
+     "subject": "lobby: Solar Slingshots row wraps on phones (ran 256px past a 390px screen) + real-Chromium guard",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "7fb94dd",
      "time": "2026-12-04T02:08:52+01:00",
@@ -5489,30 +5515,9 @@
      "subject": "Merge fix/hireling-control (Law H.1 hireling control die and markers)",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "e88e6ee",
-     "time": "2026-12-04T00:03:30+01:00",
-     "subject": "hireling control die: faces from the official digital game's sprites (1g+1r, 2g+1r, 2g+2r), even split pending the physical die",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "2814741",
-     "time": "2026-12-04T00:00:37+01:00",
-     "subject": "Hireling control by the Law (H.1, M22): supply, 4/8/12 markers, control die, hand-over",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "1b690e9",
-     "time": "2026-12-03T23:58:50+01:00",
-     "subject": "Merge fix/enclave-online-keep (Enclave Defense hit split choice, online Keep in a corner)",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 141
+   "last24Count": 144
   },
   "trust": {
    "tests": {
