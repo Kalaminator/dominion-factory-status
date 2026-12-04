@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T12:40:20.381Z",
+ "generatedAt": "2026-12-04T12:50:36.587Z",
  "stages": [
   {
    "id": "reader",
@@ -4725,15 +4725,10 @@
   "release": {
    "live": "dominion-v266",
    "main": "dominion-v266",
-   "commitsSinceLive": 24
+   "commitsSinceLive": 31
   },
   "branches": {
    "list": [
-    {
-     "name": "fix/online-play",
-     "ahead": 1,
-     "date": "2026-12-04"
-    },
     {
      "name": "patrol",
      "ahead": 22,
@@ -4804,7 +4799,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T12:40:20.000Z",
+    "lastRun": "2026-12-04T12:50:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4920,14 +4915,49 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 124
+     "commits": 131
     }
    ],
    "latest": [
     {
+     "hash": "2b3bca9",
+     "date": "2026-12-04",
+     "subject": "Merge art-wastelands (Wastelands skin v2, thumb, ground, 3D board for the Outsiders 12-clearing layout)"
+    },
+    {
+     "hash": "dce8541",
+     "date": "2026-12-04",
+     "subject": "art(wastelands): re-bake skin, thumb, ground + 3D board for the Outsiders layout"
+    },
+    {
+     "hash": "6d198ca",
+     "date": "2026-12-04",
+     "subject": "Merge fix/online-play (online loader refills empty lists at any depth: Eyrie Decree stall; live 2-browser check tools/test-online-play-live."
+    },
+    {
+     "hash": "19f0916",
+     "date": "2026-12-04",
+     "subject": "test-online-play-live: rev/tx/rejection probes, docs; worries: online Advanced Setup, Vagabond pick not awaited"
+    },
+    {
+     "hash": "40a25a6",
+     "date": "2026-12-04",
+     "subject": "Merge fix/out-ur-deck (Upstarts & Renegades: printed craft costs, 7 cards as printed; part 1)"
+    },
+    {
+     "hash": "55188a1",
+     "date": "2026-12-04",
+     "subject": "fix(U&R deck): printed craft costs, Birdy Boom-Boom!, Escorts reach, Prophetic Sight, Salt Factory, Cobbler Commander, Trailblazers, Field M"
+    },
+    {
      "hash": "9e4565b",
      "date": "2026-12-04",
      "subject": "maps3d: drop the stale Wastelands 3D board (old 13-clearing layout; the game no longer lists it until a re-bake)"
+    },
+    {
+     "hash": "e5c97e3",
+     "date": "2026-12-04",
+     "subject": "fix(online): refill nested wire holes (half-empty Eyrie Decree threw on decreeAdd); live two-browser play check"
     },
     {
      "hash": "fa1cd06",
@@ -4938,48 +4968,62 @@
      "hash": "b2c9e8c",
      "date": "2026-12-04",
      "subject": "fix(Wastelands): rebuild the map from the Outsiders board, Water economy, Barren Trails, no Oasis"
-    },
-    {
-     "hash": "d9fdedc",
-     "date": "2026-12-04",
-     "subject": "test-online-draft: load lobbyFactionKey from state-lobby.js (classic-rules merge)"
-    },
-    {
-     "hash": "1384382",
-     "date": "2026-12-04",
-     "subject": "Merge fix/classic-rules (one game collection: Official/Ultimate selector gone, every faction/map/deck/hireling shown; Classic rules switch i"
-    },
-    {
-     "hash": "7b7b48f",
-     "date": "2026-12-04",
-     "subject": "Merge fix/out-deepwoods (Deep Woods map rebuilt from the Outsiders board: 12 clearings, ruins, river + bridges; Settler suit, bots without S"
-    },
-    {
-     "hash": "c588868",
-     "date": "2026-12-04",
-     "subject": "fix(Deep Woods): rebuild the map from the Outsiders print-and-play board, Settler suit, bots without Settling"
-    },
-    {
-     "hash": "4c227f8",
-     "date": "2026-12-04",
-     "subject": "Merge fix/out-tc-omt (Twelve Colonies: failed Law leaves the game, Omnius Exitus, quick setup; Old Man Tinker: Do-Over with the setup card, "
-    },
-    {
-     "hash": "a8cba87",
-     "date": "2026-12-04",
-     "subject": "fix(Twelve Colonies, Old Man Tinker): failed Law leaves the game, Omnius pawn, quick setup, Do-Over card, Made of Metal pick"
-    },
-    {
-     "hash": "d0a6659",
-     "date": "2026-12-04",
-     "subject": "docs(worries): two Classic rules questions for the user"
     }
    ],
    "last24": [
     {
+     "hash": "2b3bca9",
+     "time": "2026-12-04T13:49:37+01:00",
+     "subject": "Merge art-wastelands (Wastelands skin v2, thumb, ground, 3D board for the Outsiders 12-clearing layout)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "dce8541",
+     "time": "2026-12-04T13:49:24+01:00",
+     "subject": "art(wastelands): re-bake skin, thumb, ground + 3D board for the Outsiders layout",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "6d198ca",
+     "time": "2026-12-04T13:47:24+01:00",
+     "subject": "Merge fix/online-play (online loader refills empty lists at any depth: Eyrie Decree stall; live 2-browser check tools/test-online-play-live.",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "19f0916",
+     "time": "2026-12-04T13:46:53+01:00",
+     "subject": "test-online-play-live: rev/tx/rejection probes, docs; worries: online Advanced Setup, Vagabond pick not awaited",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "40a25a6",
+     "time": "2026-12-04T13:42:10+01:00",
+     "subject": "Merge fix/out-ur-deck (Upstarts & Renegades: printed craft costs, 7 cards as printed; part 1)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "55188a1",
+     "time": "2026-12-04T13:41:51+01:00",
+     "subject": "fix(U&R deck): printed craft costs, Birdy Boom-Boom!, Escorts reach, Prophetic Sight, Salt Factory, Cobbler Commander, Trailblazers, Field M",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
      "hash": "9e4565b",
      "time": "2026-12-04T13:35:51+01:00",
      "subject": "maps3d: drop the stale Wastelands 3D board (old 13-clearing layout; the game no longer lists it until a re-bake)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "e5c97e3",
+     "time": "2026-12-04T13:34:19+01:00",
+     "subject": "fix(online): refill nested wire holes (half-empty Eyrie Decree threw on decreeAdd); live two-browser play check",
      "agent": "lead",
      "branch": "main"
     },
@@ -5344,55 +5388,6 @@
      "hash": "de18a6a",
      "time": "2026-12-04T02:37:14+01:00",
      "subject": "Legends: Friendship Ring, Bonafied Prince, The Precious, Power of the Schwartz; Seizure outside battle; Inferno Fyre river cut",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "67dfded",
-     "time": "2026-12-04T02:35:23+01:00",
-     "subject": "Deep Woods setup (DW.2): human seats pick the Settler card and the cards they return; online host deals 5 and runs the setup Settle",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "7fa2242",
-     "time": "2026-12-04T02:29:43+01:00",
-     "subject": "Merge fix/doomed-choices (treaty hit split, Cardinals hit split + opt-out, Book of Names marker/Infamy, fan reveals via revealFromHand)",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "381bd42",
-     "time": "2026-12-04T02:29:19+01:00",
-     "subject": "Fan factions reveal from hand through revealFromHand (own pile arg) so Whisperers Favored counts them; guard fails a bare reveal-pile push",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "ddc7969",
-     "time": "2026-12-04T02:26:09+01:00",
-     "subject": "Book of Names: half Infamy from the booked player, its marker never flips (Law of Doom D3.1.2 II)",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "c0464b6",
-     "time": "2026-12-04T02:25:13+01:00",
-     "subject": "Vagabond + Eyrie's End Cardinals: human splits hits between Cardinals and items, may leave them out attacking the End (EE.2.3.II)",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "d15fcae",
-     "time": "2026-12-04T02:23:36+01:00",
-     "subject": "Marquistadors: defender splits hits between treaties and warriors (Law of Doom DM.2.3.I example C)",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "acd0e69",
-     "time": "2026-12-04T02:23:11+01:00",
-     "subject": "Merge fix/doomed-legends-5 (My Lil' Inferno, Catacombs challenge, Pickpockets, Seizure option, 4 Ring rules, rare-item choice, ruin fill ord",
      "agent": "lead",
      "branch": "feedback"
     }
@@ -6319,6 +6314,40 @@
  },
  "feedbackAvailable": true,
  "questions": [
+  {
+   "number": 163,
+   "state": "open",
+   "title": "[wastelands] The Wastelands skin, thumb and 3D board show the old 13-clearing layout; the map now dr...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    },
+    {
+     "name": "q:raw"
+    }
+   ],
+   "body": "The Wastelands skin, thumb and 3D board show the old 13-clearing layout; the map now draws as a plain board. Re-bake the skin for the new layout?\n\nLedger rows: Vault/maps/wastelands.md\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: f97cf4cd376d"
+  },
+  {
+   "number": 162,
+   "state": "open",
+   "title": "[wastelands] Wastelands Water: the turn's Water is taken automatically, Surrender (Water instead of ...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    },
+    {
+     "name": "q:raw"
+    }
+   ],
+   "body": "Wastelands Water: the turn's Water is taken automatically, Surrender (Water instead of the VP) is a standing toggle on the action panel, and Seizure counts only pieces removed in battle. Built as read, please confirm, or a per-piece prompt and non-battle removals are next.\n\nLedger rows: Vault/decision-log.md Wastelands\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 4d7beb9c6fd8"
+  },
   {
    "number": 161,
    "state": "open",
