@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T13:10:36.463Z",
+ "generatedAt": "2026-12-04T13:20:36.460Z",
  "stages": [
   {
    "id": "reader",
@@ -4725,10 +4725,15 @@
   "release": {
    "live": "dominion-v266",
    "main": "dominion-v266",
-   "commitsSinceLive": 39
+   "commitsSinceLive": 41
   },
   "branches": {
    "list": [
+    {
+     "name": "fix/grouch-edition",
+     "ahead": 1,
+     "date": "2026-12-04"
+    },
     {
      "name": "patrol",
      "ahead": 22,
@@ -4799,7 +4804,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T13:10:36.000Z",
+    "lastRun": "2026-12-04T13:20:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4915,10 +4920,20 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 139
+     "commits": 141
     }
    ],
    "latest": [
+    {
+     "hash": "00dbad6",
+     "date": "2026-12-04",
+     "subject": "Merge fix/out-ur-deck-2 (Upstarts & Renegades part 2: Murder Hawk, Tagalongs, Cooperative Housing, Coordinated Movement, Peace Offering, Bar"
+    },
+    {
+     "hash": "f99bb98",
+     "date": "2026-12-04",
+     "subject": "fix(ur-deck): Murder Hawk, Tagalongs, Cooperative Housing, Coordinated Movement, Peace Offering, Baron Von Costume as printed; Escort strike"
+    },
     {
      "hash": "0e72ec8",
      "date": "2026-12-04",
@@ -4958,19 +4973,23 @@
      "hash": "fc29bdb",
      "date": "2026-12-04",
      "subject": "feat(visits): server visit counter (Caddy log + hourly script) and Visitors card on the factory Overview"
-    },
-    {
-     "hash": "2b3bca9",
-     "date": "2026-12-04",
-     "subject": "Merge art-wastelands (Wastelands skin v2, thumb, ground, 3D board for the Outsiders 12-clearing layout)"
-    },
-    {
-     "hash": "dce8541",
-     "date": "2026-12-04",
-     "subject": "art(wastelands): re-bake skin, thumb, ground + 3D board for the Outsiders layout"
     }
    ],
    "last24": [
+    {
+     "hash": "00dbad6",
+     "time": "2026-12-04T14:13:29+01:00",
+     "subject": "Merge fix/out-ur-deck-2 (Upstarts & Renegades part 2: Murder Hawk, Tagalongs, Cooperative Housing, Coordinated Movement, Peace Offering, Bar",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "f99bb98",
+     "time": "2026-12-04T14:13:19+01:00",
+     "subject": "fix(ur-deck): Murder Hawk, Tagalongs, Cooperative Housing, Coordinated Movement, Peace Offering, Baron Von Costume as printed; Escort strike",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "0e72ec8",
      "time": "2026-12-04T14:07:15+01:00",
@@ -5376,23 +5395,9 @@
      "subject": "Doomed Vagabond: Deal any time + asked on the partner's own screen, bot picks the board and offers deals, Con scores Collect Bounties; Berse",
      "agent": "lead",
      "branch": "feedback"
-    },
-    {
-     "hash": "9dfcfbe",
-     "time": "2026-12-04T02:55:06+01:00",
-     "subject": "Merge fix/doomed-free-place (Overreach II free placement offers every faction's pieces)",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "986ed70",
-     "time": "2026-12-04T02:54:50+01:00",
-     "subject": "Corporate Overreach II: free placement offers every faction's pieces",
-     "agent": "lead",
-     "branch": "feedback"
     }
    ],
-   "last24Count": 170
+   "last24Count": 165
   },
   "trust": {
    "tests": {
@@ -6480,6 +6485,40 @@
  },
  "feedbackAvailable": true,
  "questions": [
+  {
+   "number": 172,
+   "state": "open",
+   "title": "[wingedmenace] The Guano check now also runs after any change (crafted cards, other factions moving Me...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    },
+    {
+     "name": "q:raw"
+    }
+   ],
+   "body": "The Guano check now also runs after any change (crafted cards, other factions moving Menace warriors). When it finds Menace above four in a clearing with no Guano left or in the Keep, the extra warriors go back to Menace's supply, because the move is already done; a card that removes enemy pieces outside battle cannot remove Guano.\n\nLedger rows: Vault/fan-factions/winged_menace.md Known gaps\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 5936f2b7b700"
+  },
+  {
+   "number": 171,
+   "state": "open",
+   "title": "[outsiders] The Grouch's Scram!",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    },
+    {
+     "name": "q:raw"
+    }
+   ],
+   "body": "The Grouch's Scram! differs between the Outsiders card (you move the enemies, no limit) and the Doomed reprint (the enemies move, once). Built as the Doomed reprint, please confirm. Each enemy's destination is picked for it automatically.\n\nLedger rows: Vault/decision-log.md grouch-edition\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 5b5a7a988486"
+  },
   {
    "number": 170,
    "state": "open",
