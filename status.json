@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T09:00:36.424Z",
+ "generatedAt": "2026-12-04T09:10:36.421Z",
  "stages": [
   {
    "id": "reader",
@@ -4845,7 +4845,7 @@
   "release": {
    "live": "dominion-v264",
    "main": "dominion-v265",
-   "commitsSinceLive": 110
+   "commitsSinceLive": 112
   },
   "branches": {
    "list": [
@@ -4919,7 +4919,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T09:00:36.000Z",
+    "lastRun": "2026-12-04T09:10:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4930,8 +4930,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T08:35:36.000Z",
-    "nextRun": "2026-12-04T09:05:00.000Z",
+    "lastRun": "2026-12-04T09:05:36.000Z",
+    "nextRun": "2026-12-04T09:35:00.000Z",
     "lastNote": null
    },
    {
@@ -5035,10 +5035,20 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 95
+     "commits": 97
     }
    ],
    "latest": [
+    {
+     "hash": "9928bbc",
+     "date": "2026-12-04",
+     "subject": "deploy-hetzner: fail when the host is not a Firebase Auth authorized domain"
+    },
+    {
+     "hash": "0ba31ea",
+     "date": "2026-12-04",
+     "subject": "tests: fix 4 night-test failures from the Doomed work"
+    },
     {
      "hash": "1a20096",
      "date": "2026-12-04",
@@ -5078,19 +5088,23 @@
      "hash": "4bde710",
      "date": "2026-12-04",
      "subject": "art(urban): re-bake skin, thumb, ground and 3D board for the PnP layout (12 clearings round Old Town, 3-branch canal)"
-    },
-    {
-     "hash": "0ddd209",
-     "date": "2026-12-04",
-     "subject": "Merge art-inferno (Inferno skin, thumb, ground, 3D board for the 15-clearing layout; pit levels nest like a basin)"
-    },
-    {
-     "hash": "0ac1e5a",
-     "date": "2026-12-04",
-     "subject": "art(inferno): re-bake for the 15-clearing 3-ring layout; pit terraces nest like a basin (no cliff tongue off the edge)"
     }
    ],
    "last24": [
+    {
+     "hash": "9928bbc",
+     "time": "2026-12-04T10:10:14+01:00",
+     "subject": "deploy-hetzner: fail when the host is not a Firebase Auth authorized domain",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "0ba31ea",
+     "time": "2026-12-04T10:05:30+01:00",
+     "subject": "tests: fix 4 night-test failures from the Doomed work",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "1a20096",
      "time": "2026-12-04T09:56:58+01:00",
@@ -5496,23 +5510,9 @@
      "subject": "Merge fix/doomed-turnlings-2 (turnling move effects, human pickers, Corporate Overreach, Fine Swine, Flame, second battles)",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "4417a2f",
-     "time": "2026-12-04T01:19:43+01:00",
-     "subject": "Vault: turnlings implementation notes for fix/doomed-turnlings-2",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "9a51d89",
-     "time": "2026-12-04T01:19:29+01:00",
-     "subject": "Doomed turnlings: card choices with a human picker, Corporate Overreach, Flame move, Fine Swine hits + removal, move-and-battle options, Fra",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 175
+   "last24Count": 177
   },
   "trust": {
    "tests": {
