@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T01:00:36.415Z",
+ "generatedAt": "2026-12-04T01:10:36.429Z",
  "stages": [
   {
    "id": "reader",
@@ -4845,15 +4845,10 @@
   "release": {
    "live": "dominion-v264",
    "main": "dominion-v264",
-   "commitsSinceLive": 69
+   "commitsSinceLive": 74
   },
   "branches": {
    "list": [
-    {
-     "name": "fix/doomed-leftovers-maps",
-     "ahead": 2,
-     "date": "2026-12-04"
-    },
     {
      "name": "patrol",
      "ahead": 22,
@@ -4924,7 +4919,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T01:00:36.000Z",
+    "lastRun": "2026-12-04T01:10:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4935,8 +4930,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T00:35:36.000Z",
-    "nextRun": "2026-12-04T01:05:00.000Z",
+    "lastRun": "2026-12-04T01:05:36.000Z",
+    "nextRun": "2026-12-04T01:35:00.000Z",
     "lastNote": null
    },
    {
@@ -5040,10 +5035,30 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 54
+     "commits": 59
     }
    ],
    "latest": [
+    {
+     "hash": "7fb94dd",
+     "date": "2026-12-04",
+     "subject": "Merge fix/doomed-legends-4 (Hunt the Legend, monster weapons, monster hits on buildings/tokens, bot Appease, Shadowmaw)"
+    },
+    {
+     "hash": "fc82d3e",
+     "date": "2026-12-04",
+     "subject": "Legends: Hunt the Legend (D5.4), Legendary Weapons (card backs), monster hits on buildings/tokens, bots Appease, Shadowmaw with a Rabbit's P"
+    },
+    {
+     "hash": "dd516a3",
+     "date": "2026-12-04",
+     "subject": "Merge fix/doomed-leftovers-maps (Supernova + slingshot choice, Deep Woods Settle, Twelve Colonies type by seat count)"
+    },
+    {
+     "hash": "f84415a",
+     "date": "2026-12-04",
+     "subject": "Deep Woods Settle action (DW.5), humans and bots"
+    },
     {
      "hash": "9690475",
      "date": "2026-12-04",
@@ -5053,6 +5068,11 @@
      "hash": "ff6a0ee",
      "date": "2026-12-04",
      "subject": "Legends: Dark Rituals (D5.3) + Legendary Monsters (D5.M): health/GHOST, Block + Pay to Appease, roam each Evening, slay + weapon, Control th"
+    },
+    {
+     "hash": "710889d",
+     "date": "2026-12-04",
+     "subject": "Spaceballs Solar Slingshot choice + Supernova lobby toggle; Twelve Colonies type in the lobby carousel"
     },
     {
      "hash": "0ba8b75",
@@ -5068,34 +5088,37 @@
      "hash": "644f317",
      "date": "2026-12-04",
      "subject": "Legends Castles D5.1 I: the survivor over 3 may move out at no cost (human picker, bot moves out)"
-    },
-    {
-     "hash": "9ba9bee",
-     "date": "2026-12-04",
-     "subject": "Merge fix/doomed-maps-other (Spaceballs, Urban + Legends from the PnP boards, Unsettled limit, Maximum Corvige, Twelve Colonies, start-corne"
-    },
-    {
-     "hash": "1f86e67",
-     "date": "2026-12-04",
-     "subject": "Legends: The Fifth Ruin (D5.2) and Ring capture rules (D5.R.3), Ring Rule lobby choice synced online, Spanish labels"
-    },
-    {
-     "hash": "697892d",
-     "date": "2026-12-04",
-     "subject": "Doomed maps: Spaceballs giant map, Urban + Legends from the PnP boards, Deep Woods Golden Reminders"
-    },
-    {
-     "hash": "a9dde71",
-     "date": "2026-12-04",
-     "subject": "Merge fix/doomed-legends (Legends scenario space, Castles & Catacombs, lobby option)"
-    },
-    {
-     "hash": "d1b6aaa",
-     "date": "2026-12-04",
-     "subject": "Legends scenarios: lobby option, scenario space, Castles & Catacombs (Law of Doom D5.0, D5.1)"
     }
    ],
    "last24": [
+    {
+     "hash": "7fb94dd",
+     "time": "2026-12-04T02:08:52+01:00",
+     "subject": "Merge fix/doomed-legends-4 (Hunt the Legend, monster weapons, monster hits on buildings/tokens, bot Appease, Shadowmaw)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "fc82d3e",
+     "time": "2026-12-04T02:08:18+01:00",
+     "subject": "Legends: Hunt the Legend (D5.4), Legendary Weapons (card backs), monster hits on buildings/tokens, bots Appease, Shadowmaw with a Rabbit's P",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "dd516a3",
+     "time": "2026-12-04T02:02:25+01:00",
+     "subject": "Merge fix/doomed-leftovers-maps (Supernova + slingshot choice, Deep Woods Settle, Twelve Colonies type by seat count)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "f84415a",
+     "time": "2026-12-04T02:00:17+01:00",
+     "subject": "Deep Woods Settle action (DW.5), humans and bots",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "9690475",
      "time": "2026-12-04T01:59:05+01:00",
@@ -5107,6 +5130,13 @@
      "hash": "ff6a0ee",
      "time": "2026-12-04T01:58:38+01:00",
      "subject": "Legends: Dark Rituals (D5.3) + Legendary Monsters (D5.M): health/GHOST, Block + Pay to Appease, roam each Evening, slay + weapon, Control th",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "710889d",
+     "time": "2026-12-04T01:56:45+01:00",
+     "subject": "Spaceballs Solar Slingshot choice + Supernova lobby toggle; Twelve Colonies type in the lobby carousel",
      "agent": "lead",
      "branch": "main"
     },
@@ -5480,44 +5510,9 @@
      "subject": "Merge fix/enclave-online-keep (Enclave Defense hit split choice, online Keep in a corner)",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "dcd257b",
-     "time": "2026-12-03T23:58:42+01:00",
-     "subject": "Vault: Doomed Expansion notes from the Law of Doom (factions, vagabonds, maps, decks, turnlings, scenarios) + gap report",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "d32c113",
-     "time": "2026-12-03T23:58:33+01:00",
-     "subject": "Enclave Defense mix choice (16.2.2.Ib) and online Keep in a corner (6.3.2)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "0785d4c",
-     "time": "2026-12-03T23:52:48+01:00",
-     "subject": "Vault/PDF: Law of Doom text (Doomed Expansion PnP); ignore the 1.6 GB PnP source folder",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "96e59fa",
-     "time": "2026-12-03T23:49:11+01:00",
-     "subject": "Merge fix/small-rules (Open Closed Path, Crossbow vs coalition, Rest text, Keep in a corner)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "b3c2f05",
-     "time": "2026-12-03T23:48:55+01:00",
-     "subject": "Small rules fixes: Open Closed Path (M.4.3), crossbow vs coalition, Rest text, quick-setup Keep in a corner (M38)",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 136
+   "last24Count": 141
   },
   "trust": {
    "tests": {
