@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T02:00:36.407Z",
+ "generatedAt": "2026-12-04T02:10:36.406Z",
  "stages": [
   {
    "id": "reader",
@@ -4845,7 +4845,7 @@
   "release": {
    "live": "dominion-v264",
    "main": "dominion-v264",
-   "commitsSinceLive": 99
+   "commitsSinceLive": 100
   },
   "branches": {
    "list": [
@@ -4919,7 +4919,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T02:00:36.000Z",
+    "lastRun": "2026-12-04T02:10:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4930,8 +4930,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T01:35:36.000Z",
-    "nextRun": "2026-12-04T02:05:00.000Z",
+    "lastRun": "2026-12-04T02:05:36.000Z",
+    "nextRun": "2026-12-04T02:35:00.000Z",
     "lastNote": null
    },
    {
@@ -5035,10 +5035,15 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 84
+     "commits": 85
     }
    ],
    "latest": [
+    {
+     "hash": "73395b2",
+     "date": "2026-12-04",
+     "subject": "decision-log: Inferno staircases checked on the board (closed); Demand die entry matches the built code"
+    },
     {
      "hash": "6e7b71e",
      "date": "2026-12-04",
@@ -5083,14 +5088,16 @@
      "hash": "c2160f0",
      "date": "2026-12-04",
      "subject": "Merge fix/doomed-final (Deep Woods human setup picks + online setup Settle, Demand face II free placement, OPEN notes)"
-    },
-    {
-     "hash": "e444153",
-     "date": "2026-12-04",
-     "subject": "Corporate Overreach II: free (cost-ignoring) building or token for any faction (freePlaceOptions/freePlace); log OPEN: empty Doomed quest de"
     }
    ],
    "last24": [
+    {
+     "hash": "73395b2",
+     "time": "2026-12-04T03:01:01+01:00",
+     "subject": "decision-log: Inferno staircases checked on the board (closed); Demand die entry matches the built code",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "6e7b71e",
      "time": "2026-12-04T02:59:29+01:00",
@@ -5503,16 +5510,9 @@
      "subject": "Whisperers Guild: Midnight Instigate, Carnage on buildings/tokens, Favored on reveals, Craft by activated piece",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "83fc1e6",
-     "time": "2026-12-04T00:57:49+01:00",
-     "subject": "Merge fix/doomed-inferno (15-clearing Inferno, staircases, Lake of Fyre, Harrcifur, cover piece, 7p max)",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 166
+   "last24Count": 167
   },
   "trust": {
    "tests": {
@@ -6336,7 +6336,7 @@
    },
    "calls": {
     "today": 0,
-    "last7": 336,
+    "last7": 332,
     "perFaction": {
      "lupine_pact": 24,
      "dragon_cult": 5,
