@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T12:30:11.010Z",
+ "generatedAt": "2026-12-04T12:40:20.381Z",
  "stages": [
   {
    "id": "reader",
@@ -4725,10 +4725,15 @@
   "release": {
    "live": "dominion-v266",
    "main": "dominion-v266",
-   "commitsSinceLive": 21
+   "commitsSinceLive": 24
   },
   "branches": {
    "list": [
+    {
+     "name": "fix/online-play",
+     "ahead": 1,
+     "date": "2026-12-04"
+    },
     {
      "name": "patrol",
      "ahead": 22,
@@ -4799,7 +4804,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T12:30:10.000Z",
+    "lastRun": "2026-12-04T12:40:20.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4810,9 +4815,9 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T12:05:28.000Z",
-    "nextRun": "2026-12-04T12:35:00.000Z",
-    "lastNote": "2026-12-04T13:09:30+01:00 end: exit 0"
+    "lastRun": "2026-12-04T12:35:36.000Z",
+    "nextRun": "2026-12-04T13:05:00.000Z",
+    "lastNote": "2026-12-04T13:36:22+01:00 end: exit 0"
    },
    {
     "key": "patrol",
@@ -4915,10 +4920,25 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 121
+     "commits": 124
     }
    ],
    "latest": [
+    {
+     "hash": "9e4565b",
+     "date": "2026-12-04",
+     "subject": "maps3d: drop the stale Wastelands 3D board (old 13-clearing layout; the game no longer lists it until a re-bake)"
+    },
+    {
+     "hash": "fa1cd06",
+     "date": "2026-12-04",
+     "subject": "Merge fix/out-wastelands (Wastelands rebuilt from the Outsiders board: statues, Walled City, river + drain, Barren Trails, Water economy, no"
+    },
+    {
+     "hash": "b2c9e8c",
+     "date": "2026-12-04",
+     "subject": "fix(Wastelands): rebuild the map from the Outsiders board, Water economy, Barren Trails, no Oasis"
+    },
     {
      "hash": "d9fdedc",
      "date": "2026-12-04",
@@ -4953,79 +4973,85 @@
      "hash": "d0a6659",
      "date": "2026-12-04",
      "subject": "docs(worries): two Classic rules questions for the user"
-    },
-    {
-     "hash": "7816d9c",
-     "date": "2026-12-04",
-     "subject": "fix(lobby): Game Settings summary 'Classic rules · 30 VP' fits the 390px phone in Spanish"
-    },
-    {
-     "hash": "3d54e52",
-     "date": "2026-12-04",
-     "subject": "docs/factory/worries.md: 55 open questions + worries for the status page (Doomed, Outsiders, art, tests)"
-    },
-    {
-     "hash": "8f25fce",
-     "date": "2026-12-04",
-     "subject": "status page: Rules atlas + Fan Law tabs; WORRY rows from docs/factory/worries.md"
     }
    ],
    "last24": [
+    {
+     "hash": "9e4565b",
+     "time": "2026-12-04T13:35:51+01:00",
+     "subject": "maps3d: drop the stale Wastelands 3D board (old 13-clearing layout; the game no longer lists it until a re-bake)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "fa1cd06",
+     "time": "2026-12-04T13:33:04+01:00",
+     "subject": "Merge fix/out-wastelands (Wastelands rebuilt from the Outsiders board: statues, Walled City, river + drain, Barren Trails, Water economy, no",
+     "agent": "lead",
+     "branch": "feedback"
+    },
+    {
+     "hash": "b2c9e8c",
+     "time": "2026-12-04T13:32:47+01:00",
+     "subject": "fix(Wastelands): rebuild the map from the Outsiders board, Water economy, Barren Trails, no Oasis",
+     "agent": "lead",
+     "branch": "feedback"
+    },
     {
      "hash": "d9fdedc",
      "time": "2026-12-04T13:26:29+01:00",
      "subject": "test-online-draft: load lobbyFactionKey from state-lobby.js (classic-rules merge)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "1384382",
      "time": "2026-12-04T13:24:20+01:00",
      "subject": "Merge fix/classic-rules (one game collection: Official/Ultimate selector gone, every faction/map/deck/hireling shown; Classic rules switch i",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "7b7b48f",
      "time": "2026-12-04T13:19:46+01:00",
      "subject": "Merge fix/out-deepwoods (Deep Woods map rebuilt from the Outsiders board: 12 clearings, ruins, river + bridges; Settler suit, bots without S",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "c588868",
      "time": "2026-12-04T13:19:32+01:00",
      "subject": "fix(Deep Woods): rebuild the map from the Outsiders print-and-play board, Settler suit, bots without Settling",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "4c227f8",
      "time": "2026-12-04T13:07:47+01:00",
      "subject": "Merge fix/out-tc-omt (Twelve Colonies: failed Law leaves the game, Omnius Exitus, quick setup; Old Man Tinker: Do-Over with the setup card, ",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "a8cba87",
      "time": "2026-12-04T13:07:32+01:00",
      "subject": "fix(Twelve Colonies, Old Man Tinker): failed Law leaves the game, Omnius pawn, quick setup, Do-Over card, Made of Metal pick",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "d0a6659",
      "time": "2026-12-04T13:05:10+01:00",
      "subject": "docs(worries): two Classic rules questions for the user",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "7816d9c",
      "time": "2026-12-04T13:05:03+01:00",
      "subject": "fix(lobby): Game Settings summary 'Classic rules · 30 VP' fits the 390px phone in Spanish",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "3d54e52",
@@ -5060,14 +5086,14 @@
      "time": "2026-12-04T12:53:06+01:00",
      "subject": "fix(lobby): landmark usability waits for board-helpers.js at boot (Classic rules summary threw)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "71e826f",
      "time": "2026-12-04T12:52:13+01:00",
      "subject": "feat(lobby): one collection + a Classic rules setting",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "0b9c134",
@@ -5369,30 +5395,9 @@
      "subject": "Merge fix/doomed-legends-5 (My Lil' Inferno, Catacombs challenge, Pickpockets, Seizure option, 4 Ring rules, rare-item choice, ruin fill ord",
      "agent": "lead",
      "branch": "feedback"
-    },
-    {
-     "hash": "89ad98c",
-     "time": "2026-12-04T02:22:39+01:00",
-     "subject": "Legends: weapons' \"you may\" (Slaymore/Chainsaw save, Mauler random discard) and Investigate clearing/card picker for humans",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "df76542",
-     "time": "2026-12-04T02:20:27+01:00",
-     "subject": "Merge fix/doomed-deepwoods (all clearings Unsettled, wild/1 slot, 2-piece cap everywhere, Settler tile draw, setup Settle)",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "4c89d8e",
-     "time": "2026-12-04T02:20:16+01:00",
-     "subject": "Deep Woods map rules: Unsettled = wild + 1 slot, 2-piece cap on every move/placement, random tile draw, setup draw 5/6 + Settle + keep 3",
-     "agent": "lead",
-     "branch": "feedback"
     }
    ],
-   "last24Count": 178
+   "last24Count": 174
   },
   "trust": {
    "tests": {
@@ -6315,6 +6320,34 @@
  "feedbackAvailable": true,
  "questions": [
   {
+   "number": 161,
+   "state": "open",
+   "title": "[classic-rules] The Game Settings summary now reads \"Classic rules · 30 VP\" / \"Custom rules · 30 VP\" wi...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Is the short Game Settings line OK (\"Classic rules · 30 VP\")?\nChoice A (built now): Yes. Keep the short line, without the words \"Game Settings\".\nChoice B: No. Bring the words back and make the line fit the phone another way.\n\n---\nThe Game Settings summary now reads \"Classic rules · 30 VP\" / \"Custom rules · 30 VP\" without the words \"Game Settings\": with them it overflowed the 390px phone in Spanish by 103px. Please confirm the shorter line.\n\nLedger rows: fix/classic-rules (lobby)\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 0c8602df2a34\n"
+  },
+  {
+   "number": 160,
+   "state": "open",
+   "title": "[classic-rules] The Classic rules switch is ON on a first visit and then remembered (localStorage domin...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Should the game remember the Classic rules switch?\nChoice A (built now): Yes. It is on at first, and stays how the player left it.\nChoice B: No. It goes back to on every time the page opens.\n\n---\nThe Classic rules switch is ON on a first visit and then remembered (localStorage dominionClassicRules): a player who turns it off finds it off next time. Built as read, please confirm, or it can reset to ON on every page load.\n\nLedger rows: fix/classic-rules (lobby)\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: c6d380ee53c1\n"
+  },
+  {
    "number": 159,
    "state": "open",
    "title": "[deepwoods] S.1.7 with bots: the clearing tiles carry no suit, so a game without Settling needs sui...",
@@ -6324,12 +6357,9 @@
     },
     {
      "name": "q:open"
-    },
-    {
-     "name": "q:raw"
     }
    ],
-   "body": "S.1.7 with bots: the clearing tiles carry no suit, so a game without Settling needs suits from somewhere. Built as read, please confirm: the 12 clearing markers (4 per suit) are dealt at random, the tiles lie faceup by Priority Number. Online games still use Settling.\n\nLedger rows: Vault/decision-log.md Deep Woods bots\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 03d8007b4210"
+   "body": "Plain: On Deep Woods with bots, where do the clearing suits come from?\nChoice A (built now): The 12 clearing markers are dealt at random; online games still use Settling.\nChoice B: Bot games use Settling too, like other games.\n\n---\nS.1.7 with bots: the clearing tiles carry no suit, so a game without Settling needs suits from somewhere. Built as read, please confirm: the 12 clearing markers (4 per suit) are dealt at random, the tiles lie faceup by Priority Number. Online games still use Settling.\n\nLedger rows: Vault/decision-log.md Deep Woods bots\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 03d8007b4210\n"
   },
   {
    "number": 158,
@@ -6341,12 +6371,9 @@
     },
     {
      "name": "q:open"
-    },
-    {
-     "name": "q:raw"
     }
    ],
-   "body": "S.1.5 \"clearings touching bridges are linked by rivers\". Built as read, please confirm: the bridges sit on the edges of clearings 8, 12, 10 and 6, and the river links them along its course (8-12, 12-10, 10-6); clearings 1, 9, 11 and 3 at the far ends of the bridges are not river clearings.\n\nLedger rows: Vault/decision-log.md Deep Woods river\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: e972ff60fba9"
+   "body": "Plain: On Deep Woods, which clearings does the river link?\nChoice A (built now): Only the bridge clearings 8, 12, 10 and 6, along the river (8-12, 12-10, 10-6).\nChoice B: The clearings at both ends of each bridge (1, 9, 11 and 3 too) are river clearings.\n\n---\nS.1.5 \"clearings touching bridges are linked by rivers\". Built as read, please confirm: the bridges sit on the edges of clearings 8, 12, 10 and 6, and the river links them along its course (8-12, 12-10, 10-6); clearings 1, 9, 11 and 3 at the far ends of the bridges are not river clearings.\n\nLedger rows: Vault/decision-log.md Deep Woods river\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: e972ff60fba9\n"
   },
   {
    "number": 157,
@@ -6358,12 +6385,9 @@
     },
     {
      "name": "q:open"
-    },
-    {
-     "name": "q:raw"
     }
    ],
-   "body": "Law of Outsiders S.1.4 \"spend a card to take a matching Settler\": the Settler (one of the 12 clearing markers, 4 per suit) becomes the clearing's suit. Built as read, please confirm: the card must be of the Settler's suit, and a bird card takes a Settler of any suit still left.\n\nLedger rows: Vault/decision-log.md Deep Woods Settler\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 4d2d99e75072"
+   "body": "Plain: On Deep Woods, which card can take a Settler marker?\nChoice A (built now): A card of the Settler's suit; a bird card takes a Settler of any suit still left.\nChoice B: Only a card of the Settler's suit; a bird card cannot take one.\n\n---\nLaw of Outsiders S.1.4 \"spend a card to take a matching Settler\": the Settler (one of the 12 clearing markers, 4 per suit) becomes the clearing's suit. Built as read, please confirm: the card must be of the Settler's suit, and a bird card takes a Settler of any suit still left.\n\nLedger rows: Vault/decision-log.md Deep Woods Settler\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 4d2d99e75072\n"
   },
   {
    "number": 156,
@@ -26450,6 +26474,16 @@
   "helpers": {
    "runs": [
     {
+     "time": "2026-12-04T12:36:22.854Z",
+     "agent": "feedback",
+     "issues": [],
+     "elements": [],
+     "fresh": 56728,
+     "total": 267922,
+     "costUsd": 0.5161308,
+     "durationMs": 38557
+    },
+    {
      "time": "2026-12-04T12:09:30.906Z",
      "agent": "feedback",
      "issues": [],
@@ -27095,16 +27129,6 @@
      "total": 322083,
      "costUsd": 0.24478329999999998,
      "durationMs": 21114
-    },
-    {
-     "time": "2026-11-24T16:05:56.670Z",
-     "agent": "feedback",
-     "issues": [],
-     "elements": [],
-     "fresh": 53774,
-     "total": 262499,
-     "costUsd": 0.49366099999999996,
-     "durationMs": 38593
     }
    ],
    "perDay": [
@@ -27170,8 +27194,8 @@
     },
     {
      "day": "2026-12-04",
-     "fresh": 77843,
-     "total": 985297
+     "fresh": 134571,
+     "total": 1253219
     }
    ],
    "byElement": {
@@ -27260,8 +27284,8 @@
      "runs": 3
     }
    },
-   "fresh": 3208933,
-   "total": 70818029
+   "fresh": 3265661,
+   "total": 71085951
   },
   "check": {
    "wf_f80ad8f3-b88": {
