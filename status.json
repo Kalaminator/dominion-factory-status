@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T23:50:36.405Z",
+ "generatedAt": "2026-12-04T00:00:27.161Z",
  "stages": [
   {
    "id": "reader",
@@ -4831,7 +4831,7 @@
   "release": {
    "live": "dominion-v264",
    "main": "dominion-v264",
-   "commitsSinceLive": 36
+   "commitsSinceLive": 40
   },
   "branches": {
    "list": [
@@ -4905,7 +4905,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-03T23:50:36.000Z",
+    "lastRun": "2026-12-04T00:00:27.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4968,10 +4968,6 @@
   "activity": {
    "perDay": [
     {
-     "date": "2026-11-20",
-     "commits": 144
-    },
-    {
      "date": "2026-11-21",
      "commits": 195
     },
@@ -5022,9 +5018,33 @@
     {
      "date": "2026-12-03",
      "commits": 81
+    },
+    {
+     "date": "2026-12-04",
+     "commits": 25
     }
    ],
    "latest": [
+    {
+     "hash": "83fc1e6",
+     "date": "2026-12-04",
+     "subject": "Merge fix/doomed-inferno (15-clearing Inferno, staircases, Lake of Fyre, Harrcifur, cover piece, 7p max)"
+    },
+    {
+     "hash": "52592cf",
+     "date": "2026-12-04",
+     "subject": "Doomed Inferno map: 15 clearings in 3 rings from the PnP board, purgatories, Lake of Fyre, Harrcifur, corners, cover piece"
+    },
+    {
+     "hash": "fb6b420",
+     "date": "2026-12-04",
+     "subject": "Merge fix/doomed-whisperers-2 (WG Triggering Insight, Deeply Rooted, Salvage by suit, live Favored, Midnight Moves, Withheld Knowledge)"
+    },
+    {
+     "hash": "6cc6143",
+     "date": "2026-12-04",
+     "subject": "Whisperers Guild: Triggering Insight interrupts, Deeply Rooted rule, Salvage by suit, live Favored, Midnight Moves, Withheld Knowledge"
+    },
     {
      "hash": "1ebd25f",
      "date": "2026-12-04",
@@ -5054,29 +5074,37 @@
      "hash": "7b8aab8",
      "date": "2026-12-04",
      "subject": "offline bundle: rebuild after the Doomed Whisperers merge"
-    },
-    {
-     "hash": "4372fcb",
-     "date": "2026-12-04",
-     "subject": "Merge fix/doomed-whisperers (WG Insight markers, setup, forest warriors, Slink, Script the Story)"
-    },
-    {
-     "hash": "07b02f9",
-     "date": "2026-12-04",
-     "subject": "Whisperers Guild: 20 typed Insight markers, Standard setup, forest warriors, Script the Story, Deeply Rooted"
-    },
-    {
-     "hash": "f66e528",
-     "date": "2026-12-04",
-     "subject": "Doomed DM: Conquer moves with no enemy, treaties may take hits first, landing counts enemy pieces where all fit"
-    },
-    {
-     "hash": "50af005",
-     "date": "2026-12-04",
-     "subject": "Merge fix/doomed-dark-deck (Cursed Card + Idol, Dark Dominance, Golden Knight, Action! booster, Frankendeck)"
     }
    ],
    "last24": [
+    {
+     "hash": "83fc1e6",
+     "time": "2026-12-04T00:57:49+01:00",
+     "subject": "Merge fix/doomed-inferno (15-clearing Inferno, staircases, Lake of Fyre, Harrcifur, cover piece, 7p max)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "52592cf",
+     "time": "2026-12-04T00:57:34+01:00",
+     "subject": "Doomed Inferno map: 15 clearings in 3 rings from the PnP board, purgatories, Lake of Fyre, Harrcifur, corners, cover piece",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "fb6b420",
+     "time": "2026-12-04T00:52:24+01:00",
+     "subject": "Merge fix/doomed-whisperers-2 (WG Triggering Insight, Deeply Rooted, Salvage by suit, live Favored, Midnight Moves, Withheld Knowledge)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "6cc6143",
+     "time": "2026-12-04T00:52:07+01:00",
+     "subject": "Whisperers Guild: Triggering Insight interrupts, Deeply Rooted rule, Salvage by suit, live Favored, Midnight Moves, Withheld Knowledge",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "1ebd25f",
      "time": "2026-12-04T00:45:45+01:00",
@@ -5468,37 +5496,9 @@
      "subject": "doomsayers HUD: passes test-hud-overflow + slot shapes (End plate drawn as a nine-slice border-image, the player colour blended over it by a",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "20e9345",
-     "time": "2026-12-03T13:59:48+01:00",
-     "subject": "Merge fix-hud-farmlands (End plate shape on tablet, phone pill)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "0f191e4",
-     "time": "2026-12-03T13:59:42+01:00",
-     "subject": "farmlands HUD: End keeps its board shape on tablet, offline pill 9-slice on phone; passes test-hud-overflow + slot shapes",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "568f689",
-     "time": "2026-12-03T13:57:44+01:00",
-     "subject": "Merge fix-hud-tinker (Pieces plate repainted, slots spread)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "0dc3f8b",
-     "time": "2026-12-03T13:57:35+01:00",
-     "subject": "tinker HUD: passes test-hud-overflow + slot shapes (Pieces plate repainted as bare oak planks with gen-art, no painted sockets or toolbelt; ",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 103
+   "last24Count": 107
   },
   "trust": {
    "tests": {
@@ -6321,7 +6321,7 @@
     }
    },
    "calls": {
-    "today": 7,
+    "today": 0,
     "last7": 357,
     "perFaction": {
      "lupine_pact": 24,
