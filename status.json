@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T12:11:10.415Z",
+ "generatedAt": "2026-12-04T12:20:20.001Z",
  "stages": [
   {
    "id": "reader",
@@ -4725,7 +4725,7 @@
   "release": {
    "live": "dominion-v266",
    "main": "dominion-v266",
-   "commitsSinceLive": 13
+   "commitsSinceLive": 15
   },
   "branches": {
    "list": [
@@ -4804,8 +4804,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T12:10:03.000Z",
-    "nextRun": "2026-12-04T12:20:00.000Z",
+    "lastRun": "2026-12-04T12:20:19.000Z",
+    "nextRun": null,
     "lastNote": null
    },
    {
@@ -4920,10 +4920,20 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 113
+     "commits": 115
     }
    ],
    "latest": [
+    {
+     "hash": "7b7b48f",
+     "date": "2026-12-04",
+     "subject": "Merge fix/out-deepwoods (Deep Woods map rebuilt from the Outsiders board: 12 clearings, ruins, river + bridges; Settler suit, bots without S"
+    },
+    {
+     "hash": "c588868",
+     "date": "2026-12-04",
+     "subject": "fix(Deep Woods): rebuild the map from the Outsiders print-and-play board, Settler suit, bots without Settling"
+    },
     {
      "hash": "4c227f8",
      "date": "2026-12-04",
@@ -4963,19 +4973,23 @@
      "hash": "6372f45",
      "date": "2026-12-04",
      "subject": "fix(Winged Menace): Nexus clearing + Caves, Spawn/tracks, Guano, Scatter, Swoop, Explore, Bite, Dark Passage, Advanced Setup"
-    },
-    {
-     "hash": "40e1b97",
-     "date": "2026-12-04",
-     "subject": "Merge fix/out-cc (Croakers Coven: 8 Magic, Resurrection hears every shared removal, Teleport per piece, Fireball picks; Law of Outsiders CC)"
-    },
-    {
-     "hash": "ef75fb5",
-     "date": "2026-12-04",
-     "subject": "Merge fix/out-wm-1 (Winged Menace: hidden Active Card, Fright moves warriors, Squatters, Swarm; Law of Outsiders WM)"
     }
    ],
    "last24": [
+    {
+     "hash": "7b7b48f",
+     "time": "2026-12-04T13:19:46+01:00",
+     "subject": "Merge fix/out-deepwoods (Deep Woods map rebuilt from the Outsiders board: 12 clearings, ruins, river + bridges; Settler suit, bots without S",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "c588868",
+     "time": "2026-12-04T13:19:32+01:00",
+     "subject": "fix(Deep Woods): rebuild the map from the Outsiders print-and-play board, Settler suit, bots without Settling",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "4c227f8",
      "time": "2026-12-04T13:07:47+01:00",
@@ -5381,23 +5395,9 @@
      "subject": "Deep Woods Settle action (DW.5), humans and bots",
      "agent": "lead",
      "branch": "feedback"
-    },
-    {
-     "hash": "9690475",
-     "time": "2026-12-04T01:59:05+01:00",
-     "subject": "Merge fix/doomed-legends-3 (Dark Rituals + Legendary Monsters)",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "ff6a0ee",
-     "time": "2026-12-04T01:58:38+01:00",
-     "subject": "Legends: Dark Rituals (D5.3) + Legendary Monsters (D5.M): health/GHOST, Block + Pay to Appease, roam each Evening, slay + weapon, Control th",
-     "agent": "lead",
-     "branch": "feedback"
     }
    ],
-   "last24Count": 181
+   "last24Count": 179
   },
   "trust": {
    "tests": {
