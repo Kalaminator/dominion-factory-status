@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T12:00:36.431Z",
+ "generatedAt": "2026-12-04T12:10:03.300Z",
  "stages": [
   {
    "id": "reader",
@@ -4714,126 +4714,6 @@
     "agent": "patrol"
    },
    {
-    "hash": "3403c95",
-    "date": "2026-11-29",
-    "subject": "feedback #99: Doomsayers Pieces and right-panel plates repainted without the star symbols",
-    "agent": "feedback"
-   },
-   {
-    "hash": "068055b",
-    "date": "2026-11-29",
-    "subject": "feedback #83: Cat right panel: no sleeping cat, taller gear picture, saw blade spins on the Wood harvest",
-    "agent": "feedback"
-   },
-   {
-    "hash": "3d9b58b",
-    "date": "2026-11-29",
-    "subject": "feedback #83: Cat hand plate repainted, claw scratch moved up-left off the frame",
-    "agent": "feedback"
-   },
-   {
-    "hash": "1db0ce5",
-    "date": "2026-11-29",
-    "subject": "feedback #101: Dark Forest Trees in 3 colours (green, autumn, snowy)",
-    "agent": "feedback"
-   },
-   {
-    "hash": "93375b2",
-    "date": "2026-11-29",
-    "subject": "feedback #100: Collegium constructs get their own pieces from the faction board",
-    "agent": "feedback"
-   },
-   {
-    "hash": "2ed986e",
-    "date": "2026-11-29",
-    "subject": "feedback #99: Doomsayers symbols + warrior handed to the lead with a plan",
-    "agent": "feedback"
-   },
-   {
-    "hash": "1845edf",
-    "date": "2026-11-29",
-    "subject": "feedback #98: Dark Forest shows no warriors on the preview board",
-    "agent": "feedback"
-   },
-   {
-    "hash": "a40ee58",
-    "date": "2026-11-29",
-    "subject": "feedback #89: Angry Riverfolk Abilities plate repainted, no strip across its right border",
-    "agent": "feedback"
-   },
-   {
-    "hash": "e938ca7",
-    "date": "2026-11-29",
-    "subject": "feedback #94 #95: Chameleander yellow colour and warrior from the user's original head",
-    "agent": "feedback"
-   },
-   {
-    "hash": "b5bec15",
-    "date": "2026-11-29",
-    "subject": "feedback #89: Angry Riverfolk otters purple like the warrior, right panel left edge clean",
-    "agent": "feedback"
-   },
-   {
-    "hash": "6f60a61",
-    "date": "2026-11-29",
-    "subject": "feedback #91: Pirates2 Abilities plate repainted, compass whole",
-    "agent": "feedback"
-   },
-   {
-    "hash": "82e5bb3",
-    "date": "2026-11-29",
-    "subject": "feedback #92: Boars tile plates closed on all four sides, no shadow band on the left",
-    "agent": "feedback"
-   },
-   {
-    "hash": "afe12ee",
-    "date": "2026-11-29",
-    "subject": "feedback #90: Blacktail tile rows sit as close as the columns, no wood bars between them",
-    "agent": "feedback"
-   },
-   {
-    "hash": "35ba3f6",
-    "date": "2026-11-29",
-    "subject": "feedback #88: Cryptic Circle tile plates closed on all four sides, right column clear of the wood strip",
-    "agent": "feedback"
-   },
-   {
-    "hash": "84c058a",
-    "date": "2026-11-29",
-    "subject": "feedback #88: pin 2 reproduced, cause found (plate without left frame); notes for the next run",
-    "agent": "feedback"
-   },
-   {
-    "hash": "4fb871d",
-    "date": "2026-11-29",
-    "subject": "feedback #87: bigger Lupine Pact Dens and Pact icons on tall bars",
-    "agent": "feedback"
-   },
-   {
-    "hash": "bf4c434",
-    "date": "2026-11-29",
-    "subject": "feedback #86: Lizard Outcast column centred on the 3 garden rows",
-    "agent": "feedback"
-   },
-   {
-    "hash": "1a4e78f",
-    "date": "2026-11-29",
-    "subject": "feedback #86: reproduced, notes for the next run (fix not finished)",
-    "agent": "feedback"
-   },
-   {
-    "hash": "23fc239",
-    "date": "2026-11-29",
-    "subject": "feedback #84: Vagabond hand plate plain leather (plant once, own layer), satchel leaf removed, bigger completed-quest boxes, smaller satchel items",
-    "agent": "feedback"
-   },
-   {
-    "hash": "50c8b09",
-    "date": "2026-11-29",
-    "subject": "feedback #83: no hand card hidden (a full row overlaps its cards); hand-check fails on a hidden card; cat score anchor; #84/#85 to the lead",
-    "agent": "feedback"
-   },
-   {
     "hash": "8ffd4ff",
     "date": "2026-11-19",
     "subject": "patrol: reverted (more than 1 commit (2))",
@@ -4845,13 +4725,13 @@
   "release": {
    "live": "dominion-v266",
    "main": "dominion-v266",
-   "commitsSinceLive": 9
+   "commitsSinceLive": 13
   },
   "branches": {
    "list": [
     {
      "name": "fix/classic-rules",
-     "ahead": 2,
+     "ahead": 4,
      "date": "2026-12-04"
     },
     {
@@ -4924,7 +4804,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T12:00:36.000Z",
+    "lastRun": "2026-12-04T12:10:03.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4935,9 +4815,9 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T11:35:36.000Z",
-    "nextRun": "2026-12-04T12:05:00.000Z",
-    "lastNote": null
+    "lastRun": "2026-12-04T12:05:28.000Z",
+    "nextRun": "2026-12-04T12:35:00.000Z",
+    "lastNote": "2026-12-04T13:09:30+01:00 end: exit 0"
    },
    {
     "key": "patrol",
@@ -5040,10 +4920,30 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 109
+     "commits": 113
     }
    ],
    "latest": [
+    {
+     "hash": "4c227f8",
+     "date": "2026-12-04",
+     "subject": "Merge fix/out-tc-omt (Twelve Colonies: failed Law leaves the game, Omnius Exitus, quick setup; Old Man Tinker: Do-Over with the setup card, "
+    },
+    {
+     "hash": "a8cba87",
+     "date": "2026-12-04",
+     "subject": "fix(Twelve Colonies, Old Man Tinker): failed Law leaves the game, Omnius pawn, quick setup, Do-Over card, Made of Metal pick"
+    },
+    {
+     "hash": "3d54e52",
+     "date": "2026-12-04",
+     "subject": "docs/factory/worries.md: 55 open questions + worries for the status page (Doomed, Outsiders, art, tests)"
+    },
+    {
+     "hash": "8f25fce",
+     "date": "2026-12-04",
+     "subject": "status page: Rules atlas + Fan Law tabs; WORRY rows from docs/factory/worries.md"
+    },
     {
      "hash": "bfe8eb1",
      "date": "2026-12-04",
@@ -5073,451 +4973,431 @@
      "hash": "ef75fb5",
      "date": "2026-12-04",
      "subject": "Merge fix/out-wm-1 (Winged Menace: hidden Active Card, Fright moves warriors, Squatters, Swarm; Law of Outsiders WM)"
-    },
-    {
-     "hash": "5800f18",
-     "date": "2026-12-04",
-     "subject": "fix(croakers): 8 Magic, Resurrection on every removal, per-piece Teleport, Fireball targets"
-    },
-    {
-     "hash": "8cd18b9",
-     "date": "2026-12-04",
-     "subject": "fix(Winged Menace): Fight/Fright per the Law of Outsiders, Squatters, Swarm"
-    },
-    {
-     "hash": "4c7995e",
-     "date": "2026-12-04",
-     "subject": "Outsiders Expansion: labels + Law text; guard blocks a bare git stash"
-    },
-    {
-     "hash": "d4ffcb7",
-     "date": "2026-12-04",
-     "subject": "Deploy: SW v266 (Doomed Expansion + online start fix)"
     }
    ],
    "last24": [
+    {
+     "hash": "4c227f8",
+     "time": "2026-12-04T13:07:47+01:00",
+     "subject": "Merge fix/out-tc-omt (Twelve Colonies: failed Law leaves the game, Omnius Exitus, quick setup; Old Man Tinker: Do-Over with the setup card, ",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "a8cba87",
+     "time": "2026-12-04T13:07:32+01:00",
+     "subject": "fix(Twelve Colonies, Old Man Tinker): failed Law leaves the game, Omnius pawn, quick setup, Do-Over card, Made of Metal pick",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "3d54e52",
+     "time": "2026-12-04T13:03:53+01:00",
+     "subject": "docs/factory/worries.md: 55 open questions + worries for the status page (Doomed, Outsiders, art, tests)",
+     "agent": "lead",
+     "branch": "feedback"
+    },
+    {
+     "hash": "8f25fce",
+     "time": "2026-12-04T13:03:37+01:00",
+     "subject": "status page: Rules atlas + Fan Law tabs; WORRY rows from docs/factory/worries.md",
+     "agent": "lead",
+     "branch": "feedback"
+    },
     {
      "hash": "bfe8eb1",
      "time": "2026-12-04T12:57:18+01:00",
      "subject": "Merge fix/out-bp-of (Bone Patrol Guard Dogs + quick setup, Order of the Forest High Priests to The Altar on sweeps, Altar bird, quick setup;",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "7d9a3b4",
      "time": "2026-12-04T12:57:04+01:00",
      "subject": "fix(Bone Patrol, Order of the Forest): Guard Dogs needs the giver's pieces, quick setups per Law, Martyrs on sweeps, Bird martyr",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "0b9c134",
      "time": "2026-12-04T12:48:38+01:00",
      "subject": "Merge fix/out-wm-2 (Winged Menace: Nexus + Caves, tracks, Spawn, Scatter, Swoop, Explore, Bite, Dark Passage, Advanced Setup card; Guano par",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "6372f45",
      "time": "2026-12-04T12:46:53+01:00",
      "subject": "fix(Winged Menace): Nexus clearing + Caves, Spawn/tracks, Guano, Scatter, Swoop, Explore, Bite, Dark Passage, Advanced Setup",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "40e1b97",
      "time": "2026-12-04T12:37:17+01:00",
      "subject": "Merge fix/out-cc (Croakers Coven: 8 Magic, Resurrection hears every shared removal, Teleport per piece, Fireball picks; Law of Outsiders CC)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "ef75fb5",
      "time": "2026-12-04T12:35:38+01:00",
      "subject": "Merge fix/out-wm-1 (Winged Menace: hidden Active Card, Fright moves warriors, Squatters, Swarm; Law of Outsiders WM)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "5800f18",
      "time": "2026-12-04T12:35:34+01:00",
      "subject": "fix(croakers): 8 Magic, Resurrection on every removal, per-piece Teleport, Fireball targets",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "8cd18b9",
      "time": "2026-12-04T12:35:25+01:00",
      "subject": "fix(Winged Menace): Fight/Fright per the Law of Outsiders, Squatters, Swarm",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "4c7995e",
      "time": "2026-12-04T11:32:39+01:00",
      "subject": "Outsiders Expansion: labels + Law text; guard blocks a bare git stash",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "d4ffcb7",
      "time": "2026-12-04T11:03:03+01:00",
      "subject": "Deploy: SW v266 (Doomed Expansion + online start fix)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "2eafd92",
      "time": "2026-12-04T11:02:05+01:00",
      "subject": "fix(fan HUD): Craft tile off when no hand card can be crafted (4 factions)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "e7788c2",
      "time": "2026-12-04T10:47:25+01:00",
      "subject": "fix(online): no online game could start (Firebase refused cost: undefined)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "9928bbc",
      "time": "2026-12-04T10:10:14+01:00",
      "subject": "deploy-hetzner: fail when the host is not a Firebase Auth authorized domain",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "0ba31ea",
      "time": "2026-12-04T10:05:30+01:00",
      "subject": "tests: fix 4 night-test failures from the Doomed work",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "1a20096",
      "time": "2026-12-04T09:56:58+01:00",
      "subject": "Deploy: SW v265 (Doomed Expansion) + wiki rebuild",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "0aa7ba1",
      "time": "2026-12-04T09:52:37+01:00",
      "subject": "Merge art-legends (Legends skin, thumb, ground, 3D board: forest biome, no river)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "0d66d0c",
      "time": "2026-12-04T09:52:21+01:00",
      "subject": "art(legends): first skin, thumb, ground + 3D board (dark pine woods after the PnP board, no river)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "b2026ae",
      "time": "2026-12-04T09:45:54+01:00",
      "subject": "skin hashes: re-record Inferno + Urban after the user-approved Doomed re-bakes",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "9babd29",
      "time": "2026-12-04T09:45:47+01:00",
      "subject": "Merge art-spaceballs (Spaceballs 2D skin + thumb: sky biome space control)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "78ddc97",
      "time": "2026-12-04T09:45:30+01:00",
      "subject": "art(spaceballs): first skin + thumb, planets in a starfield (Wildweave sky biome, new space control)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "f092fd9",
      "time": "2026-12-04T09:35:31+01:00",
      "subject": "Merge art-urban (Urban skin, thumb, ground, 3D board for the PnP layout; river branches stop at a 3-way junction)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "4bde710",
      "time": "2026-12-04T09:35:16+01:00",
      "subject": "art(urban): re-bake skin, thumb, ground and 3D board for the PnP layout (12 clearings round Old Town, 3-branch canal)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "0ddd209",
      "time": "2026-12-04T09:28:07+01:00",
      "subject": "Merge art-inferno (Inferno skin, thumb, ground, 3D board for the 15-clearing layout; pit levels nest like a basin)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "0ac1e5a",
      "time": "2026-12-04T09:27:50+01:00",
      "subject": "art(inferno): re-bake for the 15-clearing 3-ring layout; pit terraces nest like a basin (no cliff tongue off the edge)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "73395b2",
      "time": "2026-12-04T03:01:01+01:00",
      "subject": "decision-log: Inferno staircases checked on the board (closed); Demand die entry matches the built code",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "6e7b71e",
      "time": "2026-12-04T02:59:29+01:00",
      "subject": "legends: Bonafied Prince quest scores through vbQuestScore (one owner of quest + bounty scoring)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "5bfaa6d",
      "time": "2026-12-04T02:56:36+01:00",
      "subject": "Merge fix/doomed-dv-online (DV Deal any time + online, bot Doomed board, Con bounty, Berserker choice, online Deep Woods per-seat picks)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "f6dc8a5",
      "time": "2026-12-04T02:55:34+01:00",
      "subject": "Doomed Vagabond: Deal any time + asked on the partner's own screen, bot picks the board and offers deals, Con scores Collect Bounties; Berse",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "9dfcfbe",
      "time": "2026-12-04T02:55:06+01:00",
      "subject": "Merge fix/doomed-free-place (Overreach II free placement offers every faction's pieces)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "986ed70",
      "time": "2026-12-04T02:54:50+01:00",
      "subject": "Corporate Overreach II: free placement offers every faction's pieces",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "8c44b89",
      "time": "2026-12-04T02:51:01+01:00",
      "subject": "Deep Woods online setup: each seat picks its Settle cards and the 3 to keep on its own screen (QS_HANDLERS.dwsettle, reverse turn order)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "5f90a6d",
      "time": "2026-12-04T02:46:54+01:00",
      "subject": "Merge fix/doomed-final-2 (lent Cardinals defend, replaced-warrior picker, bot Cure-All + Grunts borrowing)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "1008466",
      "time": "2026-12-04T02:46:28+01:00",
      "subject": "Turnlings: lent Cardinals defend, human picks whose warrior a Cardinal/Infected replaces, bots borrow Grunts and use Cure-All",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "c2160f0",
      "time": "2026-12-04T02:40:07+01:00",
      "subject": "Merge fix/doomed-final (Deep Woods human setup picks + online setup Settle, Demand face II free placement, OPEN notes)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "e444153",
      "time": "2026-12-04T02:38:31+01:00",
      "subject": "Corporate Overreach II: free (cost-ignoring) building or token for any faction (freePlaceOptions/freePlace); log OPEN: empty Doomed quest de",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "443dd83",
      "time": "2026-12-04T02:38:20+01:00",
      "subject": "test-lobby-slingshot-row: call the page global through window (lint no-undef); bundle rebuild",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "4dd635c",
      "time": "2026-12-04T02:37:27+01:00",
      "subject": "Merge fix/doomed-legends-6 (Friendship Ring, Bonafied Prince, The Precious, Power of the Schwartz, Seizure outside battle, Lil' Inferno rive",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "de18a6a",
      "time": "2026-12-04T02:37:14+01:00",
      "subject": "Legends: Friendship Ring, Bonafied Prince, The Precious, Power of the Schwartz; Seizure outside battle; Inferno Fyre river cut",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "67dfded",
      "time": "2026-12-04T02:35:23+01:00",
      "subject": "Deep Woods setup (DW.2): human seats pick the Settler card and the cards they return; online host deals 5 and runs the setup Settle",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "7fa2242",
      "time": "2026-12-04T02:29:43+01:00",
      "subject": "Merge fix/doomed-choices (treaty hit split, Cardinals hit split + opt-out, Book of Names marker/Infamy, fan reveals via revealFromHand)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "381bd42",
      "time": "2026-12-04T02:29:19+01:00",
      "subject": "Fan factions reveal from hand through revealFromHand (own pile arg) so Whisperers Favored counts them; guard fails a bare reveal-pile push",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "ddc7969",
      "time": "2026-12-04T02:26:09+01:00",
      "subject": "Book of Names: half Infamy from the booked player, its marker never flips (Law of Doom D3.1.2 II)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "c0464b6",
      "time": "2026-12-04T02:25:13+01:00",
      "subject": "Vagabond + Eyrie's End Cardinals: human splits hits between Cardinals and items, may leave them out attacking the End (EE.2.3.II)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "d15fcae",
      "time": "2026-12-04T02:23:36+01:00",
      "subject": "Marquistadors: defender splits hits between treaties and warriors (Law of Doom DM.2.3.I example C)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "acd0e69",
      "time": "2026-12-04T02:23:11+01:00",
      "subject": "Merge fix/doomed-legends-5 (My Lil' Inferno, Catacombs challenge, Pickpockets, Seizure option, 4 Ring rules, rare-item choice, ruin fill ord",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "89ad98c",
      "time": "2026-12-04T02:22:39+01:00",
      "subject": "Legends: weapons' \"you may\" (Slaymore/Chainsaw save, Mauler random discard) and Investigate clearing/card picker for humans",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "df76542",
      "time": "2026-12-04T02:20:27+01:00",
      "subject": "Merge fix/doomed-deepwoods (all clearings Unsettled, wild/1 slot, 2-piece cap everywhere, Settler tile draw, setup Settle)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "4c89d8e",
      "time": "2026-12-04T02:20:16+01:00",
      "subject": "Deep Woods map rules: Unsettled = wild + 1 slot, 2-piece cap on every move/placement, random tile draw, setup draw 5/6 + Settle + keep 3",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "c78a7e0",
      "time": "2026-12-04T02:19:58+01:00",
      "subject": "lobby: Solar Slingshots row wraps on phones (ran 256px past a 390px screen) + real-Chromium guard",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "353927a",
      "time": "2026-12-04T02:18:58+01:00",
      "subject": "Legends: My Lil' Inferno gateways, Catacombs challenge, Pickpockets, Seizure building capture, Ring powers, rare-item pick, ruins after Adva",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "7fb94dd",
      "time": "2026-12-04T02:08:52+01:00",
      "subject": "Merge fix/doomed-legends-4 (Hunt the Legend, monster weapons, monster hits on buildings/tokens, bot Appease, Shadowmaw)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "fc82d3e",
      "time": "2026-12-04T02:08:18+01:00",
      "subject": "Legends: Hunt the Legend (D5.4), Legendary Weapons (card backs), monster hits on buildings/tokens, bots Appease, Shadowmaw with a Rabbit's P",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "dd516a3",
      "time": "2026-12-04T02:02:25+01:00",
      "subject": "Merge fix/doomed-leftovers-maps (Supernova + slingshot choice, Deep Woods Settle, Twelve Colonies type by seat count)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "f84415a",
      "time": "2026-12-04T02:00:17+01:00",
      "subject": "Deep Woods Settle action (DW.5), humans and bots",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "9690475",
      "time": "2026-12-04T01:59:05+01:00",
      "subject": "Merge fix/doomed-legends-3 (Dark Rituals + Legendary Monsters)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "ff6a0ee",
      "time": "2026-12-04T01:58:38+01:00",
      "subject": "Legends: Dark Rituals (D5.3) + Legendary Monsters (D5.M): health/GHOST, Block + Pay to Appease, roam each Evening, slay + weapon, Control th",
      "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "710889d",
-     "time": "2026-12-04T01:56:45+01:00",
-     "subject": "Spaceballs Solar Slingshot choice + Supernova lobby toggle; Twelve Colonies type in the lobby carousel",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "0ba8b75",
-     "time": "2026-12-04T01:51:11+01:00",
-     "subject": "Merge fix/doomed-legends-2 (Fifth Ruin, Ring capture rules + lobby choice, Castles survivor move-out, Spanish labels)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "b3510a6",
-     "time": "2026-12-04T01:51:00+01:00",
-     "subject": "test-setup-card-fixes: Vagabond pool read from VAGABOND_CHARS (19 with the Doomed characters), not a hard-coded 12",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "644f317",
-     "time": "2026-12-04T01:50:29+01:00",
-     "subject": "Legends Castles D5.1 I: the survivor over 3 may move out at no cost (human picker, bot moves out)",
-     "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     }
    ],
-   "last24Count": 180
+   "last24Count": 181
   },
   "trust": {
    "tests": {
@@ -6439,6 +6319,776 @@
  },
  "feedbackAvailable": true,
  "questions": [
+  {
+   "number": 156,
+   "state": "open",
+   "title": "[turnlings] The Grouch uses the Doom reprint (once per game, enemies choose and move their own warr...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: The Grouch: which card text does the game use?\nChoice A (built now): The Doom reprint: once per game, enemies choose and move their own warriors.\nChoice B: The Outsiders card text.\n\n---\nThe Grouch uses the Doom reprint (once per game, enemies choose and move their own warriors), not the Outsiders card. Please confirm which edition the game plays.\n\nLedger rows: RootKB outsiders-gaps-other\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: b39108148aee\n"
+  },
+  {
+   "number": 155,
+   "state": "open",
+   "title": "[bonepatrol] Bone Patrol Guard Dogs follow the Law (the giver needs pieces in the clearing), not the...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Bone Patrol Guard Dogs: must the giver have pieces in the clearing?\nChoice A (built now): Yes. The giver needs pieces there, as the Law says.\nChoice B: No. Follow the faction board.\n\n---\nBone Patrol Guard Dogs follow the Law (the giver needs pieces in the clearing), not the faction board. Please confirm.\n\nLedger rows: Vault/decision-log.md Bone Patrol Guard Dogs: Law over board\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: c241c43e20e4\n"
+  },
+  {
+   "number": 154,
+   "state": "open",
+   "title": "[bonepatrol] The Spanish text of the Bone Patrol ability line is out of date.",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: The Spanish text of the Bone Patrol ability line is old. Fix it?\nChoice A (built now): Not now. The old Spanish text stays.\nChoice B: Yes. Update the Spanish text.\n\n---\nThe Spanish text of the Bone Patrol ability line is out of date.\n\nLedger rows: i18n review\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: d290e655ca0a\n"
+  },
+  {
+   "number": 153,
+   "state": "open",
+   "title": "[bonepatrol] Bone Patrol and Order of the Forest quick setup guess the other seats' places from thei...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Bone Patrol and Order of the Forest quick setup guess where other seats start. Is that OK?\nChoice A (built now): Yes. The guess uses each faction's usual start clearings.\nChoice B: No. Quick setup should wait for the other seats' real places.\n\n---\nBone Patrol and Order of the Forest quick setup guess the other seats' places from their usual start clearings.\n\nLedger rows: Vault/decision-log.md\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 1ad1407f9139\n"
+  },
+  {
+   "number": 152,
+   "state": "open",
+   "title": "[croakers] Croakers Resurrection still misses a few hand-built removal paths: Legends, Vagabond al...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Croakers Resurrection misses some removals (Legends, Vagabond allies, Black Paw kidnaps, forests). Fix it?\nChoice A (built now): Not now. Those removals do not trigger Resurrection.\nChoice B: Yes. Make those removals trigger Resurrection too.\n\n---\nCroakers Resurrection still misses a few hand-built removal paths: Legends, Vagabond allies in battle, Black Paw kidnaps and forest removals.\n\nLedger rows: Vault/decision-log.md\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: b11ee1a6ea64\n"
+  },
+  {
+   "number": 151,
+   "state": "open",
+   "title": "[art] The Deep Woods and Wastelands maps will need new art after their layout fix.",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Deep Woods and Wastelands need new art after their layout fix. Paint it?\nChoice A (built now): Not now. The old art stays.\nChoice B: Yes. Paint new art for both maps.\n\n---\nThe Deep Woods and Wastelands maps will need new art after their layout fix.\n\nLedger rows: art review\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 9e7bbc8203f3\n"
+  },
+  {
+   "number": 150,
+   "state": "open",
+   "title": "[legends] The Legends clearings are green, not the board's tan, and the 4 corner castles are not ...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Legends map: clearings are green, not tan, and the 4 corner castles are missing. Fix it?\nChoice A (built now): Not now. It stays as it is.\nChoice B: Yes. Repaint: tan clearings and the 4 corner castles.\n\n---\nThe Legends clearings are green, not the board's tan, and the 4 corner castles are not drawn.\n\nLedger rows: art review\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 1cb4dbe92b93\n"
+  },
+  {
+   "number": 149,
+   "state": "open",
+   "title": "[urban] Two roads cross the north canal with no bridge on the Urban map.",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: On the Urban map, two roads cross the north canal with no bridge. Fix it?\nChoice A (built now): Not now. It stays as it is.\nChoice B: Yes. Repaint the map with bridges there.\n\n---\nTwo roads cross the north canal with no bridge on the Urban map.\n\nLedger rows: art review\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: ffdf04bdccb4\n"
+  },
+  {
+   "number": 148,
+   "state": "open",
+   "title": "[spaceballs] Spaceballs has no 3D board and plain planets: the ringed planet has no ring.",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Spaceballs has no 3D board and its ringed planet has no ring. Fix it?\nChoice A (built now): Not now. It stays as it is.\nChoice B: Yes. Add the 3D board and redraw the planets.\n\n---\nSpaceballs has no 3D board and plain planets: the ringed planet has no ring.\n\nLedger rows: art review\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 45d3f158c45a\n"
+  },
+  {
+   "number": 147,
+   "state": "open",
+   "title": "[tests] The nightly hud-slot-shapes test runs out of time every night since 2026-11-27 and neve...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: The nightly slot-shape test runs out of time every night. What do we do?\nChoice A (built now): Nothing yet. The night run skips the check.\nChoice B: Make the test faster or give it more time, so the night run checks it again.\n\n---\nThe nightly hud-slot-shapes test runs out of time every night since 2026-11-27 and never finishes, so the slot-shape rule is not checked by the night run.\n\nLedger rows: nightly test:all\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 430d71b74e24\n"
+  },
+  {
+   "number": 146,
+   "state": "open",
+   "title": "[legends] What does a Wild crafting cost mean for Sabotage!, Prophetic Sight, Cooperative Housing...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: What does a Wild crafting cost mean on Sabotage!, Prophetic Sight, Cooperative Housing and Goon for Hire?\nChoice A (built now): One card of any suit.\nChoice B: One card, but it must be a bird card.\n\n---\nWhat does a Wild crafting cost mean for Sabotage!, Prophetic Sight, Cooperative Housing and Goon for Hire? Built as read, please confirm: one card of any suit.\n\nLedger rows: RootKB outsiders-gaps-other\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: cfbaeef3d12f\n"
+  },
+  {
+   "number": 145,
+   "state": "open",
+   "title": "[wingedmenace] The \"Fight or Fright\" cards are Winged Menace faction cards, not part of the Underworld...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Are the \"Fight or Fright\" cards Winged Menace faction cards, not part of the shared deck?\nChoice A (built now): Yes. They are faction cards. The faction audit handles them.\nChoice B: No. They go in the Underworld and Reign deck.\n\n---\nThe \"Fight or Fright\" cards are Winged Menace faction cards, not part of the Underworld and Reign deck. Left to the faction audit; please confirm.\n\nLedger rows: RootKB outsiders-gaps-other\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: a70713847f5f\n"
+  },
+  {
+   "number": 144,
+   "state": "open",
+   "title": "[wastelands] S.2.2 \"remove a warrior from the origin clearing\": one warrior per trail per move, or p...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Wastelands trails: when you move, do you remove one warrior per trail per move, or per moving group?\nChoice A (built now): One warrior per trail each time you move along it.\nChoice B: One warrior per moving group, and the trail stays active for the turn.\n\n---\nS.2.2 \"remove a warrior from the origin clearing\": one warrior per trail per move, or per moving group? Does activation last the turn?\n\nLedger rows: RootKB outsiders-gaps-other\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 5f84c1c0149d\n"
+  },
+  {
+   "number": 143,
+   "state": "open",
+   "title": "[wastelands] No clearing suits are printed on the Wastelands map.",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: The Wastelands map prints no clearing suits. How are suits set?\nChoice A (built now): Random suits with clearing markers, as on Winter and Lake.\nChoice B: Use fixed suits that we choose for the map.\n\n---\nNo clearing suits are printed on the Wastelands map. Built as read, please confirm: random suits with clearing markers, as on Winter and Lake.\n\nLedger rows: RootKB outsiders-gaps-other\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 321d0e9e1020\n"
+  },
+  {
+   "number": 142,
+   "state": "open",
+   "title": "[urban] S.1.5 \"clearings touching bridges\": which clearings does a bridge link?",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Urban map: which clearings does a bridge link?\nChoice A (built now): A bridge links only the two clearings it touches.\nChoice B: The river links all bridge clearings in a chain along the river.\n\n---\nS.1.5 \"clearings touching bridges\": which clearings does a bridge link? It is not stated whether the river links only the bridge clearings in a chain along the river.\n\nLedger rows: RootKB outsiders-gaps-other\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: e204d6f427ca\n"
+  },
+  {
+   "number": 141,
+   "state": "open",
+   "title": "[oldmantinker] May Bustle move the Old Man forest to forest?",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: May Bustle move the Old Man from one forest to another forest?\nChoice A (built now): No. Clearing to clearing, clearing to forest and forest to clearing are allowed. Forest to forest is not.\nChoice B: Yes. Forest to forest is allowed too.\n\n---\nMay Bustle move the Old Man forest to forest? Built as read, please confirm: clearing to clearing, clearing to forest and forest to clearing are allowed.\n\nLedger rows: RootKB outsiders-gaps-factions-b\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 6a1081963b97\n"
+  },
+  {
+   "number": 140,
+   "state": "open",
+   "title": "[oldmantinker] At Production Level 0, OMT.2.6 says place tokens equal to the level, and if you do, sco...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: At Production Level 0, do you score a point for placing 0 tokens?\nChoice A (built now): No. Placing 0 tokens scores nothing.\nChoice B: Yes. You still score the point.\n\n---\nAt Production Level 0, OMT.2.6 says place tokens equal to the level, and if you do, score a point. Built as read, please confirm: placing 0 tokens scores nothing.\n\nLedger rows: RootKB outsiders-gaps-factions-b\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: a99e9fcaad0f\n"
+  },
+  {
+   "number": 139,
+   "state": "open",
+   "title": "[oldmantinker] The production track reads \"0 1 2 ?\".",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: The Old Man production track reads \"0 1 2 ?\". What is \"?\"?\nChoice A (built now): \"?\" is level 3. You roll at most 2 Breakage dice, because only 2 exist.\nChoice B: \"?\" is a random level. You roll for it.\n\n---\nThe production track reads \"0 1 2 ?\". Built as read, please confirm: \"?\" is level 3, and OMT.4.1 rolls at most 2 Breakage dice (only 2 exist).\n\nLedger rows: RootKB outsiders-gaps-factions-b\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 980b7535760d\n"
+  },
+  {
+   "number": 138,
+   "state": "open",
+   "title": "[twelvecolonies] Status Aequalis when several players tie for fewest or most VP.",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Status Aequalis: several players tie for fewest or most VP. Who is picked?\nChoice A (built now): The Colonies pick, with the Democratic Process tie rule.\nChoice B: All the tied players are affected.\n\n---\nStatus Aequalis when several players tie for fewest or most VP. Built as read, please confirm: the Colonies pick, using the Democratic Process tie rule.\n\nLedger rows: RootKB outsiders-gaps-factions-b\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 687e1c65e1ef\n"
+  },
+  {
+   "number": 137,
+   "state": "open",
+   "title": "[twelvecolonies] Arcitectus Corvidae, 2nd clause: \"All players can ignore the presence of warriors where...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Arcitectus Corvidae: may all players ignore warriors where adjacency applies?\nChoice A (built now): No. Only the first part is built: ignore rule while moving.\nChoice B: Yes. Build the second part too: all players ignore warriors where adjacency applies.\n\n---\nArcitectus Corvidae, 2nd clause: \"All players can ignore the presence of warriors where adjacency applies\". Built as read, please confirm: only the first clause (ignore rule while moving) is coded.\n\nLedger rows: RootKB outsiders-gaps-factions-b\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: f2fa90a560b7\n"
+  },
+  {
+   "number": 136,
+   "state": "open",
+   "title": "[twelvecolonies] Political Favours: what counts as an \"agreed price\" for buying ballots?",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Political Favours: what may a player pay to buy ballots?\nChoice A (built now): Only cards from the buyer's hand.\nChoice B: Anything both players agree on (cards, items, promises).\n\n---\nPolitical Favours: what counts as an \"agreed price\" for buying ballots? Built as read, please confirm: cards from the buyer's hand only.\n\nLedger rows: RootKB outsiders-gaps-factions-b\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 98384916202c\n"
+  },
+  {
+   "number": 135,
+   "state": "open",
+   "title": "[twelvecolonies] TC.3.2 contradicts itself: the Law says return 1 of 3 Laws (keep 2), the Adset card and...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: At setup, how many of the 3 Laws do the Twelve Colonies keep?\nChoice A (built now): Keep 1 of 3, as the setup card says.\nChoice B: Keep 2 of 3 (return 1), as the Law text says.\n\n---\nTC.3.2 contradicts itself: the Law says return 1 of 3 Laws (keep 2), the Adset card and TC.6.3 say keep 1. Built as read, please confirm: keep 1 of 3.\n\nLedger rows: RootKB outsiders-gaps-factions-b\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: fc07a4a4d66c\n"
+  },
+  {
+   "number": 134,
+   "state": "open",
+   "title": "[croakers] CC.6.3 \"remove up to 3 warriors (from anywhere on the map)\" does not say whose.",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: CC.6.3 \"remove up to 3 warriors\": whose warriors?\nChoice A (built now): Three of your own warriors, as the board says.\nChoice B: Any player's warriors.\n\n---\nCC.6.3 \"remove up to 3 warriors (from anywhere on the map)\" does not say whose. Built as read, please confirm: three of your own warriors, as the board says.\n\nLedger rows: RootKB outsiders-gaps-factions-b\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 3cd403a08903\n"
+  },
+  {
+   "number": 133,
+   "state": "open",
+   "title": "[croakers] Dazzle on the Mudman: CC.2.2 allows casting only in your Daylight or when a battle star...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: When may you use Dazzle on a Mudman roll?\nChoice A (built now): Before every Mudman roll.\nChoice B: Only in your Daylight, or when a battle starts.\n\n---\nDazzle on the Mudman: CC.2.2 allows casting only in your Daylight or when a battle starts, so it is unclear when a Mudman roll may be Dazzled. Built as read, please confirm: offered before every Mudman roll.\n\nLedger rows: RootKB outsiders-gaps-factions-b\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 8585239c1f87\n"
+  },
+  {
+   "number": 132,
+   "state": "open",
+   "title": "[croakers] CC.2.3 Summon: \"move it to the matching clearing with the most pieces\".",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Summon: where may the Mudman move?\nChoice A (built now): To any clearing of the rolled suit with the most pieces, near or far.\nChoice B: Only to an adjacent clearing of the rolled suit, as in the example.\n\n---\nCC.2.3 Summon: \"move it to the matching clearing with the most pieces\". The example says the adjacent mouse clearing. Built as read, please confirm: the Mudman may go to any clearing of the rolled suit, not only an adjacent one.\n\nLedger rows: RootKB outsiders-gaps-factions-b\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 1e0fa6a08f55\n"
+  },
+  {
+   "number": 131,
+   "state": "open",
+   "title": "[orderforest] Witness (OF.5.2): the first card matches the clearing, but are the extra cards (one per...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Witness: must the extra cards match the clearing suit too?\nChoice A (built now): No. Only the first card must match. The extra cards can be any suit.\nChoice B: Yes. Every card must match the clearing suit.\n\n---\nWitness (OF.5.2): the first card matches the clearing, but are the extra cards (one per earlier Witness this turn) also bound to the suit? Built as read, please confirm: the extras are any suit.\n\nLedger rows: Vault/decision-log.md OPEN Order of the Forest Witness extra cards' suit\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 66ffc1e42891\n"
+  },
+  {
+   "number": 130,
+   "state": "open",
+   "title": "[wingedmenace] Guano \"preventing them from doing so in Marquise's Keep\" is unclear.",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: What does Guano do in the Marquise Keep clearing?\nChoice A (built now): Menace can never have more than 4 warriors in the Keep clearing.\nChoice B: The Keep stops only the Guano token. Menace goes above 4 there with no Guano.\n\n---\nGuano \"preventing them from doing so in Marquise's Keep\" is unclear. Built as read, please confirm: Menace cannot exceed 4 in the Keep clearing at all.\n\nLedger rows: RootKB outsiders-gaps-factions-a\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 7963fb51e97b\n"
+  },
+  {
+   "number": 129,
+   "state": "open",
+   "title": "[wingedmenace] Fright when the clearing still holds that player's warriors: the Law gives no VP then.",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Fright: the other player still has warriors in the clearing. What happens?\nChoice A (built now): Their warriors still move, but Menace scores no VP.\nChoice B: Their warriors move and Menace scores the VP anyway.\n\n---\nFright when the clearing still holds that player's warriors: the Law gives no VP then. Built as read, please confirm: the warriors still move, no VP.\n\nLedger rows: RootKB outsiders-gaps-factions-a\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: f969853ddcc1\n"
+  },
+  {
+   "number": 128,
+   "state": "open",
+   "title": "[wingedmenace] Swoop: the faction board says \"ignoring rule\", the Law (WM.6.1 IV) says only \"considere...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Does Swoop ignore the rule (ruling) when it moves?\nChoice A (built now): Yes. Swoop ignores rule, as the faction board says.\nChoice B: No. Swoop is a normal move and needs rule, as the Law text says.\n\n---\nSwoop: the faction board says \"ignoring rule\", the Law (WM.6.1 IV) says only \"considered a MOVE action\". Built as read, please confirm: we follow the board (ignoring rule).\n\nLedger rows: Vault/decision-log.md OPEN Winged Menace Guano count and Swoop rule\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: a68c31273355\n"
+  },
+  {
+   "number": 127,
+   "state": "open",
+   "title": "[wingedmenace] Guano count: WM.2.5 says Menace must first place a Guano token whenever it would have m...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: How many Guano tokens must Winged Menace place to go above four warriors in a clearing?\nChoice A (built now): One Guano each time a place or move ends above four, also if the clearing has one already. With no Guano left, Menace cannot go above four.\nChoice B: One Guano per clearing is enough. After that, Menace may go above four there freely.\n\n---\nGuano count: WM.2.5 says Menace must first place a Guano token whenever it would have more than four warriors in a clearing. Built as read, please confirm: one Guano per placement or move that ends above four, also when the clearing already holds one; with none left Menace cannot pass four there. Where a cleaned Guano goes back is not given.\n\nLedger rows: Vault/decision-log.md OPEN Winged Menace Guano count and Swoop rule\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: a86fd6d1471e\n"
+  },
+  {
+   "number": 126,
+   "state": "open",
+   "title": "[turnlings] Corporate Overreach II: may a free Lizard garden or Riverfolk trade post be of another ...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: May a free Lizard garden or Riverfolk trade post from Corporate Overreach II have a different suit than its clearing?\nChoice A (built now): No. It takes the clearing's suit, as Build and Establish do.\nChoice B: Yes. You may pick any suit for it.\n\n---\nCorporate Overreach II: may a free Lizard garden or Riverfolk trade post be of another suit than its clearing? Built as read, please confirm: it uses the clearing's suit, as Build and Establish do.\n\nLedger rows: Vault/decision-log.md OPEN free Lizard garden / trade post\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 57dbd9d03895\n"
+  },
+  {
+   "number": 125,
+   "state": "open",
+   "title": "[doomedvagabond] Does a Doomed Vagabond character played on the official Vagabond board score Despot Inf...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Does a Doomed Vagabond character on the normal Vagabond board score Despot Infamy for removing pieces?\nChoice A (built now): No. The code does not score it for that character.\nChoice B: Yes. It scores Despot Infamy like the normal Vagabond.\n\n---\nDoes a Doomed Vagabond character played on the official Vagabond board score Despot Infamy (Law 9.2.9) for removing pieces? Nothing decided, code unchanged.\n\nLedger rows: Vault/decision-log.md OPEN Despot Infamy\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 38989cd367ee\n"
+  },
+  {
+   "number": 124,
+   "state": "open",
+   "title": "[doomedvagabond] The Law of Doom does not say what happens when the Doomed Vagabond's quest deck is empty.",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: What happens when the Doomed Vagabond's quest deck runs out?\nChoice A (built now): No new quest is dealt. Play goes on without one.\nChoice B: Shuffle the used quests back into a new quest deck.\n\n---\nThe Law of Doom does not say what happens when the Doomed Vagabond's quest deck is empty. Built as read, please confirm: no new quest is dealt once the deck is empty.\n\nLedger rows: Vault/decision-log.md OPEN doomed quest deck runs out\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 29ec7c89f866\n"
+  },
+  {
+   "number": 123,
+   "state": "open",
+   "title": "[legends] The Power of the Schwartz: \"as if it were yours\".",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: When Power of the Schwartz moves a piece \"as if it were yours\", what rules apply?\nChoice A (built now): The target clearing must be adjacent, you must rule the start or the end, and only a building needs an open slot.\nChoice B: It moves exactly as your own piece moves, with all your faction's move rules and limits.\n\n---\nThe Power of the Schwartz: \"as if it were yours\". Built as read, please confirm: the destination is adjacent, you rule the origin or destination, and an open slot is needed for a building only.\n\nLedger rows: Vault/decision-log.md turnling-gain-rule\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: c4dba63b3938\n"
+  },
+  {
+   "number": 122,
+   "state": "open",
+   "title": "[legends] The Precious names no start clearing nor move limit.",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: The Precious: where does the Ring pawn start and how far does it move?\nChoice A (built now): It starts in the bearer's clearing with the most pieces. It moves one clearing per turn. \"Swap up to 3\" swaps 3 (or all if fewer).\nChoice B: Another reading. Tell us which part differs.\n\n---\nThe Precious names no start clearing nor move limit. Built as read, please confirm: the Ring pawn starts in the bearer's clearing with the most pieces, moves one adjacent clearing per turn, and \"swap up to 3\" moves 3 (or all if fewer).\n\nLedger rows: Vault/decision-log.md turnling-gain-rule\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 91268d58d85a\n"
+  },
+  {
+   "number": 121,
+   "state": "open",
+   "title": "[legends] Bonafied Prince: \"build at no cost\".",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Bonafied Prince \"build at no cost\": who may use it?\nChoice A (built now): Only the Marquise (it uses the building track). The quest option takes two cards of the quest's suit; birds count.\nChoice B: Any faction that builds.\n\n---\nBonafied Prince: \"build at no cost\". Built as read, please confirm: offered to the Marquise only (its building track); the quest option takes two cards matching the quest's suit, birds counting.\n\nLedger rows: Vault/decision-log.md turnling-gain-rule\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 8e77bd194019\n"
+  },
+  {
+   "number": 120,
+   "state": "open",
+   "title": "[legends] Friendship Ring: \"an enemy's relationship marker\".",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Friendship Ring: whose relationship marker moves?\nChoice A (built now): A Vagabond bearer moves its own marker for an enemy. Any other bearer moves an enemy Vagabond's marker for the bearer.\nChoice B: Only a Vagabond bearer may use it.\n\n---\nFriendship Ring: \"an enemy's relationship marker\". Built as read, please confirm: a Vagabond bearer moves its own marker of an enemy; any other bearer moves an enemy Vagabond's marker of the bearer.\n\nLedger rows: Vault/decision-log.md turnling-gain-rule\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 6b12ae9d18c3\n"
+  },
+  {
+   "number": 119,
+   "state": "open",
+   "title": "[legends] Ring powers share one lobby select, so choosing a Ringbearer or Exhaust rule plays it w...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Ring powers share one lobby box. Is it OK that a Ringbearer or Exhaust pick always uses Lil' Looters for capture?\nChoice A (built now): Yes. Keep one box, with Lil' Looters as the capture rule.\nChoice B: No. Give each ring power its own box.\n\n---\nRing powers share one lobby select, so choosing a Ringbearer or Exhaust rule plays it with Lil' Looters as the capture rule. Built as read, please confirm.\n\nLedger rows: Vault/decision-log.md turnling-gain-rule\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: b73aa09a1fe3\n"
+  },
+  {
+   "number": 118,
+   "state": "open",
+   "title": "[legends] Pickpockets: \"the bearer's clearing\" for a non-Vagabond bearer.",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Pickpockets: which clearing is \"the bearer's clearing\" when the bearer is not a Vagabond?\nChoice A (built now): Any clearing with the bearer's pieces. The pickpocket shows every matching card.\nChoice B: Only the clearing with the most of the bearer's pieces.\n\n---\nPickpockets: \"the bearer's clearing\" for a non-Vagabond bearer. Built as read, please confirm: any clearing with the bearer's pieces; the pickpocket reveals every matching card.\n\nLedger rows: Vault/decision-log.md turnling-gain-rule\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: b92d7213b067\n"
+  },
+  {
+   "number": 117,
+   "state": "open",
+   "title": "[legends] My Lil' Inferno names no map geometry.",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: My Lil' Inferno: how do the Fyre clearings and gateways work?\nChoice A (built now): The Fyre clearings are the Inferno map's 3 inner clearings. One suited marker per suit opens one gateway. \"Move up to 4\" moves at most 4. The gateway is a Daylight action.\nChoice B: Another reading. Tell us which part differs.\n\n---\nMy Lil' Inferno names no map geometry. Built as read, please confirm: the Fyre clearings are the Inferno map's 3 inner clearings, one suited marker per suit opens one gateway, \"move up to 4\" moves all there (at most 4), and the gateway is a Daylight action.\n\nLedger rows: Vault/decision-log.md turnling-gain-rule\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 9113e36f8351\n"
+  },
+  {
+   "number": 116,
+   "state": "open",
+   "title": "[legends] Bushblazer: \"remove ALL defenseless pieces from your clearing\".",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Bushblazer: which pieces count as \"defenseless\"?\nChoice A (built now): In one clearing with your warriors: the buildings and tokens of each enemy with no warriors or pawn there. Scored as removal outside battle.\nChoice B: Every enemy piece with no warrior of its own owner in that clearing, warriors not counted.\n\n---\nBushblazer: \"remove ALL defenseless pieces from your clearing\". Built as read, please confirm: one clearing with your warriors; the buildings and tokens of every enemy with no warriors or pawn there; scored as removal outside battle.\n\nLedger rows: Vault/decision-log.md turnling-gain-rule\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: d82dcfe43668\n"
+  },
+  {
+   "number": 115,
+   "state": "open",
+   "title": "[deepwoods] DW.2: when a setup Settle's random tile has fewer slots than the buildings already ther...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Setup Settle: the new tile has fewer slots than the buildings already there. What happens?\nChoice A (built now): The clearing keeps all its buildings. (Bots use the printed tile, so this is for humans only.)\nChoice B: The extra buildings are removed.\n\n---\nDW.2: when a setup Settle's random tile has fewer slots than the buildings already there, the player cannot place the building elsewhere, Settle another clearing or forego it. Built as read, please confirm: the clearing keeps the buildings (only without bots; a bot uses the printed tile).\n\nLedger rows: Vault/decision-log.md turnling-gain-rule\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: c1bf48c60ce2\n"
+  },
+  {
+   "number": 114,
+   "state": "open",
+   "title": "[deepwoods] DW.5 \"spend a card to take a matching Settler token\" does not say what the card must ma...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Settler token: what must the card match, and what does the Settler's suit do?\nChoice A (built now): Any card works. The Settler takes that card's suit (a bird card gives a bird Settler). The suit does nothing more.\nChoice B: The card must match the clearing's suit.\n\n---\nDW.5 \"spend a card to take a matching Settler token\" does not say what the card must match or what a Settler's suit does. Built as read, please confirm: any card is accepted, the Settler takes that card's suit (a bird card gives a bird Settler) and has no further effect.\n\nLedger rows: Vault/decision-log.md turnling-gain-rule\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 017e02d8ae51\n"
+  },
+  {
+   "number": 113,
+   "state": "open",
+   "title": "[legends] On the Legends map the river crosses roads at bridges but runs through forests, so its ...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Legends map: does the river link any clearings?\nChoice A (built now): No. There are no water links at all.\nChoice B: Yes. The river links the clearings it passes (tell us which).\n\n---\nOn the Legends map the river crosses roads at bridges but runs through forests, so its river links cannot be read. Built as read, please confirm: no water links at all.\n\nLedger rows: Vault/decision-log.md turnling-gain-rule\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: f421ebac32d0\n"
+  },
+  {
+   "number": 112,
+   "state": "open",
+   "title": "[urban] The board prints 3 ruins, not 4, and church slots numbered 0-3 with no rules text.",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: This map board prints 3 ruins and church slots 0-3 with no rules text. What do they do?\nChoice A (built now): 3 ruins, as printed. The church slots have no extra effect.\nChoice B: 4 ruins, as usual. The church slots have an effect (tell us which).\n\n---\nThe board prints 3 ruins, not 4, and church slots numbered 0-3 with no rules text. Built as read, please confirm: 3 ruins as printed, and the church slots have no extra effect.\n\nLedger rows: Vault/decision-log.md turnling-gain-rule\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 618d065330d7\n"
+  },
+  {
+   "number": 111,
+   "state": "open",
+   "title": "[turnlings] The black Demand die (Corporate Overreach) names its faces but not how many of each.",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: How many of each face does the black Demand die have?\nChoice A (built now): Face I three times, face II twice, face III once, as on the Doomsayers' Union board.\nChoice B: Two of each face.\n\n---\nThe black Demand die (Corporate Overreach) names its faces but not how many of each. Built as read, please confirm: from the Doomsayers' Union board, face I three times, II twice, III once.\n\nLedger rows: Vault/decision-log.md turnling-gain-rule\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 1d34f19ed7de\n"
+  },
+  {
+   "number": 110,
+   "state": "open",
+   "title": "[turnlings] The Infected die has no face list in the Law or the card.",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: What faces does the Infected die have?\nChoice A (built now): A fox, mouse or rabbit face (the clearing suits).\nChoice B: Other faces. Tell us the list.\n\n---\nThe Infected die has no face list in the Law or the card. Built as read, please confirm: a fox, mouse or rabbit die.\n\nLedger rows: Vault/decision-log.md turnling-gain-rule\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: f9d11a00d135\n"
+  },
+  {
+   "number": 109,
+   "state": "open",
+   "title": "[turnlings] May the player who scores a turnling turn it over to themselves?",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: May the player who scores a turnling give it to themselves?\nChoice A (built now): No. It must go to another player. Bots pick the one with the fewest VP.\nChoice B: Yes. They may keep it.\n\n---\nMay the player who scores a turnling turn it over to themselves? Built as read, please confirm: no, it must go to another player (bots pick the one with the fewest VP).\n\nLedger rows: Vault/decision-log.md turnling-gain-rule\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 4901cad7b23b\n"
+  },
+  {
+   "number": 108,
+   "state": "open",
+   "title": "[inferno] D2.1.8 with mixed seats: bots always use Advanced Setup.",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Inferno with bots: bots always use Advanced Setup. When is the cover piece used?\nChoice A (built now): Only when no seat used Advanced Setup.\nChoice B: Always, also when some seats used Advanced Setup.\n\n---\nD2.1.8 with mixed seats: bots always use Advanced Setup. Built as read, please confirm: the cover piece is used only when no seat used Advanced Setup.\n\nLedger rows: Vault/decision-log.md Inferno layout and Lake of Fyre\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 1d2b0d11e9ad\n"
+  },
+  {
+   "number": 107,
+   "state": "open",
+   "title": "[inferno] D2.1.4 says some areas adjacent to the cover are not forests, without saying which.",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Inferno cover: which forests next to the cover stop being forests?\nChoice A (built now): Every forest that touches a covered clearing.\nChoice B: Only the forests the board's flames cover.\n\n---\nD2.1.4 says some areas adjacent to the cover are not forests, without saying which. Built as read, please confirm: every forest touching a covered clearing is dropped. The board's flames would settle exactly which.\n\nLedger rows: Vault/decision-log.md Inferno layout and Lake of Fyre\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: bf6d09c81768\n"
+  },
+  {
+   "number": 106,
+   "state": "open",
+   "title": "[inferno] D2.1.7 says the Lake (blank side) is a river linking its 3 clearings.",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Inferno Lake: are all 3 lake clearings linked to each other by river?\nChoice A (built now): Yes. All 3 link to each other, so the left-edge clearing and the top-right corner link too.\nChoice B: No. The lake links only clearings that sit next to each other along it.\n\n---\nD2.1.7 says the Lake (blank side) is a river linking its 3 clearings. Built as read, please confirm: all three are mutually river-adjacent, so the left-edge clearing and the top-right corner are river-adjacent through it.\n\nLedger rows: Vault/decision-log.md Inferno layout and Lake of Fyre\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 4f974e317dc2\n"
+  },
+  {
+   "number": 105,
+   "state": "open",
+   "title": "[doomed] The \"?\" craft-cost icon on Words of Undoing, Bottom Feeder and Devotion to the Deep (2 ...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: What does the \"?\" craft cost mean on Words of Undoing, Bottom Feeder and Devotion to the Deep?\nChoice A (built now): Nothing special. The cards keep the normal craft cost.\nChoice B: Any one card of any suit.\n\n---\nThe \"?\" craft-cost icon on Words of Undoing, Bottom Feeder and Devotion to the Deep (2 each) is not explained anywhere. Built as read, please confirm: those cards keep the default craft cost.\n\nLedger rows: Vault/decision-log.md doomed-dark-deck-open\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 9b55de6f23af\n"
+  },
+  {
+   "number": 104,
+   "state": "open",
+   "title": "[doomed] The Law of Doom says one Action!",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: How many Action! booster cards go in the deck with more than 5 players?\nChoice A (built now): All 10 cards, at 5 or more players.\nChoice B: One card for each player above 5.\n\n---\nThe Law of Doom says one Action! booster per player above 5 and calls the component 20 cards, but the two sheets hold 10 cards and name no player count. Built as read, please confirm: all 10 cards are added at 5 or more players.\n\nLedger rows: Vault/decision-log.md doomed-dark-deck-open\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 8dfc7c45d965\n"
+  },
+  {
+   "number": 103,
+   "state": "open",
+   "title": "[hirelings] Who takes a supply hireling (H.1.1 \"any\") and who receives a hand-over (H.1.3 \"any othe...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: Who picks which supply hireling is taken, and who gets a hand-over?\nChoice A (built now): The game picks for everyone: the first supply card, and the other player with the fewest VP.\nChoice B: A human player picks for themselves (a prompt). Bots still pick by themselves.\n\n---\nWho takes a supply hireling (H.1.1 \"any\") and who receives a hand-over (H.1.3 \"any other player\") is chosen automatically, also for human players: the first supply card, and the other player with the fewest VP. Built as read, please confirm, or a human prompt is next.\n\nLedger rows: Vault/decision-log.md hireling-control-die\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 937c5f12dd04\n"
+  },
+  {
+   "number": 102,
+   "state": "open",
+   "title": "[hirelings] The six faces of the hireling control die are not in the Law or the rulebook.",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: What are the six faces of the hireling control die?\nChoice A (built now): 1 gold + 1 red, 2 gold + 1 red, 2 gold + 2 red, and two of each, as in the official digital game.\nChoice B: Other faces. Tell us the list.\n\n---\nThe six faces of the hireling control die are not in the Law or the rulebook. Built as read, please confirm: 1 gold + 1 red, 2 gold + 1 red, 2 gold + 2 red, two of each, matching the official digital game's roll results.\n\nLedger rows: Vault/decision-log.md hireling-control-die\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: b13a07362cb3\n"
+  },
   {
    "number": 97,
    "state": "open",
@@ -25754,6 +26404,16 @@
   "helpers": {
    "runs": [
     {
+     "time": "2026-12-04T12:09:30.906Z",
+     "agent": "feedback",
+     "issues": [],
+     "elements": [],
+     "fresh": 77843,
+     "total": 985297,
+     "costUsd": 0.8996268000000001,
+     "durationMs": 230321
+    },
+    {
      "time": "2026-12-03T11:18:45.370Z",
      "agent": "patrol",
      "issues": [],
@@ -26399,16 +27059,6 @@
      "total": 262499,
      "costUsd": 0.49366099999999996,
      "durationMs": 38593
-    },
-    {
-     "time": "2026-11-24T15:05:52.347Z",
-     "agent": "feedback",
-     "issues": [],
-     "elements": [],
-     "fresh": 54875,
-     "total": 327428,
-     "costUsd": 0.5127666,
-     "durationMs": 34679
     }
    ],
    "perDay": [
@@ -26471,6 +27121,11 @@
      "day": "2026-12-03",
      "fresh": 133153,
      "total": 1591049
+    },
+    {
+     "day": "2026-12-04",
+     "fresh": 77843,
+     "total": 985297
     }
    ],
    "byElement": {
@@ -26559,8 +27214,8 @@
      "runs": 3
     }
    },
-   "fresh": 3131090,
-   "total": 69832732
+   "fresh": 3208933,
+   "total": 70818029
   },
   "check": {
    "wf_f80ad8f3-b88": {

@@ -27,7 +27,7 @@ svg text{fill:var(--mute);font-size:10px}
 #q{width:100%;padding:9px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:inherit;margin:6px 0}.el a.n{color:var(--blue);font-size:12px;margin-right:6px}
 .tr{display:grid;grid-template-columns:minmax(120px,1.2fr) auto 2fr auto;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);font-size:13px}.tr .bar{height:12px}.tr .bar i{background:var(--blue)}@media(max-width:700px){.tr{grid-template-columns:1fr 1fr}.tr .bar{grid-column:1/3}}
 .chip.trained{background:var(--ok);color:#fff;border-color:var(--ok)}.chip.partly{background:var(--open);color:#fff;border-color:var(--open)}.chip.none{color:var(--mute)}.chip.live{background:var(--now);color:#000;border-color:var(--now)}
-#grf{width:100%;height:85vh;border:0;border-radius:10px;background:var(--card)}pre.lg{white-space:pre-wrap;font-size:12px;margin:6px 0 0}
+#grf,#atf,#lwf{width:100%;height:85vh;border:0;border-radius:10px;background:var(--card)}pre.lg{white-space:pre-wrap;font-size:12px;margin:6px 0 0}
 h3{margin:18px 0 8px;font-size:14px;color:var(--mute)}
 .nd{display:flex;gap:10px;align-items:baseline;padding:7px 0;border-bottom:1px solid var(--line)}.nd:last-child{border:0}.nd b{min-width:2.2em;text-align:right;font-size:18px}.nd a{color:var(--blue)}.nd.warn b{color:var(--bad)}
 .pj{display:grid;grid-template-columns:minmax(130px,1fr) 2fr minmax(90px,auto);gap:4px 10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}.pj:last-child{border:0}.pj .sub{grid-column:1/-1}.pj .bar i.b2{background:var(--blue)}@media(max-width:600px){.pj{grid-template-columns:1fr auto}.pj .bar{grid-column:1/-1;order:3}}
@@ -53,7 +53,7 @@ h3{margin:18px 0 8px;font-size:14px;color:var(--mute)}
 @media(max-width:600px){.ct thead{display:none}.ct,.ct tbody,.ct tr,.ct td{display:block;width:100%}.ct tr{border-bottom:2px solid var(--line);padding:6px 0}.ct td{border:0;padding:2px 0}.ct td:before{content:attr(data-h) ": ";color:var(--mute);font-size:12px}}
 </style></head><body>
 <h1>Dominion project</h1><div class="sub" id="gen">loading...</div>
-<div class="tabs"><button id="t-ov">Overview</button><button id="t-wf">Workflows</button><button id="t-now">Factory now</button><button id="t-fb">Finished &amp; feedback</button><button id="t-tr">Training</button><button id="t-gr">How it grew</button><button id="t-ch">Agent changes</button><button id="t-qs">Questions</button><button id="t-co">Costs</button></div>
+<div class="tabs"><button id="t-ov">Overview</button><button id="t-wf">Workflows</button><button id="t-now">Factory now</button><button id="t-fb">Finished &amp; feedback</button><button id="t-tr">Training</button><button id="t-gr">How it grew</button><button id="t-ch">Agent changes</button><button id="t-qs">Questions</button><button id="t-co">Costs</button><button id="t-at">Rules atlas</button><button id="t-lw">Fan Law</button></div>
 <div id="tab-ov" style="display:none"><div id="ovb"></div></div>
 <div id="tab-wf" style="display:none"><div id="wfb"></div></div>
 <div id="tab-now" style="display:none"><div class="card" id="now"></div>
@@ -66,6 +66,8 @@ h3{margin:18px 0 8px;font-size:14px;color:var(--mute)}
 <div id="tab-ch" style="display:none"><div class="sub">What the recurring agents (the feedback helper every 30 minutes, the patrol every 4 hours) found and what they did about it. Factory and chat work is not shown here.</div><div id="chf"><select id="ch-e" aria-label="Element"></select><select id="ch-a" aria-label="Found by"><option value="">all agents</option></select><select id="ch-s" aria-label="Status"><option value="">all statuses</option></select><input id="ch-q" placeholder="Search"></div><div id="chb"></div></div>
 <div id="tab-qs" style="display:none"><div class="sub">Rules questions the cards do not answer. Each one is built to one reading already. Research when you can and write your answer; the feedback helper (every 30 minutes) builds it and marks it done.</div><div id="qsf"><select id="qs-s" aria-label="Status"><option value="open">waiting for you</option><option value="answered">answered</option><option value="done">done</option><option value="">all</option></select><input id="qs-q" placeholder="Search" type="search"></div><div id="qsb"></div></div>
 <div id="tab-co" style="display:none"><div id="cob"></div></div>
+<div id="tab-at" style="display:none"><div class="sub"><a href="atlas/index.html" target="_blank" rel="noopener">open full page</a></div><iframe id="atf" title="Root Faction Rules Atlas"></iframe></div>
+<div id="tab-lw" style="display:none"><div class="sub"><a href="law/index.html" target="_blank" rel="noopener">open full page</a></div><iframe id="lwf" title="Law of Root: Fan Factions"></iframe></div>
 <div id="tab-gr" style="display:none"><div class="sub"><a href="grew.html" target="_blank" rel="noopener">open full page</a></div><iframe id="grf" title="How the factory grew"></iframe></div>
 <div id="ov"><div id="ovl"><div id="pw"><img id="ovi" alt=""></div><div class="cp" id="ovc"></div><div class="cp">Tap the picture to drop a numbered pin.</div></div>
 <div id="ovr"><b id="ovn"></b><div id="pins" class="sub"></div><textarea id="fb-text" placeholder="What is wrong or what you want? (pin 2: braid too thin)"></textarea><label class="sub" for="fb-score">Your score for this (0-100%), optional</label><div style="display:flex;gap:8px"><input id="fb-score" type="number" min="0" max="100" step="1" placeholder="%" style="width:80px"><input id="fb-sl" type="range" min="0" max="100" step="1" value="50"></div><div class="sub">Your scores teach the HUD checker your scale.</div><button id="fb-save">Save feedback</button><div id="fbm"></div>
@@ -167,7 +169,7 @@ async function save(){const t=$('fb-text').value.trim(),m=$('fbm');m.className='
   m.textContent='Saved as #'+j.number;$('fb-text').value='';$('fb-score').value='';PINS=[];pinsHtml();histLoad()}
  catch(x){m.className='er';m.textContent='GitHub says: '+x.message}}
 document.addEventListener('keydown',ev=>{if(ev.key=='Escape')closeOv()});
-const TABS=['ov','wf','now','fb','tr','gr','ch','qs','co'];
+const TABS=['ov','wf','now','fb','tr','gr','ch','qs','co','at','lw'];
 let QS=null;
 const qState=i=>{const l=i.labels.map(x=>x.name);return i.state=='closed'||l.includes('q:done')?'done':l.includes('q:answered')||l.includes('q:in-progress')?'answered':'open'};
 async function qsLoad(){const b=$('qsb');if(!tok()){if(!D||!D.questions){b.innerHTML='<div class="sub">Loading questions...</div>';return}QS=D.questions.map(i=>({...i,html_url:R+i.number})).sort((x,y)=>x.number-y.number);qsHtml();return}
@@ -255,7 +257,7 @@ ${a?`<div class="sub"><b>Level up when:</b> ${esc(a.promoteWhen)}. <b>Down when:
 <div class="sub" style="margin-top:4px"><b>Its files:</b> ${w.files.map(f=>`<a target="_blank" rel="noopener" href="${GHB}${esc(f)}">${esc(f)}</a>`).join(', ')}</div>
 <a class="gb" style="margin-top:10px" target="_blank" rel="noopener" href="${u}">Ask for a change</a></div>`}).join('');
  $('wfb').innerHTML=h}
-function tab(t){TABS.forEach(k=>{$('tab-'+k).style.display=k==t?'':'none';$('t-'+k).className=k==t?'on':''});if(t=='gr'&&!$('grf').getAttribute('src'))$('grf').src='grew.html';if(t=='qs')qsLoad();try{localStorage.setItem('fstab',t)}catch(e){}}
+function tab(t){TABS.forEach(k=>{$('tab-'+k).style.display=k==t?'':'none';$('t-'+k).className=k==t?'on':''});if(t=='gr'&&!$('grf').getAttribute('src'))$('grf').src='grew.html';if(t=='at'&&!$('atf').getAttribute('src'))$('atf').src='atlas/index.html';if(t=='lw'&&!$('lwf').getAttribute('src'))$('lwf').src='law/index.html';if(t=='qs')qsLoad();try{localStorage.setItem('fstab',t)}catch(e){}}
 TABS.forEach(k=>$('t-'+k).onclick=()=>tab(k));$('q').oninput=fbHtml;$('fb-sl').oninput=()=>{$('fb-score').value=$('fb-sl').value};$('fb-score').oninput=()=>{if($('fb-score').value!=='')$('fb-sl').value=$('fb-score').value};
 const pc=v=>v==null?'-':Math.round(v*100)+'%',sg=v=>v==null?'-':(v>=0?'+':'')+Math.round(v*100)+' pts';
 function trHtml(){const T=D&&D.training;if(!T){$('trb').innerHTML='<div class="card sub">Training data unavailable.</div>';return}
@@ -284,6 +286,6 @@ if(!C.rows.length&&!C.commits.length){$('chb').innerHTML='<div class="card sub">
  h+='<div class="card"><h2>Latest agent commits</h2>'+(C.commits||[]).map(c=>`<div class="cl"><span>${esc(c.date)}</span><span><a target="_blank" rel="noopener" href="${CH}${esc(c.hash)}">${esc(c.hash)}</a> <span class="chip">${esc(c.agent)}</span> ${esc(c.subject)}</span></div>`).join('')+'</div>';
  $('chb').innerHTML=h}
 ['ch-e','ch-a','ch-s'].forEach(i=>$(i).onchange=chHtml);$('ch-q').oninput=chHtml;
-let t0='ov';try{t0=localStorage.getItem('fstab')||'ov'}catch(e){}const hh=location.hash.slice(1);if(hh=='overview')t0='ov';else if(hh=='workflows')t0='wf';else if(hh=='factory')t0='now';else if(hh=='feedback')t0='fb';else if(hh=='training')t0='tr';else if(hh=='grew')t0='gr';else if(hh=='changes')t0='ch';else if(hh=='questions')t0='qs';else if(hh=='costs')t0='co';if(!TABS.includes(t0))t0='ov';tab(t0);
+let t0='ov';try{t0=localStorage.getItem('fstab')||'ov'}catch(e){}const hh=location.hash.slice(1);if(hh=='overview')t0='ov';else if(hh=='workflows')t0='wf';else if(hh=='factory')t0='now';else if(hh=='feedback')t0='fb';else if(hh=='training')t0='tr';else if(hh=='grew')t0='gr';else if(hh=='changes')t0='ch';else if(hh=='questions')t0='qs';else if(hh=='costs')t0='co';else if(hh=='atlas')t0='at';else if(hh=='law')t0='lw';if(!TABS.includes(t0))t0='ov';tab(t0);
 go();setInterval(go,60000);
 </script></body></html>
