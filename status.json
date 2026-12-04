@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T12:50:36.587Z",
+ "generatedAt": "2026-12-04T13:00:07.235Z",
  "stages": [
   {
    "id": "reader",
@@ -4725,7 +4725,7 @@
   "release": {
    "live": "dominion-v266",
    "main": "dominion-v266",
-   "commitsSinceLive": 31
+   "commitsSinceLive": 35
   },
   "branches": {
    "list": [
@@ -4799,7 +4799,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T12:50:36.000Z",
+    "lastRun": "2026-12-04T13:00:07.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4915,10 +4915,30 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 131
+     "commits": 135
     }
    ],
    "latest": [
+    {
+     "hash": "1a01482",
+     "date": "2026-12-04",
+     "subject": "Merge fix/online-play-2 (online: wait for every seat's setup choices before the first turn; live check waits for Firebase sync)"
+    },
+    {
+     "hash": "8b02043",
+     "date": "2026-12-04",
+     "subject": "online: wait for every seat's quick-setup choices before the first action; live check waits for the relay"
+    },
+    {
+     "hash": "668f3c0",
+     "date": "2026-12-04",
+     "subject": "Merge feat/visits (visitor counter: Caddy access log on the Dominion site, hourly daily.json, Overview card on the status page)"
+    },
+    {
+     "hash": "fc29bdb",
+     "date": "2026-12-04",
+     "subject": "feat(visits): server visit counter (Caddy log + hourly script) and Visitors card on the factory Overview"
+    },
     {
      "hash": "2b3bca9",
      "date": "2026-12-04",
@@ -4948,29 +4968,37 @@
      "hash": "55188a1",
      "date": "2026-12-04",
      "subject": "fix(U&R deck): printed craft costs, Birdy Boom-Boom!, Escorts reach, Prophetic Sight, Salt Factory, Cobbler Commander, Trailblazers, Field M"
-    },
-    {
-     "hash": "9e4565b",
-     "date": "2026-12-04",
-     "subject": "maps3d: drop the stale Wastelands 3D board (old 13-clearing layout; the game no longer lists it until a re-bake)"
-    },
-    {
-     "hash": "e5c97e3",
-     "date": "2026-12-04",
-     "subject": "fix(online): refill nested wire holes (half-empty Eyrie Decree threw on decreeAdd); live two-browser play check"
-    },
-    {
-     "hash": "fa1cd06",
-     "date": "2026-12-04",
-     "subject": "Merge fix/out-wastelands (Wastelands rebuilt from the Outsiders board: statues, Walled City, river + drain, Barren Trails, Water economy, no"
-    },
-    {
-     "hash": "b2c9e8c",
-     "date": "2026-12-04",
-     "subject": "fix(Wastelands): rebuild the map from the Outsiders board, Water economy, Barren Trails, no Oasis"
     }
    ],
    "last24": [
+    {
+     "hash": "1a01482",
+     "time": "2026-12-04T13:59:50+01:00",
+     "subject": "Merge fix/online-play-2 (online: wait for every seat's setup choices before the first turn; live check waits for Firebase sync)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "8b02043",
+     "time": "2026-12-04T13:58:33+01:00",
+     "subject": "online: wait for every seat's quick-setup choices before the first action; live check waits for the relay",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "668f3c0",
+     "time": "2026-12-04T13:58:29+01:00",
+     "subject": "Merge feat/visits (visitor counter: Caddy access log on the Dominion site, hourly daily.json, Overview card on the status page)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "fc29bdb",
+     "time": "2026-12-04T13:58:14+01:00",
+     "subject": "feat(visits): server visit counter (Caddy log + hourly script) and Visitors card on the factory Overview",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "2b3bca9",
      "time": "2026-12-04T13:49:37+01:00",
@@ -5362,37 +5390,9 @@
      "subject": "Merge fix/doomed-final (Deep Woods human setup picks + online setup Settle, Demand face II free placement, OPEN notes)",
      "agent": "lead",
      "branch": "feedback"
-    },
-    {
-     "hash": "e444153",
-     "time": "2026-12-04T02:38:31+01:00",
-     "subject": "Corporate Overreach II: free (cost-ignoring) building or token for any faction (freePlaceOptions/freePlace); log OPEN: empty Doomed quest de",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "443dd83",
-     "time": "2026-12-04T02:38:20+01:00",
-     "subject": "test-lobby-slingshot-row: call the page global through window (lint no-undef); bundle rebuild",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "4dd635c",
-     "time": "2026-12-04T02:37:27+01:00",
-     "subject": "Merge fix/doomed-legends-6 (Friendship Ring, Bonafied Prince, The Precious, Power of the Schwartz, Seizure outside battle, Lil' Inferno rive",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "de18a6a",
-     "time": "2026-12-04T02:37:14+01:00",
-     "subject": "Legends: Friendship Ring, Bonafied Prince, The Precious, Power of the Schwartz; Seizure outside battle; Inferno Fyre river cut",
-     "agent": "lead",
-     "branch": "feedback"
     }
    ],
-   "last24Count": 174
+   "last24Count": 170
   },
   "trust": {
    "tests": {
@@ -6310,10 +6310,244 @@
     },
     "failed": 13
    }
+  },
+  "visits": {
+   "today": {
+    "visits": 0,
+    "visitors": 0
+   },
+   "last7": {
+    "visits": 0,
+    "visitors": 0
+   },
+   "last30": {
+    "visits": 0,
+    "visitors": 0
+   },
+   "days": [
+    {
+     "date": "2026-11-05",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-11-06",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-11-07",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-11-08",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-11-09",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-11-10",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-11-11",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-11-12",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-11-13",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-11-14",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-11-15",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-11-16",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-11-17",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-11-18",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-11-19",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-11-20",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-11-21",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-11-22",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-11-23",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-11-24",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-11-25",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-11-26",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-11-27",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-11-28",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-11-29",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-11-30",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-12-01",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-12-02",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-12-03",
+     "visits": 0,
+     "visitors": 0
+    },
+    {
+     "date": "2026-12-04",
+     "visits": 0,
+     "visitors": 0
+    }
+   ]
   }
  },
  "feedbackAvailable": true,
  "questions": [
+  {
+   "number": 167,
+   "state": "open",
+   "title": "[online] A Vagabond's quick-setup character pick is not waited for online: the first seat can pl...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    },
+    {
+     "name": "q:raw"
+    }
+   ],
+   "body": "A Vagabond's quick-setup character pick is not waited for online: the first seat can play its whole turn (and the Vagabond seat can even act) while the pick modal is still open. The Law finishes setup before turn 1.\n\nLedger rows: tools/test-online-play-live.js (woodland,vagabond)\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: f77347314608"
+  },
+  {
+   "number": 166,
+   "state": "open",
+   "title": "[online] Online games have no Advanced Setup at all: hostStartOnline always uses quick setup (se...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    },
+    {
+     "name": "q:raw"
+    }
+   ],
+   "body": "Online games have no Advanced Setup at all: hostStartOnline always uses quick setup (setupUnits + placeStartingBuildings), so \"Advanced Setup ON for both humans\" cannot be played online yet. Building it means running the setup queue with each seat answered on its own client.\n\nLedger rows: tools/test-online-play-live.js, fix/online-play HANDOFF.md\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 8c2b7d1e69f1"
+  },
+  {
+   "number": 165,
+   "state": "open",
+   "title": "[ur-deck] The Upstarts & Renegades breakdown sheet puts Sabotage!, Prophetic Sight, Cooperative H...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    },
+    {
+     "name": "q:raw"
+    }
+   ],
+   "body": "The Upstarts & Renegades breakdown sheet puts Sabotage!, Prophetic Sight, Cooperative Housing and Goon for Hire under a \"Wild\" cost without a pip count. Built as read, please confirm: one card of any suit.\n\nLedger rows: Vault/decision-log.md ur-wild-cost\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: c49ab82a3aa0"
+  },
+  {
+   "number": 164,
+   "state": "open",
+   "title": "[wastelands-art] The re-baked Wastelands skin (desert, river + drain, all 21 roads) does not paint the f...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    },
+    {
+     "name": "q:raw"
+    }
+   ],
+   "body": "The re-baked Wastelands skin (desert, river + drain, all 21 roads) does not paint the four cat statues or the Walled City walls: Wildweave has no prop or wall layer for them outside the Gorge. The Barren Trails look like normal roads in the art (the board draws its water-drop mark on them). In the 3D board the river runs over the clearing discs it links and a bridge sprite sits on City Fountain. Add statue/wall art (a new Wildweave feature)?\n\nLedger rows: Vault/maps/wastelands.md\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 0402c12bae74"
+  },
   {
    "number": 163,
    "state": "open",
