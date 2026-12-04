@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T14:10:36.405Z",
+ "generatedAt": "2026-12-04T14:20:36.403Z",
  "stages": [
   {
    "id": "reader",
@@ -4723,9 +4723,9 @@
  },
  "overview": {
   "release": {
-   "live": "dominion-v266",
+   "live": "dominion-v267",
    "main": "dominion-v267",
-   "commitsSinceLive": 46
+   "commitsSinceLive": 0
   },
   "branches": {
    "list": [
@@ -4799,7 +4799,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T14:10:36.000Z",
+    "lastRun": "2026-12-04T14:20:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5392,7 +5392,7 @@
      "branch": "feedback"
     }
    ],
-   "last24Count": 168
+   "last24Count": 166
   },
   "trust": {
    "tests": {
