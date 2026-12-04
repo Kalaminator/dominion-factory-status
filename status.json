@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T23:10:36.409Z",
+ "generatedAt": "2026-12-04T23:20:36.411Z",
  "stages": [
   {
    "id": "reader",
@@ -4799,7 +4799,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T23:10:36.000Z",
+    "lastRun": "2026-12-04T23:20:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4821,9 +4821,9 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T19:17:36.000Z",
-    "nextRun": "2026-12-04T23:17:00.000Z",
-    "lastNote": "2026-12-04T20:17:36+01:00 merge conflict with main"
+    "lastRun": "2026-12-04T23:17:36.000Z",
+    "nextRun": "2026-12-05T03:17:00.000Z",
+    "lastNote": "2026-12-05T00:17:36+01:00 merge conflict with main"
    },
    {
     "key": "hardener",
@@ -4863,7 +4863,7 @@
    "perDay": [
     {
      "date": "2026-11-21",
-     "commits": 194
+     "commits": 190
     },
     {
      "date": "2026-11-22",
@@ -5392,7 +5392,7 @@
      "branch": "feedback"
     }
    ],
-   "last24Count": 141
+   "last24Count": 139
   },
   "trust": {
    "tests": {
