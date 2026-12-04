@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T00:30:36.413Z",
+ "generatedAt": "2026-12-04T00:40:36.417Z",
  "stages": [
   {
    "id": "reader",
@@ -4831,17 +4831,12 @@
   "release": {
    "live": "dominion-v264",
    "main": "dominion-v264",
-   "commitsSinceLive": 53
+   "commitsSinceLive": 59
   },
   "branches": {
    "list": [
     {
-     "name": "fix/doomed-dv-board",
-     "ahead": 1,
-     "date": "2026-12-04"
-    },
-    {
-     "name": "fix/doomed-turnlings-3",
+     "name": "fix/doomed-legends",
      "ahead": 1,
      "date": "2026-12-04"
     },
@@ -4915,7 +4910,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T00:30:36.000Z",
+    "lastRun": "2026-12-04T00:40:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4926,8 +4921,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T00:05:36.000Z",
-    "nextRun": "2026-12-04T00:35:00.000Z",
+    "lastRun": "2026-12-04T00:35:36.000Z",
+    "nextRun": "2026-12-04T01:05:00.000Z",
     "lastNote": null
    },
    {
@@ -5031,10 +5026,40 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 38
+     "commits": 44
     }
    ],
    "latest": [
+    {
+     "hash": "bf3b614",
+     "date": "2026-12-04",
+     "subject": "wildweave: the pit reads Doomed Inferno purgatories as its stairs (art only, no re-bake yet)"
+    },
+    {
+     "hash": "f9d4ac6",
+     "date": "2026-12-04",
+     "subject": "Merge fix/doomed-dv-board (Doomed Vagabond board: Collect Bounty, Freshen Quests, Deal, Despot Infamy; Captain pickers)"
+    },
+    {
+     "hash": "d82970e",
+     "date": "2026-12-04",
+     "subject": "Doomed Captains: human pickers for Blacksmith, Swindler and Zealot choices; offline bundle"
+    },
+    {
+     "hash": "21ad6fd",
+     "date": "2026-12-04",
+     "subject": "Merge fix/doomed-turnlings-3 (Cardinals as warriors, Forest Connections, Cure-All, borrow Grunts, turnling pickers)"
+    },
+    {
+     "hash": "4303e32",
+     "date": "2026-12-04",
+     "subject": "Doomed turnlings: Cardinals as own warriors, Forest Connections, Miracle Cure-All use, enemies borrowing Grunts, human pickers (Golden Pig, "
+    },
+    {
+     "hash": "b372d39",
+     "date": "2026-12-04",
+     "subject": "Doomed Vagabond board: seat option (4+ players), Collect Bounty quests, Freshen Quests, Despot Infamy, Hostile deal"
+    },
     {
      "hash": "1b9f987",
      "date": "2026-12-04",
@@ -5054,39 +5079,51 @@
      "hash": "a4d7be9",
      "date": "2026-12-04",
      "subject": "Merge fix/doomed-vagabond-2 (6 Doomed Captain abilities, Naifs seat option)"
-    },
-    {
-     "hash": "f55267a",
-     "date": "2026-12-04",
-     "subject": "Naifs of the Deep Woods: Knaves seat option with the Alliance warriors (Doomed)"
-    },
-    {
-     "hash": "2c2b058",
-     "date": "2026-12-04",
-     "subject": "Doomed Knave Captains: wire Bard, Barkeep, Berserker, Blacksmith, Swindler, Zealot abilities"
-    },
-    {
-     "hash": "d1c7069",
-     "date": "2026-12-04",
-     "subject": "Doomed turnlings: move passives (Bug carry, Caravan carry + draw, Golden Knight hit on entry, Infectious Spirit placement)"
-    },
-    {
-     "hash": "d911286",
-     "date": "2026-12-04",
-     "subject": "Merge fix/doomed-vagabond (7 Doomed Vagabond characters, Doomed Captains data)"
-    },
-    {
-     "hash": "f334998",
-     "date": "2026-12-04",
-     "subject": "Merge fix/doomed-turnlings (turnling gain rule, 8 Doomed turnlings part 1)"
-    },
-    {
-     "hash": "482431e",
-     "date": "2026-12-04",
-     "subject": "Doomed Vagabond characters: Bard, Barkeep, Berserker, Blacksmith, Swindler, Zealot, Grouch (+ Doomed Captain data)"
     }
    ],
    "last24": [
+    {
+     "hash": "bf3b614",
+     "time": "2026-12-04T01:33:59+01:00",
+     "subject": "wildweave: the pit reads Doomed Inferno purgatories as its stairs (art only, no re-bake yet)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "f9d4ac6",
+     "time": "2026-12-04T01:32:18+01:00",
+     "subject": "Merge fix/doomed-dv-board (Doomed Vagabond board: Collect Bounty, Freshen Quests, Deal, Despot Infamy; Captain pickers)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "d82970e",
+     "time": "2026-12-04T01:31:51+01:00",
+     "subject": "Doomed Captains: human pickers for Blacksmith, Swindler and Zealot choices; offline bundle",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "21ad6fd",
+     "time": "2026-12-04T01:30:46+01:00",
+     "subject": "Merge fix/doomed-turnlings-3 (Cardinals as warriors, Forest Connections, Cure-All, borrow Grunts, turnling pickers)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "4303e32",
+     "time": "2026-12-04T01:30:27+01:00",
+     "subject": "Doomed turnlings: Cardinals as own warriors, Forest Connections, Miracle Cure-All use, enemies borrowing Grunts, human pickers (Golden Pig, ",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "b372d39",
+     "time": "2026-12-04T01:29:43+01:00",
+     "subject": "Doomed Vagabond board: seat option (4+ players), Collect Bounty quests, Freshen Quests, Despot Infamy, Hostile deal",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "1b9f987",
      "time": "2026-12-04T01:20:52+01:00",
@@ -5464,51 +5501,9 @@
      "subject": "sw: SW_VERSION v264 (night-test fixes: 23 fan HUD themes, repainted Pieces panels, 3D board fold gaps)",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "1eccb30",
-     "time": "2026-12-03T20:37:11+01:00",
-     "subject": "Merge fix-hud-last2 (angry_riverfolk + raggoon hand title fits)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "2e34c53",
-     "time": "2026-12-03T20:37:01+01:00",
-     "subject": "raggoon + angry_riverfolk HUD: house 20px Hand title fits the narrow hand column",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "fc7bbd7",
-     "time": "2026-12-03T18:36:35+01:00",
-     "subject": "bristling.css stray brace; run-tests: slot-shapes sweep gets 1 h",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "c61b03a",
-     "time": "2026-12-03T15:50:59+01:00",
-     "subject": "Merge fix-board3d-fill (test hides overlays, sea + object fold gaps fixed, 1 h limit)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "4fc5bd9",
-     "time": "2026-12-03T15:14:05+01:00",
-     "subject": "Merge fix-hud-tinker-art (gears, toolbelt, magnifier back on the Pieces panel)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "fad175c",
-     "time": "2026-12-03T15:13:56+01:00",
-     "subject": "tinker HUD: Pieces plate repainted with its gears, toolbelt and magnifier back on the right edge (gen-art, current oak plate as target, old ",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 120
+   "last24Count": 126
   },
   "trust": {
    "tests": {
@@ -6332,7 +6327,7 @@
    },
    "calls": {
     "today": 0,
-    "last7": 354,
+    "last7": 351,
     "perFaction": {
      "lupine_pact": 24,
      "dragon_cult": 5,
