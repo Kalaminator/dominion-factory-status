@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T08:30:36.402Z",
+ "generatedAt": "2026-12-04T08:40:17.980Z",
  "stages": [
   {
    "id": "reader",
@@ -4845,7 +4845,7 @@
   "release": {
    "live": "dominion-v264",
    "main": "dominion-v264",
-   "commitsSinceLive": 102
+   "commitsSinceLive": 104
   },
   "branches": {
    "list": [
@@ -4919,7 +4919,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T08:30:36.000Z",
+    "lastRun": "2026-12-04T08:40:17.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4930,8 +4930,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T08:05:36.000Z",
-    "nextRun": "2026-12-04T08:35:00.000Z",
+    "lastRun": "2026-12-04T08:35:36.000Z",
+    "nextRun": "2026-12-04T09:05:00.000Z",
     "lastNote": null
    },
    {
@@ -5035,10 +5035,20 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 87
+     "commits": 89
     }
    ],
    "latest": [
+    {
+     "hash": "f092fd9",
+     "date": "2026-12-04",
+     "subject": "Merge art-urban (Urban skin, thumb, ground, 3D board for the PnP layout; river branches stop at a 3-way junction)"
+    },
+    {
+     "hash": "4bde710",
+     "date": "2026-12-04",
+     "subject": "art(urban): re-bake skin, thumb, ground and 3D board for the PnP layout (12 clearings round Old Town, 3-branch canal)"
+    },
     {
      "hash": "0ddd209",
      "date": "2026-12-04",
@@ -5078,19 +5088,23 @@
      "hash": "986ed70",
      "date": "2026-12-04",
      "subject": "Corporate Overreach II: free placement offers every faction's pieces"
-    },
-    {
-     "hash": "8c44b89",
-     "date": "2026-12-04",
-     "subject": "Deep Woods online setup: each seat picks its Settle cards and the 3 to keep on its own screen (QS_HANDLERS.dwsettle, reverse turn order)"
-    },
-    {
-     "hash": "5f90a6d",
-     "date": "2026-12-04",
-     "subject": "Merge fix/doomed-final-2 (lent Cardinals defend, replaced-warrior picker, bot Cure-All + Grunts borrowing)"
     }
    ],
    "last24": [
+    {
+     "hash": "f092fd9",
+     "time": "2026-12-04T09:35:31+01:00",
+     "subject": "Merge art-urban (Urban skin, thumb, ground, 3D board for the PnP layout; river branches stop at a 3-way junction)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "4bde710",
+     "time": "2026-12-04T09:35:16+01:00",
+     "subject": "art(urban): re-bake skin, thumb, ground and 3D board for the PnP layout (12 clearings round Old Town, 3-branch canal)",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "0ddd209",
      "time": "2026-12-04T09:28:07+01:00",
@@ -5496,23 +5510,9 @@
      "subject": "Merge fix/doomed-turnlings (turnling gain rule, 8 Doomed turnlings part 1)",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "482431e",
-     "time": "2026-12-04T01:09:19+01:00",
-     "subject": "Doomed Vagabond characters: Bard, Barkeep, Berserker, Blacksmith, Swindler, Zealot, Grouch (+ Doomed Captain data)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "f0a9b3e",
-     "time": "2026-12-04T01:09:04+01:00",
-     "subject": "Doomed turnlings: H.1.1 turnling gain rule + the 8 Doomed turnlings (Law of Doom section 8)",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 167
+   "last24Count": 169
   },
   "trust": {
    "tests": {
