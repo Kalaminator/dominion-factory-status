@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T13:20:36.460Z",
+ "generatedAt": "2026-12-04T13:30:36.467Z",
  "stages": [
   {
    "id": "reader",
@@ -4804,7 +4804,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T13:20:36.000Z",
+    "lastRun": "2026-12-04T13:30:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5397,7 +5397,7 @@
      "branch": "feedback"
     }
    ],
-   "last24Count": 165
+   "last24Count": 164
   },
   "trust": {
    "tests": {
@@ -6485,6 +6485,23 @@
  },
  "feedbackAvailable": true,
  "questions": [
+  {
+   "number": 173,
+   "state": "open",
+   "title": "[ur-deck] U&R Coordinated Movement (fix/out-ur-deck-2): the split/merge leg counts as the same mo...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    },
+    {
+     "name": "q:raw"
+    }
+   ],
+   "body": "U&R Coordinated Movement (fix/out-ur-deck-2): the split/merge leg counts as the same move only inside a Move that allows more than one leg; a one-leg Move (Eyrie decree move, a single Move action) ends at its first leg, so it cannot split there. Murder Hawk always leads a Move out of its clearing (no choice to leave it behind) and falls last when its clearing takes hits.\n\nLedger rows: Vault/mechanics/decks.md U&R; tools/test-ur-deck.js\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 89b1875e9441"
+  },
   {
    "number": 172,
    "state": "open",
