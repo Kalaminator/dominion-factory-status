@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T13:50:36.421Z",
+ "generatedAt": "2026-12-04T14:00:36.407Z",
  "stages": [
   {
    "id": "reader",
@@ -4725,15 +4725,10 @@
   "release": {
    "live": "dominion-v266",
    "main": "dominion-v266",
-   "commitsSinceLive": 41
+   "commitsSinceLive": 45
   },
   "branches": {
    "list": [
-    {
-     "name": "fix/grouch-edition",
-     "ahead": 1,
-     "date": "2026-12-04"
-    },
     {
      "name": "patrol",
      "ahead": 22,
@@ -4804,7 +4799,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T13:50:36.000Z",
+    "lastRun": "2026-12-04T14:00:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4920,10 +4915,30 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 141
+     "commits": 145
     }
    ],
    "latest": [
+    {
+     "hash": "6c6ba8f",
+     "date": "2026-12-04",
+     "subject": "test-online-play-live: declare the page globals used inside page.evaluate (lint clean)"
+    },
+    {
+     "hash": "00de88e",
+     "date": "2026-12-04",
+     "subject": "Merge fix/grouch-edition (Grouch Scram! setting: Doomed default or Outsiders print, in solo + online Game Settings)"
+    },
+    {
+     "hash": "5af44d9",
+     "date": "2026-12-04",
+     "subject": "fix(grouch): short Doomed / Outsiders option labels (390px phone overflow), explanation in the hint"
+    },
+    {
+     "hash": "ea94bd0",
+     "date": "2026-12-04",
+     "subject": "feat(grouch): Scram! edition is a game setting, Doomed (default) or Outsiders"
+    },
     {
      "hash": "00dbad6",
      "date": "2026-12-04",
@@ -4953,29 +4968,37 @@
      "hash": "56f4629",
      "date": "2026-12-04",
      "subject": "fix(wingedmenace): Guano as its own defenseless player, Guano check on every move/placement, bots use Dark Passage"
-    },
-    {
-     "hash": "1a01482",
-     "date": "2026-12-04",
-     "subject": "Merge fix/online-play-2 (online: wait for every seat's setup choices before the first turn; live check waits for Firebase sync)"
-    },
-    {
-     "hash": "8b02043",
-     "date": "2026-12-04",
-     "subject": "online: wait for every seat's quick-setup choices before the first action; live check waits for the relay"
-    },
-    {
-     "hash": "668f3c0",
-     "date": "2026-12-04",
-     "subject": "Merge feat/visits (visitor counter: Caddy access log on the Dominion site, hourly daily.json, Overview card on the status page)"
-    },
-    {
-     "hash": "fc29bdb",
-     "date": "2026-12-04",
-     "subject": "feat(visits): server visit counter (Caddy log + hourly script) and Visitors card on the factory Overview"
     }
    ],
    "last24": [
+    {
+     "hash": "6c6ba8f",
+     "time": "2026-12-04T15:00:04+01:00",
+     "subject": "test-online-play-live: declare the page globals used inside page.evaluate (lint clean)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "00de88e",
+     "time": "2026-12-04T14:57:01+01:00",
+     "subject": "Merge fix/grouch-edition (Grouch Scram! setting: Doomed default or Outsiders print, in solo + online Game Settings)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "5af44d9",
+     "time": "2026-12-04T14:56:51+01:00",
+     "subject": "fix(grouch): short Doomed / Outsiders option labels (390px phone overflow), explanation in the hint",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "ea94bd0",
+     "time": "2026-12-04T14:19:55+01:00",
+     "subject": "feat(grouch): Scram! edition is a game setting, Doomed (default) or Outsiders",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "00dbad6",
      "time": "2026-12-04T14:13:29+01:00",
@@ -5367,37 +5390,9 @@
      "subject": "art(inferno): re-bake for the 15-clearing 3-ring layout; pit terraces nest like a basin (no cliff tongue off the edge)",
      "agent": "lead",
      "branch": "feedback"
-    },
-    {
-     "hash": "73395b2",
-     "time": "2026-12-04T03:01:01+01:00",
-     "subject": "decision-log: Inferno staircases checked on the board (closed); Demand die entry matches the built code",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "6e7b71e",
-     "time": "2026-12-04T02:59:29+01:00",
-     "subject": "legends: Bonafied Prince quest scores through vbQuestScore (one owner of quest + bounty scoring)",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "5bfaa6d",
-     "time": "2026-12-04T02:56:36+01:00",
-     "subject": "Merge fix/doomed-dv-online (DV Deal any time + online, bot Doomed board, Con bounty, Berserker choice, online Deep Woods per-seat picks)",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "f6dc8a5",
-     "time": "2026-12-04T02:55:34+01:00",
-     "subject": "Doomed Vagabond: Deal any time + asked on the partner's own screen, bot picks the board and offers deals, Con scores Collect Bounties; Berse",
-     "agent": "lead",
-     "branch": "feedback"
     }
    ],
-   "last24Count": 164
+   "last24Count": 168
   },
   "trust": {
    "tests": {
