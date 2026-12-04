@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T11:30:36.402Z",
+ "generatedAt": "2026-12-04T11:40:36.423Z",
  "stages": [
   {
    "id": "reader",
@@ -4845,7 +4845,7 @@
   "release": {
    "live": "dominion-v266",
    "main": "dominion-v266",
-   "commitsSinceLive": 1
+   "commitsSinceLive": 5
   },
   "branches": {
    "list": [
@@ -4919,7 +4919,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T11:30:36.000Z",
+    "lastRun": "2026-12-04T11:40:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4930,8 +4930,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T11:05:36.000Z",
-    "nextRun": "2026-12-04T11:35:00.000Z",
+    "lastRun": "2026-12-04T11:35:36.000Z",
+    "nextRun": "2026-12-04T12:05:00.000Z",
     "lastNote": null
    },
    {
@@ -5035,10 +5035,30 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 101
+     "commits": 105
     }
    ],
    "latest": [
+    {
+     "hash": "40e1b97",
+     "date": "2026-12-04",
+     "subject": "Merge fix/out-cc (Croakers Coven: 8 Magic, Resurrection hears every shared removal, Teleport per piece, Fireball picks; Law of Outsiders CC)"
+    },
+    {
+     "hash": "ef75fb5",
+     "date": "2026-12-04",
+     "subject": "Merge fix/out-wm-1 (Winged Menace: hidden Active Card, Fright moves warriors, Squatters, Swarm; Law of Outsiders WM)"
+    },
+    {
+     "hash": "5800f18",
+     "date": "2026-12-04",
+     "subject": "fix(croakers): 8 Magic, Resurrection on every removal, per-piece Teleport, Fireball targets"
+    },
+    {
+     "hash": "8cd18b9",
+     "date": "2026-12-04",
+     "subject": "fix(Winged Menace): Fight/Fright per the Law of Outsiders, Squatters, Swarm"
+    },
     {
      "hash": "4c7995e",
      "date": "2026-12-04",
@@ -5068,29 +5088,37 @@
      "hash": "0ba31ea",
      "date": "2026-12-04",
      "subject": "tests: fix 4 night-test failures from the Doomed work"
-    },
-    {
-     "hash": "1a20096",
-     "date": "2026-12-04",
-     "subject": "Deploy: SW v265 (Doomed Expansion) + wiki rebuild"
-    },
-    {
-     "hash": "0aa7ba1",
-     "date": "2026-12-04",
-     "subject": "Merge art-legends (Legends skin, thumb, ground, 3D board: forest biome, no river)"
-    },
-    {
-     "hash": "0d66d0c",
-     "date": "2026-12-04",
-     "subject": "art(legends): first skin, thumb, ground + 3D board (dark pine woods after the PnP board, no river)"
-    },
-    {
-     "hash": "b2026ae",
-     "date": "2026-12-04",
-     "subject": "skin hashes: re-record Inferno + Urban after the user-approved Doomed re-bakes"
     }
    ],
    "last24": [
+    {
+     "hash": "40e1b97",
+     "time": "2026-12-04T12:37:17+01:00",
+     "subject": "Merge fix/out-cc (Croakers Coven: 8 Magic, Resurrection hears every shared removal, Teleport per piece, Fireball picks; Law of Outsiders CC)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "ef75fb5",
+     "time": "2026-12-04T12:35:38+01:00",
+     "subject": "Merge fix/out-wm-1 (Winged Menace: hidden Active Card, Fright moves warriors, Squatters, Swarm; Law of Outsiders WM)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "5800f18",
+     "time": "2026-12-04T12:35:34+01:00",
+     "subject": "fix(croakers): 8 Magic, Resurrection on every removal, per-piece Teleport, Fireball targets",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "8cd18b9",
+     "time": "2026-12-04T12:35:25+01:00",
+     "subject": "fix(Winged Menace): Fight/Fright per the Law of Outsiders, Squatters, Swarm",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "4c7995e",
      "time": "2026-12-04T11:32:39+01:00",
@@ -5482,37 +5510,9 @@
      "subject": "Merge fix/doomed-legends (Legends scenario space, Castles & Catacombs, lobby option)",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "d1b6aaa",
-     "time": "2026-12-04T01:40:31+01:00",
-     "subject": "Legends scenarios: lobby option, scenario space, Castles & Catacombs (Law of Doom D5.0, D5.1)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "bf3b614",
-     "time": "2026-12-04T01:33:59+01:00",
-     "subject": "wildweave: the pit reads Doomed Inferno purgatories as its stairs (art only, no re-bake yet)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "f9d4ac6",
-     "time": "2026-12-04T01:32:18+01:00",
-     "subject": "Merge fix/doomed-dv-board (Doomed Vagabond board: Collect Bounty, Freshen Quests, Deal, Despot Infamy; Captain pickers)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "d82970e",
-     "time": "2026-12-04T01:31:51+01:00",
-     "subject": "Doomed Captains: human pickers for Blacksmith, Swindler and Zealot choices; offline bundle",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 180
+   "last24Count": 184
   },
   "trust": {
    "tests": {
