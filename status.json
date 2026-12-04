@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T10:30:36.415Z",
+ "generatedAt": "2026-12-04T10:40:36.401Z",
  "stages": [
   {
    "id": "reader",
@@ -4845,7 +4845,7 @@
   "release": {
    "live": "dominion-v266",
    "main": "dominion-v266",
-   "commitsSinceLive": 0
+   "commitsSinceLive": 1
   },
   "branches": {
    "list": [
@@ -4919,7 +4919,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T10:30:36.000Z",
+    "lastRun": "2026-12-04T10:40:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4930,8 +4930,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T10:05:36.000Z",
-    "nextRun": "2026-12-04T10:35:00.000Z",
+    "lastRun": "2026-12-04T10:35:36.000Z",
+    "nextRun": "2026-12-04T11:05:00.000Z",
     "lastNote": null
    },
    {
@@ -5035,10 +5035,15 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 100
+     "commits": 101
     }
    ],
    "latest": [
+    {
+     "hash": "4c7995e",
+     "date": "2026-12-04",
+     "subject": "Outsiders Expansion: labels + Law text; guard blocks a bare git stash"
+    },
     {
      "hash": "d4ffcb7",
      "date": "2026-12-04",
@@ -5083,14 +5088,16 @@
      "hash": "b2026ae",
      "date": "2026-12-04",
      "subject": "skin hashes: re-record Inferno + Urban after the user-approved Doomed re-bakes"
-    },
-    {
-     "hash": "9babd29",
-     "date": "2026-12-04",
-     "subject": "Merge art-spaceballs (Spaceballs 2D skin + thumb: sky biome space control)"
     }
    ],
    "last24": [
+    {
+     "hash": "4c7995e",
+     "time": "2026-12-04T11:32:39+01:00",
+     "subject": "Outsiders Expansion: labels + Law text; guard blocks a bare git stash",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "d4ffcb7",
      "time": "2026-12-04T11:03:03+01:00",
@@ -5503,16 +5510,9 @@
      "subject": "Doomed Captains: human pickers for Blacksmith, Swindler and Zealot choices; offline bundle",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "21ad6fd",
-     "time": "2026-12-04T01:30:46+01:00",
-     "subject": "Merge fix/doomed-turnlings-3 (Cardinals as warriors, Forest Connections, Cure-All, borrow Grunts, turnling pickers)",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 180
+   "last24Count": 181
   },
   "trust": {
    "tests": {
