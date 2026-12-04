@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T01:50:36.415Z",
+ "generatedAt": "2026-12-04T02:00:36.407Z",
  "stages": [
   {
    "id": "reader",
@@ -4845,7 +4845,7 @@
   "release": {
    "live": "dominion-v264",
    "main": "dominion-v264",
-   "commitsSinceLive": 93
+   "commitsSinceLive": 99
   },
   "branches": {
    "list": [
@@ -4919,7 +4919,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-04T01:50:36.000Z",
+    "lastRun": "2026-12-04T02:00:36.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5035,10 +5035,40 @@
     },
     {
      "date": "2026-12-04",
-     "commits": 78
+     "commits": 84
     }
    ],
    "latest": [
+    {
+     "hash": "6e7b71e",
+     "date": "2026-12-04",
+     "subject": "legends: Bonafied Prince quest scores through vbQuestScore (one owner of quest + bounty scoring)"
+    },
+    {
+     "hash": "5bfaa6d",
+     "date": "2026-12-04",
+     "subject": "Merge fix/doomed-dv-online (DV Deal any time + online, bot Doomed board, Con bounty, Berserker choice, online Deep Woods per-seat picks)"
+    },
+    {
+     "hash": "f6dc8a5",
+     "date": "2026-12-04",
+     "subject": "Doomed Vagabond: Deal any time + asked on the partner's own screen, bot picks the board and offers deals, Con scores Collect Bounties; Berse"
+    },
+    {
+     "hash": "9dfcfbe",
+     "date": "2026-12-04",
+     "subject": "Merge fix/doomed-free-place (Overreach II free placement offers every faction's pieces)"
+    },
+    {
+     "hash": "986ed70",
+     "date": "2026-12-04",
+     "subject": "Corporate Overreach II: free placement offers every faction's pieces"
+    },
+    {
+     "hash": "8c44b89",
+     "date": "2026-12-04",
+     "subject": "Deep Woods online setup: each seat picks its Settle cards and the 3 to keep on its own screen (QS_HANDLERS.dwsettle, reverse turn order)"
+    },
     {
      "hash": "5f90a6d",
      "date": "2026-12-04",
@@ -5058,39 +5088,51 @@
      "hash": "e444153",
      "date": "2026-12-04",
      "subject": "Corporate Overreach II: free (cost-ignoring) building or token for any faction (freePlaceOptions/freePlace); log OPEN: empty Doomed quest de"
-    },
-    {
-     "hash": "443dd83",
-     "date": "2026-12-04",
-     "subject": "test-lobby-slingshot-row: call the page global through window (lint no-undef); bundle rebuild"
-    },
-    {
-     "hash": "4dd635c",
-     "date": "2026-12-04",
-     "subject": "Merge fix/doomed-legends-6 (Friendship Ring, Bonafied Prince, The Precious, Power of the Schwartz, Seizure outside battle, Lil' Inferno rive"
-    },
-    {
-     "hash": "de18a6a",
-     "date": "2026-12-04",
-     "subject": "Legends: Friendship Ring, Bonafied Prince, The Precious, Power of the Schwartz; Seizure outside battle; Inferno Fyre river cut"
-    },
-    {
-     "hash": "67dfded",
-     "date": "2026-12-04",
-     "subject": "Deep Woods setup (DW.2): human seats pick the Settler card and the cards they return; online host deals 5 and runs the setup Settle"
-    },
-    {
-     "hash": "7fa2242",
-     "date": "2026-12-04",
-     "subject": "Merge fix/doomed-choices (treaty hit split, Cardinals hit split + opt-out, Book of Names marker/Infamy, fan reveals via revealFromHand)"
-    },
-    {
-     "hash": "381bd42",
-     "date": "2026-12-04",
-     "subject": "Fan factions reveal from hand through revealFromHand (own pile arg) so Whisperers Favored counts them; guard fails a bare reveal-pile push"
     }
    ],
    "last24": [
+    {
+     "hash": "6e7b71e",
+     "time": "2026-12-04T02:59:29+01:00",
+     "subject": "legends: Bonafied Prince quest scores through vbQuestScore (one owner of quest + bounty scoring)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "5bfaa6d",
+     "time": "2026-12-04T02:56:36+01:00",
+     "subject": "Merge fix/doomed-dv-online (DV Deal any time + online, bot Doomed board, Con bounty, Berserker choice, online Deep Woods per-seat picks)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "f6dc8a5",
+     "time": "2026-12-04T02:55:34+01:00",
+     "subject": "Doomed Vagabond: Deal any time + asked on the partner's own screen, bot picks the board and offers deals, Con scores Collect Bounties; Berse",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "9dfcfbe",
+     "time": "2026-12-04T02:55:06+01:00",
+     "subject": "Merge fix/doomed-free-place (Overreach II free placement offers every faction's pieces)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "986ed70",
+     "time": "2026-12-04T02:54:50+01:00",
+     "subject": "Corporate Overreach II: free placement offers every faction's pieces",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "8c44b89",
+     "time": "2026-12-04T02:51:01+01:00",
+     "subject": "Deep Woods online setup: each seat picks its Settle cards and the 3 to keep on its own screen (QS_HANDLERS.dwsettle, reverse turn order)",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "5f90a6d",
      "time": "2026-12-04T02:46:54+01:00",
@@ -5468,51 +5510,9 @@
      "subject": "Merge fix/doomed-inferno (15-clearing Inferno, staircases, Lake of Fyre, Harrcifur, cover piece, 7p max)",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "52592cf",
-     "time": "2026-12-04T00:57:34+01:00",
-     "subject": "Doomed Inferno map: 15 clearings in 3 rings from the PnP board, purgatories, Lake of Fyre, Harrcifur, corners, cover piece",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "fb6b420",
-     "time": "2026-12-04T00:52:24+01:00",
-     "subject": "Merge fix/doomed-whisperers-2 (WG Triggering Insight, Deeply Rooted, Salvage by suit, live Favored, Midnight Moves, Withheld Knowledge)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "6cc6143",
-     "time": "2026-12-04T00:52:07+01:00",
-     "subject": "Whisperers Guild: Triggering Insight interrupts, Deeply Rooted rule, Salvage by suit, live Favored, Midnight Moves, Withheld Knowledge",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "1ebd25f",
-     "time": "2026-12-04T00:45:45+01:00",
-     "subject": "Merge fix/doomed-dark-deck-2 (Abomination suit, Book of Names, Rabbit's Paw, Deadly Deadly Poison, boosters, Frankendeck table)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "5369734",
-     "time": "2026-12-04T00:45:39+01:00",
-     "subject": "Vault: Doomed card texts transcribed from the PnP card sheets (doomed-cards.md)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "0cacef5",
-     "time": "2026-12-04T00:45:23+01:00",
-     "subject": "Dark Deck: Abomination suit, Book of Names, Rabbit's Paw, Deadly Deadly Poison, Action! booster sheets, Frankendeck table",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 160
+   "last24Count": 166
   },
   "trust": {
    "tests": {
@@ -6336,7 +6336,7 @@
    },
    "calls": {
     "today": 0,
-    "last7": 340,
+    "last7": 336,
     "perFaction": {
      "lupine_pact": 24,
      "dragon_cult": 5,
