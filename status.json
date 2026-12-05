@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T20:30:43.006Z",
+ "generatedAt": "2026-12-05T20:40:43.012Z",
  "stages": [
   {
    "id": "reader",
@@ -4292,9 +4292,9 @@
    }
   ],
   "live": {
-   "running": true,
-   "what": "Error(\"Unsupported",
-   "since": "2026-12-05T18:01:14.703Z",
+   "running": false,
+   "what": null,
+   "since": null,
    "log": null,
    "lastLogLines": []
   }
@@ -4799,7 +4799,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-05T20:30:42.000Z",
+    "lastRun": "2026-12-05T20:40:42.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4810,8 +4810,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-05T20:05:42.000Z",
-    "nextRun": "2026-12-05T20:35:00.000Z",
+    "lastRun": "2026-12-05T20:35:42.000Z",
+    "nextRun": "2026-12-05T21:05:00.000Z",
     "lastNote": null
    },
    {
