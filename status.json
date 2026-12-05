@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T12:00:00.580Z",
+ "generatedAt": "2026-12-05T12:10:28.946Z",
  "stages": [
   {
    "id": "reader",
@@ -4292,9 +4292,9 @@
    }
   ],
   "live": {
-   "running": false,
-   "what": null,
-   "since": null,
+   "running": true,
+   "what": "Error(\"Unsupported",
+   "since": "2026-12-05T12:09:46.301Z",
    "log": null,
    "lastLogLines": []
   }
@@ -4799,7 +4799,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-05T12:00:00.000Z",
+    "lastRun": "2026-12-05T12:10:28.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4810,9 +4810,9 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-05T11:59:24.000Z",
-    "nextRun": "2026-12-05T12:05:00.000Z",
-    "lastNote": "2026-12-05T12:59:25+01:00 feedback count failed"
+    "lastRun": "2026-12-05T12:05:06.000Z",
+    "nextRun": "2026-12-05T12:35:00.000Z",
+    "lastNote": "2026-12-05T13:05:07+01:00 feedback count failed"
    },
    {
     "key": "patrol",
@@ -5173,51 +5173,9 @@
      "subject": "fix(Deep Woods): rebuild the map from the Outsiders print-and-play board, Settler suit, bots without Settling",
      "agent": "lead",
      "branch": "feedback"
-    },
-    {
-     "hash": "4c227f8",
-     "time": "2026-12-04T13:07:47+01:00",
-     "subject": "Merge fix/out-tc-omt (Twelve Colonies: failed Law leaves the game, Omnius Exitus, quick setup; Old Man Tinker: Do-Over with the setup card, ",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "a8cba87",
-     "time": "2026-12-04T13:07:32+01:00",
-     "subject": "fix(Twelve Colonies, Old Man Tinker): failed Law leaves the game, Omnius pawn, quick setup, Do-Over card, Made of Metal pick",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "d0a6659",
-     "time": "2026-12-04T13:05:10+01:00",
-     "subject": "docs(worries): two Classic rules questions for the user",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "7816d9c",
-     "time": "2026-12-04T13:05:03+01:00",
-     "subject": "fix(lobby): Game Settings summary 'Classic rules · 30 VP' fits the 390px phone in Spanish",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "3d54e52",
-     "time": "2026-12-04T13:03:53+01:00",
-     "subject": "docs/factory/worries.md: 55 open questions + worries for the status page (Doomed, Outsiders, art, tests)",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "8f25fce",
-     "time": "2026-12-04T13:03:37+01:00",
-     "subject": "status page: Rules atlas + Fan Law tabs; WORRY rows from docs/factory/worries.md",
-     "agent": "lead",
-     "branch": "feedback"
     }
    ],
-   "last24Count": 35
+   "last24Count": 29
   },
   "trust": {
    "tests": {
