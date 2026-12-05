@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T14:10:28.826Z",
+ "generatedAt": "2026-12-05T14:20:28.797Z",
  "stages": [
   {
    "id": "reader",
@@ -4292,9 +4292,9 @@
    }
   ],
   "live": {
-   "running": true,
-   "what": "Error(\"Unsupported",
-   "since": "2026-12-05T12:49:17.572Z",
+   "running": false,
+   "what": null,
+   "since": null,
    "log": null,
    "lastLogLines": []
   }
@@ -4799,7 +4799,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-05T14:10:28.000Z",
+    "lastRun": "2026-12-05T14:20:28.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4970,16 +4970,8 @@
      "subject": "Merge fix/out-wm-3 (Winged Menace: Guano as its own defenseless player, one shared Guano check on every move/placement, bots use Dark Passag"
     }
    ],
-   "last24": [
-    {
-     "hash": "5dce54e",
-     "time": "2026-12-04T15:10:36+01:00",
-     "subject": "sw: bump to v267 (Outsiders Expansion, Classic rules switch, Wastelands art, online fixes)",
-     "agent": "lead",
-     "branch": "main"
-    }
-   ],
-   "last24Count": 1
+   "last24": [],
+   "last24Count": 0
   },
   "trust": {
    "tests": {
