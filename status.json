@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T13:00:28.821Z",
+ "generatedAt": "2026-12-05T13:10:28.801Z",
  "stages": [
   {
    "id": "reader",
@@ -4799,7 +4799,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-05T13:00:28.000Z",
+    "lastRun": "2026-12-05T13:10:28.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4810,8 +4810,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-05T12:35:28.000Z",
-    "nextRun": "2026-12-05T13:05:00.000Z",
+    "lastRun": "2026-12-05T13:05:28.000Z",
+    "nextRun": "2026-12-05T13:35:00.000Z",
     "lastNote": null
    },
    {
@@ -5019,37 +5019,9 @@
      "subject": "fix(ur-deck): Murder Hawk, Tagalongs, Cooperative Housing, Coordinated Movement, Peace Offering, Baron Von Costume as printed; Escort strike",
      "agent": "lead",
      "branch": "feedback"
-    },
-    {
-     "hash": "0e72ec8",
-     "time": "2026-12-04T14:07:15+01:00",
-     "subject": "Merge fix/out-misc (Grouch Scram! as the Doomed reprint with legal moves only, Lizard gardens craft by their printed suit, Bone Patrol Spani",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "8ea206c",
-     "time": "2026-12-04T14:07:05+01:00",
-     "subject": "fix(outsiders): Grouch Scram! moves are legal for each enemy (Doom D7.7.2), Lizard gardens craft with their own suit, Bone Patrol Spanish ab",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "6ba2f15",
-     "time": "2026-12-04T14:01:12+01:00",
-     "subject": "Merge fix/out-wm-3 (Winged Menace: Guano as its own defenseless player, one shared Guano check on every move/placement, bots use Dark Passag",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "56f4629",
-     "time": "2026-12-04T14:00:47+01:00",
-     "subject": "fix(wingedmenace): Guano as its own defenseless player, Guano check on every move/placement, bots use Dark Passage",
-     "agent": "lead",
-     "branch": "feedback"
     }
    ],
-   "last24Count": 11
+   "last24Count": 7
   },
   "trust": {
    "tests": {
