@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T12:50:06.998Z",
+ "generatedAt": "2026-12-05T13:00:28.821Z",
  "stages": [
   {
    "id": "reader",
@@ -4799,7 +4799,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-05T12:50:06.000Z",
+    "lastRun": "2026-12-05T13:00:28.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5047,37 +5047,9 @@
      "subject": "fix(wingedmenace): Guano as its own defenseless player, Guano check on every move/placement, bots use Dark Passage",
      "agent": "lead",
      "branch": "feedback"
-    },
-    {
-     "hash": "1a01482",
-     "time": "2026-12-04T13:59:50+01:00",
-     "subject": "Merge fix/online-play-2 (online: wait for every seat's setup choices before the first turn; live check waits for Firebase sync)",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "8b02043",
-     "time": "2026-12-04T13:58:33+01:00",
-     "subject": "online: wait for every seat's quick-setup choices before the first action; live check waits for the relay",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "668f3c0",
-     "time": "2026-12-04T13:58:29+01:00",
-     "subject": "Merge feat/visits (visitor counter: Caddy access log on the Dominion site, hourly daily.json, Overview card on the status page)",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "fc29bdb",
-     "time": "2026-12-04T13:58:14+01:00",
-     "subject": "feat(visits): server visit counter (Caddy log + hourly script) and Visitors card on the factory Overview",
-     "agent": "lead",
-     "branch": "feedback"
     }
    ],
-   "last24Count": 15
+   "last24Count": 11
   },
   "trust": {
    "tests": {
