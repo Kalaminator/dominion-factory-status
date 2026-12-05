@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T13:10:28.801Z",
+ "generatedAt": "2026-12-05T13:20:28.796Z",
  "stages": [
   {
    "id": "reader",
@@ -4799,7 +4799,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-05T13:10:28.000Z",
+    "lastRun": "2026-12-05T13:20:28.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4998,30 +4998,9 @@
      "subject": "fix(grouch): short Doomed / Outsiders option labels (390px phone overflow), explanation in the hint",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "ea94bd0",
-     "time": "2026-12-04T14:19:55+01:00",
-     "subject": "feat(grouch): Scram! edition is a game setting, Doomed (default) or Outsiders",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "00dbad6",
-     "time": "2026-12-04T14:13:29+01:00",
-     "subject": "Merge fix/out-ur-deck-2 (Upstarts & Renegades part 2: Murder Hawk, Tagalongs, Cooperative Housing, Coordinated Movement, Peace Offering, Bar",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "f99bb98",
-     "time": "2026-12-04T14:13:19+01:00",
-     "subject": "fix(ur-deck): Murder Hawk, Tagalongs, Cooperative Housing, Coordinated Movement, Peace Offering, Baron Von Costume as printed; Escort strike",
-     "agent": "lead",
-     "branch": "feedback"
     }
    ],
-   "last24Count": 7
+   "last24Count": 4
   },
   "trust": {
    "tests": {
