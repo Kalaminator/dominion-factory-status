@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T15:50:43.014Z",
+ "generatedAt": "2026-12-05T16:00:43.009Z",
  "stages": [
   {
    "id": "reader",
@@ -4799,7 +4799,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-05T15:50:42.000Z",
+    "lastRun": "2026-12-05T16:00:42.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -7743,34 +7743,34 @@
  "tokens": {
   "factions": {
    "other": {
-    "input": 18429,
-    "output": 3930738,
-    "cacheCreate": 45114101,
-    "cacheRead": 514695614,
+    "input": 13582,
+    "output": 3451696,
+    "cacheCreate": 41302887,
+    "cacheRead": 453118130,
     "stages": {
      "setup": {
-      "input": 628,
-      "output": 54003,
-      "cacheCreate": 8552189,
-      "cacheRead": 9991315,
-      "fresh": 8606820,
-      "total": 18598135
+      "input": 620,
+      "output": 53435,
+      "cacheCreate": 8426122,
+      "cacheRead": 9870325,
+      "fresh": 8480177,
+      "total": 18350502
      },
      "spec": {
-      "input": 3500,
-      "output": 510699,
-      "cacheCreate": 2620606,
-      "cacheRead": 43324637,
-      "fresh": 3134805,
-      "total": 46459442
+      "input": 1744,
+      "output": 441475,
+      "cacheCreate": 2231342,
+      "cacheRead": 37860009,
+      "fresh": 2674561,
+      "total": 40534570
      },
      "build": {
-      "input": 8590,
-      "output": 2743588,
-      "cacheCreate": 18655256,
-      "cacheRead": 420568871,
-      "fresh": 21407434,
-      "total": 441976305
+      "input": 7652,
+      "output": 2434096,
+      "cacheCreate": 16813608,
+      "cacheRead": 373115131,
+      "fresh": 19255356,
+      "total": 392370487
      },
      "lookgate": {
       "input": 124,
@@ -7789,52 +7789,52 @@
       "total": 27581381
      },
      "shots": {
-      "input": 42,
-      "output": 4689,
-      "cacheCreate": 355015,
-      "cacheRead": 855463,
-      "fresh": 359746,
-      "total": 1215209
+      "input": 26,
+      "output": 2901,
+      "cacheCreate": 224265,
+      "cacheRead": 481574,
+      "fresh": 227192,
+      "total": 708766
      },
      "rules": {
-      "input": 2872,
-      "output": 127963,
-      "cacheCreate": 900582,
-      "cacheRead": 10471894,
-      "fresh": 1031417,
-      "total": 11503311
+      "input": 1606,
+      "output": 83494,
+      "cacheCreate": 452911,
+      "cacheRead": 5801552,
+      "fresh": 538011,
+      "total": 6339563
      },
      "code": {
-      "input": 100,
-      "output": 23135,
-      "cacheCreate": 511320,
-      "cacheRead": 3093000,
-      "fresh": 534555,
-      "total": 3627555
+      "input": 68,
+      "output": 14636,
+      "cacheCreate": 324683,
+      "cacheRead": 2011898,
+      "fresh": 339387,
+      "total": 2351285
      },
      "ui": {
-      "input": 20,
-      "output": 8083,
-      "cacheCreate": 337739,
-      "cacheRead": 237128,
-      "fresh": 345842,
-      "total": 582970
+      "input": 12,
+      "output": 3909,
+      "cacheCreate": 166606,
+      "cacheRead": 156176,
+      "fresh": 170527,
+      "total": 326703
      },
      "ux": {
-      "input": 20,
-      "output": 7717,
-      "cacheCreate": 236968,
-      "cacheRead": 337273,
-      "fresh": 244705,
-      "total": 581978
+      "input": 12,
+      "output": 3959,
+      "cacheCreate": 106539,
+      "cacheRead": 216263,
+      "fresh": 110510,
+      "total": 326773
      },
      "approve": {
-      "input": 1173,
-      "output": 71800,
-      "cacheCreate": 655673,
-      "cacheRead": 4053137,
-      "fresh": 728646,
-      "total": 4781783
+      "input": 366,
+      "output": 39236,
+      "cacheCreate": 440191,
+      "cacheRead": 1922422,
+      "fresh": 479793,
+      "total": 2402215
      },
      "concept": {
       "input": 64,
@@ -7875,29 +7875,9 @@
       "cacheRead": 72329,
       "fresh": 38102,
       "total": 110431
-     },
-     "consistency": {
-      "input": 8,
-      "output": 4506,
-      "cacheCreate": 172133,
-      "cacheRead": 80116,
-      "fresh": 176647,
-      "total": 256763
      }
     },
     "runs": [
-     {
-      "id": "wf_af06425d-03f",
-      "first": "2026-11-04",
-      "last": "2026-11-04",
-      "agents": 17
-     },
-     {
-      "id": "wf_da14f575-eb6",
-      "first": "2026-11-04",
-      "last": "2026-11-04",
-      "agents": 15
-     },
      {
       "id": "wf_1c2adc80-4bf",
       "first": "2026-11-07",
@@ -8781,14 +8761,14 @@
       "agents": 2
      }
     ],
-    "agents": 516,
-    "first": "2026-11-04",
+    "agents": 484,
+    "first": "2026-11-07",
     "last": "2026-11-30",
     "pictures": 0,
     "failedPictures": 0,
     "isFaction": false,
-    "fresh": 49063268,
-    "total": 563758882
+    "fresh": 44768165,
+    "total": 497886295
    },
    "caninecommonwealth": {
     "input": 2984,
