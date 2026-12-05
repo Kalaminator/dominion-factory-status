@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T13:50:28.791Z",
+ "generatedAt": "2026-12-05T14:00:09.467Z",
  "stages": [
   {
    "id": "reader",
@@ -4799,7 +4799,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-05T13:50:28.000Z",
+    "lastRun": "2026-12-05T14:00:09.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4977,30 +4977,9 @@
      "subject": "sw: bump to v267 (Outsiders Expansion, Classic rules switch, Wastelands art, online fixes)",
      "agent": "lead",
      "branch": "main"
-    },
-    {
-     "hash": "6c6ba8f",
-     "time": "2026-12-04T15:00:04+01:00",
-     "subject": "test-online-play-live: declare the page globals used inside page.evaluate (lint clean)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "00de88e",
-     "time": "2026-12-04T14:57:01+01:00",
-     "subject": "Merge fix/grouch-edition (Grouch Scram! setting: Doomed default or Outsiders print, in solo + online Game Settings)",
-     "agent": "lead",
-     "branch": "main"
-    },
-    {
-     "hash": "5af44d9",
-     "time": "2026-12-04T14:56:51+01:00",
-     "subject": "fix(grouch): short Doomed / Outsiders option labels (390px phone overflow), explanation in the hint",
-     "agent": "lead",
-     "branch": "main"
     }
    ],
-   "last24Count": 4
+   "last24Count": 1
   },
   "trust": {
    "tests": {
