@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T12:20:06.802Z",
+ "generatedAt": "2026-12-05T12:30:28.838Z",
  "stages": [
   {
    "id": "reader",
@@ -4799,7 +4799,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-05T12:20:06.000Z",
+    "lastRun": "2026-12-05T12:30:28.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5145,23 +5145,9 @@
      "subject": "fix(Wastelands): rebuild the map from the Outsiders board, Water economy, Barren Trails, no Oasis",
      "agent": "lead",
      "branch": "feedback"
-    },
-    {
-     "hash": "d9fdedc",
-     "time": "2026-12-04T13:26:29+01:00",
-     "subject": "test-online-draft: load lobbyFactionKey from state-lobby.js (classic-rules merge)",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "1384382",
-     "time": "2026-12-04T13:24:20+01:00",
-     "subject": "Merge fix/classic-rules (one game collection: Official/Ultimate selector gone, every faction/map/deck/hireling shown; Classic rules switch i",
-     "agent": "lead",
-     "branch": "feedback"
     }
    ],
-   "last24Count": 27
+   "last24Count": 25
   },
   "trust": {
    "tests": {
