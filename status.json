@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T12:40:28.801Z",
+ "generatedAt": "2026-12-05T12:50:06.998Z",
  "stages": [
   {
    "id": "reader",
@@ -4294,7 +4294,7 @@
   "live": {
    "running": true,
    "what": "Error(\"Unsupported",
-   "since": "2026-12-05T12:09:46.301Z",
+   "since": "2026-12-05T12:49:17.572Z",
    "log": null,
    "lastLogLines": []
   }
@@ -4799,7 +4799,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-05T12:40:28.000Z",
+    "lastRun": "2026-12-05T12:50:06.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5075,51 +5075,9 @@
      "subject": "feat(visits): server visit counter (Caddy log + hourly script) and Visitors card on the factory Overview",
      "agent": "lead",
      "branch": "feedback"
-    },
-    {
-     "hash": "2b3bca9",
-     "time": "2026-12-04T13:49:37+01:00",
-     "subject": "Merge art-wastelands (Wastelands skin v2, thumb, ground, 3D board for the Outsiders 12-clearing layout)",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "dce8541",
-     "time": "2026-12-04T13:49:24+01:00",
-     "subject": "art(wastelands): re-bake skin, thumb, ground + 3D board for the Outsiders layout",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "6d198ca",
-     "time": "2026-12-04T13:47:24+01:00",
-     "subject": "Merge fix/online-play (online loader refills empty lists at any depth: Eyrie Decree stall; live 2-browser check tools/test-online-play-live.",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "19f0916",
-     "time": "2026-12-04T13:46:53+01:00",
-     "subject": "test-online-play-live: rev/tx/rejection probes, docs; worries: online Advanced Setup, Vagabond pick not awaited",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "40a25a6",
-     "time": "2026-12-04T13:42:10+01:00",
-     "subject": "Merge fix/out-ur-deck (Upstarts & Renegades: printed craft costs, 7 cards as printed; part 1)",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "55188a1",
-     "time": "2026-12-04T13:41:51+01:00",
-     "subject": "fix(U&R deck): printed craft costs, Birdy Boom-Boom!, Escorts reach, Prophetic Sight, Salt Factory, Cobbler Commander, Trailblazers, Field M",
-     "agent": "lead",
-     "branch": "feedback"
     }
    ],
-   "last24Count": 21
+   "last24Count": 15
   },
   "trust": {
    "tests": {
