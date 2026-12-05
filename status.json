@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T15:10:31.566Z",
+ "generatedAt": "2026-12-05T15:20:43.012Z",
  "stages": [
   {
    "id": "reader",
@@ -4799,7 +4799,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-05T15:10:31.000Z",
+    "lastRun": "2026-12-05T15:20:42.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4821,9 +4821,9 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": null,
-    "nextRun": "2026-12-05T15:17:00.000Z",
-    "lastNote": null
+    "lastRun": "2026-12-05T15:17:42.000Z",
+    "nextRun": "2026-12-05T19:17:00.000Z",
+    "lastNote": "2026-12-05T16:17:43+01:00 merge conflict with main"
    },
    {
     "key": "hardener",
