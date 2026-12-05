@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T12:10:28.946Z",
+ "generatedAt": "2026-12-05T12:20:06.802Z",
  "stages": [
   {
    "id": "reader",
@@ -4799,7 +4799,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-05T12:10:28.000Z",
+    "lastRun": "2026-12-05T12:20:06.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5159,23 +5159,9 @@
      "subject": "Merge fix/classic-rules (one game collection: Official/Ultimate selector gone, every faction/map/deck/hireling shown; Classic rules switch i",
      "agent": "lead",
      "branch": "feedback"
-    },
-    {
-     "hash": "7b7b48f",
-     "time": "2026-12-04T13:19:46+01:00",
-     "subject": "Merge fix/out-deepwoods (Deep Woods map rebuilt from the Outsiders board: 12 clearings, ruins, river + bridges; Settler suit, bots without S",
-     "agent": "lead",
-     "branch": "feedback"
-    },
-    {
-     "hash": "c588868",
-     "time": "2026-12-04T13:19:32+01:00",
-     "subject": "fix(Deep Woods): rebuild the map from the Outsiders print-and-play board, Settler suit, bots without Settling",
-     "agent": "lead",
-     "branch": "feedback"
     }
    ],
-   "last24Count": 29
+   "last24Count": 27
   },
   "trust": {
    "tests": {
