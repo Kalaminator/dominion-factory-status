@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T12:30:14.254Z",
+ "generatedAt": "2026-12-12T12:40:01.033Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -5065,7 +5065,7 @@
    "list": [
     {
      "name": "factory/official-1",
-     "ahead": 14,
+     "ahead": 15,
      "date": "2026-12-12"
     },
     {
@@ -5123,7 +5123,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T12:30:14.000Z",
+    "lastRun": "2026-12-12T12:40:00.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5134,8 +5134,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": null,
-    "nextRun": "2026-12-12T12:35:00.000Z",
+    "lastRun": "2026-12-12T12:35:08.000Z",
+    "nextRun": "2026-12-12T13:05:00.000Z",
     "lastNote": null
    },
    {
@@ -5295,6 +5295,13 @@
     }
    ],
    "last24": [
+    {
+     "hash": "638d925",
+     "time": "2026-12-12T13:34:43+01:00",
+     "subject": "duchy skin leg 3: minister cards inside the Burrow Board at 768, hand owner whole at 1181, tab heads hold their glyph box (4k), hint on the ",
+     "agent": "lead",
+     "branch": "factory/official-1"
+    },
     {
      "hash": "b4a6e51",
      "time": "2026-12-12T13:15:16+01:00",
@@ -5707,16 +5714,9 @@
      "subject": "caninecommonwealth judge fix p1 leg 2: hint plate ticks cleaned, Birdsong guard hint says what to do (two lines at 1181), crafted head under",
      "agent": "lead",
      "branch": "factory/fan-rules-3"
-    },
-    {
-     "hash": "9c0d9d7",
-     "time": "2026-12-12T07:20:23+01:00",
-     "subject": "caninecommonwealth judge fix p1 leg 1: crafted box re-cut whole (right frame), header labels off the strap, row tags on the concept",
-     "agent": "lead",
-     "branch": "factory/fan-rules-3"
     }
    ],
-   "last24Count": 179
+   "last24Count": 180
   },
   "trust": {
    "tests": {
@@ -10637,10 +10637,10 @@
  "tokens": {
   "factions": {
    "other": {
-    "input": 4030,
-    "output": 1174830,
-    "cacheCreate": 25314432,
-    "cacheRead": 150331936,
+    "input": 4092,
+    "output": 1201484,
+    "cacheCreate": 25355016,
+    "cacheRead": 154723630,
     "stages": {
      "setup": {
       "input": 692,
@@ -10755,12 +10755,12 @@
       "total": 4150289
      },
      "skin": {
-      "input": 530,
-      "output": 208682,
-      "cacheCreate": 1233429,
-      "cacheRead": 30951904,
-      "fresh": 1442641,
-      "total": 32394545
+      "input": 564,
+      "output": 220687,
+      "cacheCreate": 1251734,
+      "cacheRead": 33521014,
+      "fresh": 1472985,
+      "total": 34993999
      },
      "judge": {
       "input": 12,
@@ -10771,12 +10771,12 @@
       "total": 375345
      },
      "stepfix": {
-      "input": 320,
-      "output": 111451,
-      "cacheCreate": 738194,
-      "cacheRead": 14591546,
-      "fresh": 849965,
-      "total": 15441511
+      "input": 348,
+      "output": 126100,
+      "cacheCreate": 760473,
+      "cacheRead": 16414130,
+      "fresh": 886921,
+      "total": 17301051
      }
     },
     "runs": [
@@ -11759,8 +11759,8 @@
     "pictures": 0,
     "failedPictures": 0,
     "isFaction": false,
-    "fresh": 26493292,
-    "total": 176825228
+    "fresh": 26560592,
+    "total": 181284222
    },
    "caninecommonwealth": {
     "input": 4158,
