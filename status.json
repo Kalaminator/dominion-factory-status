@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T10:10:43.060Z",
+ "generatedAt": "2026-12-12T10:20:01.491Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -213,24 +213,24 @@
   }
  ],
  "run": {
-  "id": "wf_c7d32f05-923",
-  "modified": "2026-12-12T09:59:54.493Z",
+  "id": "wf_e2242c71-446",
+  "modified": "2026-12-12T10:11:19.482Z",
   "running": 1,
-  "faction": "",
+  "faction": "duchy",
   "stageDone": [
-   "setup"
+   "setup",
+   "officialPrep"
   ]
  },
  "now": {
-  "label": "officialPrep:corvid",
-  "stage": "officialPrep",
-  "faction": "",
-  "pass": null,
-  "try": null,
-  "phase": "Read",
+  "label": "hud:duchy:p1.1",
+  "stage": "hud",
+  "faction": "duchy",
+  "pass": 1,
+  "try": 1,
+  "phase": "Build",
   "model": "opus",
   "running": true,
-  "start": "2026-12-12T09:59:54.490Z",
   "end": null
  },
  "scores": [],
@@ -798,28 +798,41 @@
    "state": "DONE",
    "passes": 1,
    "commit": "d83486c"
+  },
+  {
+   "key": "duchy",
+   "passes": 0,
+   "commit": "",
+   "state": "RUNNING"
+  },
+  {
+   "key": "corvid",
+   "passes": 0,
+   "commit": "",
+   "state": "RUNNING"
   }
  ],
  "counts": {
   "DONE": 89,
   "PARKED": 1,
   "TODO": 3,
-  "DONE-OPEN": 1
+  "DONE-OPEN": 1,
+  "RUNNING": 2
  },
  "total": 94,
  "doneCount": 90,
  "recentRuns": [
   {
-   "id": "wf_c7d32f05-923",
-   "modified": "2026-12-12T09:59:54.493Z",
+   "id": "wf_e2242c71-446",
+   "modified": "2026-12-12T10:11:19.482Z",
    "running": 1,
-   "agents": 2
+   "agents": 3
   },
   {
-   "id": "wf_e2242c71-446",
-   "modified": "2026-12-12T09:59:53.618Z",
+   "id": "wf_c7d32f05-923",
+   "modified": "2026-12-12T10:11:04.473Z",
    "running": 1,
-   "agents": 2
+   "agents": 3
   },
   {
    "id": "wf_645659ed-aa5",
@@ -884,49 +897,71 @@
  ],
  "factories": [
   {
-   "id": "wf_c7d32f05-923",
-   "batch": "official-2",
-   "faction": "",
-   "modified": "2026-12-12T09:59:54.493Z",
+   "id": "wf_e2242c71-446",
+   "batch": "official-1",
+   "faction": "duchy",
+   "modified": "2026-12-12T10:11:19.482Z",
    "now": {
-    "label": "officialPrep:corvid",
-    "stage": "officialPrep",
-    "faction": "",
-    "pass": null,
-    "try": null,
-    "phase": "Read",
+    "label": "hud:duchy:p1.1",
+    "stage": "hud",
+    "faction": "duchy",
+    "pass": 1,
+    "try": 1,
+    "phase": "Build",
     "model": "opus",
     "running": true,
-    "start": "2026-12-12T09:59:54.490Z",
     "end": null
    },
    "stageDone": [
-    "setup"
+    "setup",
+    "officialPrep"
    ]
   },
   {
-   "id": "wf_e2242c71-446",
-   "batch": "official-1",
-   "faction": "",
-   "modified": "2026-12-12T09:59:53.618Z",
+   "id": "wf_c7d32f05-923",
+   "batch": "official-2",
+   "faction": "corvid",
+   "modified": "2026-12-12T10:11:04.473Z",
    "now": {
-    "label": "officialPrep:duchy",
-    "stage": "officialPrep",
-    "faction": "",
-    "pass": null,
-    "try": null,
-    "phase": "Read",
+    "label": "hud:corvid:p1.1",
+    "stage": "hud",
+    "faction": "corvid",
+    "pass": 1,
+    "try": 1,
+    "phase": "Build",
     "model": "opus",
     "running": true,
-    "start": "2026-12-12T09:59:53.616Z",
     "end": null
    },
    "stageDone": [
-    "setup"
+    "setup",
+    "officialPrep"
    ]
   }
  ],
  "agents": [
+  {
+   "label": "hud:corvid:p1.1",
+   "stage": "hud",
+   "faction": "corvid",
+   "pass": 1,
+   "try": 1,
+   "phase": "Build",
+   "model": "opus",
+   "running": true,
+   "end": null
+  },
+  {
+   "label": "hud:duchy:p1.1",
+   "stage": "hud",
+   "faction": "duchy",
+   "pass": 1,
+   "try": 1,
+   "phase": "Build",
+   "model": "opus",
+   "running": true,
+   "end": null
+  },
   {
    "label": "officialPrep:corvid",
    "stage": "officialPrep",
@@ -935,9 +970,11 @@
    "try": null,
    "phase": "Read",
    "model": "opus",
-   "running": true,
+   "running": false,
    "start": "2026-12-12T09:59:54.490Z",
-   "end": null
+   "end": "2026-12-12T10:11:04.450Z",
+   "score": null,
+   "findings": 0
   },
   {
    "label": "officialPrep:duchy",
@@ -947,9 +984,11 @@
    "try": null,
    "phase": "Read",
    "model": "opus",
-   "running": true,
+   "running": false,
    "start": "2026-12-12T09:59:53.616Z",
-   "end": null
+   "end": "2026-12-12T10:11:19.461Z",
+   "score": null,
+   "findings": 0
   },
   {
    "label": "setup:official-2",
@@ -4635,6 +4674,16 @@
      "date": "2026-12-12"
     },
     {
+     "name": "factory/official-1",
+     "ahead": 1,
+     "date": "2026-12-12"
+    },
+    {
+     "name": "factory/official-2",
+     "ahead": 1,
+     "date": "2026-12-12"
+    },
+    {
      "name": "factory/hud-batch",
      "ahead": 2,
      "date": "2026-12-07"
@@ -4684,7 +4733,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T10:10:42.000Z",
+    "lastRun": "2026-12-12T10:20:01.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4856,6 +4905,20 @@
     }
    ],
    "last24": [
+    {
+     "hash": "09c5500",
+     "time": "2026-12-12T11:11:11+01:00",
+     "subject": "factory official-1 duchy: ability ledger (39 rows) + brief; Price of Failure online tie gap to the tracker",
+     "agent": "factory",
+     "branch": "factory/official-1"
+    },
+    {
+     "hash": "d2c53ca",
+     "time": "2026-12-12T11:10:57+01:00",
+     "subject": "factory official-2: corvid ability ledger + brief",
+     "agent": "factory",
+     "branch": "factory/official-2"
+    },
     {
      "hash": "19ce997",
      "time": "2026-12-12T11:09:55+01:00",
@@ -5261,23 +5324,9 @@
      "subject": "croakers skin leg 2: next-step ring drawn, phone hint rule own; handoff SKIN BUILD: DONE",
      "agent": "lead",
      "branch": "factory/fan-rules-5"
-    },
-    {
-     "hash": "a29a336",
-     "time": "2026-12-12T04:50:28+01:00",
-     "subject": "croakers skin leg 2: top buttons + Offline on their painted plates, score rows on their bars, Daylight tiles fit, phone abilities one line, ",
-     "agent": "lead",
-     "branch": "factory/fan-rules-5"
-    },
-    {
-     "hash": "7838008",
-     "time": "2026-12-12T04:40:54+01:00",
-     "subject": "croakers skin leg 2: row tag + action tiles on the concept's painted boxes, narrower hint plate (panel-judge row-tag 40->82, action-card 66-",
-     "agent": "lead",
-     "branch": "factory/fan-rules-5"
     }
    ],
-   "last24Count": 141
+   "last24Count": 143
   },
   "trust": {
    "tests": {
@@ -10070,10 +10119,10 @@
  "tokens": {
   "factions": {
    "other": {
-    "input": 2474,
-    "output": 644685,
-    "cacheCreate": 21251714,
-    "cacheRead": 68548332,
+    "input": 2634,
+    "output": 701777,
+    "cacheCreate": 21512019,
+    "cacheRead": 76740755,
     "stages": {
      "setup": {
       "input": 692,
@@ -10124,12 +10173,20 @@
       "total": 19369656
      },
      "officialPrep": {
-      "input": 186,
-      "output": 49668,
-      "cacheCreate": 487339,
-      "cacheRead": 8849230,
-      "fresh": 537193,
-      "total": 9386423
+      "input": 196,
+      "output": 55592,
+      "cacheCreate": 494564,
+      "cacheRead": 9545355,
+      "fresh": 550352,
+      "total": 10095707
+     },
+     "hud": {
+      "input": 150,
+      "output": 51168,
+      "cacheCreate": 253080,
+      "cacheRead": 7496298,
+      "fresh": 304398,
+      "total": 7800696
      }
     },
     "runs": [
@@ -11097,23 +11154,23 @@
       "id": "wf_c7d32f05-923",
       "first": "2026-12-12",
       "last": "2026-12-12",
-      "agents": 2
+      "agents": 3
      },
      {
       "id": "wf_e2242c71-446",
       "first": "2026-12-12",
       "last": "2026-12-12",
-      "agents": 2
+      "agents": 3
      }
     ],
-    "agents": 366,
+    "agents": 368,
     "first": "2026-11-11",
     "last": "2026-12-12",
     "pictures": 0,
     "failedPictures": 0,
     "isFaction": false,
-    "fresh": 21898873,
-    "total": 90447205
+    "fresh": 22216430,
+    "total": 98957185
    },
    "caninecommonwealth": {
     "input": 4158,
