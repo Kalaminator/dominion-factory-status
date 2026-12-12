@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T05:30:43.019Z",
+ "generatedAt": "2026-12-12T05:40:43.023Z",
  "stages": [
   {
    "id": "reader",
@@ -4841,7 +4841,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T05:30:42.000Z",
+    "lastRun": "2026-12-12T05:40:42.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4852,9 +4852,9 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T05:05:42.000Z",
-    "nextRun": "2026-12-12T05:35:00.000Z",
-    "lastNote": "2026-12-12T06:06:09+01:00 end: exit 0"
+    "lastRun": "2026-12-12T05:35:42.000Z",
+    "nextRun": "2026-12-12T06:05:00.000Z",
+    "lastNote": null
    },
    {
     "key": "patrol",
@@ -6272,21 +6272,21 @@
   },
   "chatgpt": {
    "quota": {
-    "seen": "2026-12-12T03:17:18.714Z",
+    "seen": "2026-12-12T05:36:06.073Z",
     "primary": {
-     "usedPercent": 10,
+     "usedPercent": 2,
      "windowMinutes": 300,
-     "resetsAt": "2026-12-12T05:39:30.000Z"
+     "resetsAt": "2026-12-12T09:13:09.000Z"
     },
     "secondary": {
-     "usedPercent": 2,
+     "usedPercent": 0,
      "windowMinutes": 10080,
-     "resetsAt": "2026-12-19T00:39:30.000Z"
+     "resetsAt": "2026-12-19T04:13:09.000Z"
     }
    },
    "calls": {
-    "today": 9,
-    "last7": 162,
+    "today": 11,
+    "last7": 164,
     "perFaction": {
      "lupine_pact": 24,
      "dragon_cult": 5,
@@ -6307,7 +6307,7 @@
      "bristling": 14,
      "bumblebee": 12,
      "camarilla": 7,
-     "caninecommonwealth": 4,
+     "caninecommonwealth": 6,
      "caninerepublic": 9,
      "chameleander": 7,
      "cirque": 5,
@@ -11225,10 +11225,10 @@
     "total": 80675828
    },
    "caninecommonwealth": {
-    "input": 3362,
-    "output": 931509,
-    "cacheCreate": 17056316,
-    "cacheRead": 160200538,
+    "input": 3384,
+    "output": 940629,
+    "cacheCreate": 17069047,
+    "cacheRead": 161532939,
     "stages": {
      "reader": {
       "input": 74,
@@ -11327,12 +11327,12 @@
       "total": 562166
      },
      "skin": {
-      "input": 344,
-      "output": 111488,
-      "cacheCreate": 1347463,
-      "cacheRead": 16701742,
-      "fresh": 1459295,
-      "total": 18161037
+      "input": 366,
+      "output": 120608,
+      "cacheCreate": 1360194,
+      "cacheRead": 18034143,
+      "fresh": 1481168,
+      "total": 19515311
      },
      "judge": {
       "input": 100,
@@ -11438,11 +11438,11 @@
     "agents": 78,
     "first": "2026-11-24",
     "last": "2026-12-12",
-    "pictures": 4,
+    "pictures": 6,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 17991187,
-    "total": 178191725
+    "fresh": 18013060,
+    "total": 179545999
    },
    "order_of_the_scale": {
     "input": 2022,
