@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T04:50:43.012Z",
+ "generatedAt": "2026-12-12T05:00:43.020Z",
  "stages": [
   {
    "id": "reader",
@@ -207,29 +207,37 @@
  ],
  "run": {
   "id": "wf_645659ed-aa5",
-  "modified": "2026-12-12T04:48:16.247Z",
+  "modified": "2026-12-12T04:51:24.985Z",
   "running": 1,
   "faction": "caninecommonwealth",
   "stageDone": [
    "setup",
    "reader",
    "theme",
-   "rules"
+   "rules",
+   "rulesCheck"
   ]
  },
  "now": {
-  "label": "rulescheck:caninecommonwealth:p1.1",
-  "stage": "rulesCheck",
+  "label": "hud:caninecommonwealth:p1.1",
+  "stage": "hud",
   "faction": "caninecommonwealth",
   "pass": 1,
   "try": 1,
-  "phase": "Review",
+  "phase": "Build",
   "model": "opus",
   "running": true,
-  "start": "2026-12-12T04:48:16.245Z",
   "end": null
  },
- "scores": [],
+ "scores": [
+  {
+   "stage": "rulesCheck",
+   "label": "rulescheck:caninecommonwealth:p1.1",
+   "pass": 1,
+   "try": 1,
+   "score": 8.8
+  }
+ ],
  "factions": [
   {
    "key": "lupine_pact",
@@ -808,9 +816,9 @@
  "recentRuns": [
   {
    "id": "wf_645659ed-aa5",
-   "modified": "2026-12-12T04:48:16.247Z",
+   "modified": "2026-12-12T04:51:24.985Z",
    "running": 1,
-   "agents": 5
+   "agents": 6
   },
   {
    "id": "wf_51776594-92b",
@@ -884,28 +892,39 @@
    "id": "wf_645659ed-aa5",
    "batch": "fan-rules-5",
    "faction": "caninecommonwealth",
-   "modified": "2026-12-12T04:48:16.247Z",
+   "modified": "2026-12-12T04:51:24.985Z",
    "now": {
-    "label": "rulescheck:caninecommonwealth:p1.1",
-    "stage": "rulesCheck",
+    "label": "hud:caninecommonwealth:p1.1",
+    "stage": "hud",
     "faction": "caninecommonwealth",
     "pass": 1,
     "try": 1,
-    "phase": "Review",
+    "phase": "Build",
     "model": "opus",
     "running": true,
-    "start": "2026-12-12T04:48:16.245Z",
     "end": null
    },
    "stageDone": [
     "setup",
     "reader",
     "theme",
-    "rules"
+    "rules",
+    "rulesCheck"
    ]
   }
  ],
  "agents": [
+  {
+   "label": "hud:caninecommonwealth:p1.1",
+   "stage": "hud",
+   "faction": "caninecommonwealth",
+   "pass": 1,
+   "try": 1,
+   "phase": "Build",
+   "model": "opus",
+   "running": true,
+   "end": null
+  },
   {
    "label": "rulescheck:caninecommonwealth:p1.1",
    "stage": "rulesCheck",
@@ -914,9 +933,12 @@
    "try": 1,
    "phase": "Review",
    "model": "opus",
-   "running": true,
+   "running": false,
    "start": "2026-12-12T04:48:16.245Z",
-   "end": null
+   "end": "2026-12-12T04:51:24.965Z",
+   "score": 8.8,
+   "pass_ok": true,
+   "findings": 4
   },
   {
    "label": "rules:caninecommonwealth:p1.1",
@@ -4628,7 +4650,7 @@
    "list": [
     {
      "name": "factory/fan-rules-5",
-     "ahead": 1,
+     "ahead": 2,
      "date": "2026-12-12"
     },
     {
@@ -4686,7 +4708,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T04:50:42.000Z",
+    "lastRun": "2026-12-12T05:00:42.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4858,6 +4880,13 @@
     }
    ],
    "last24": [
+    {
+     "hash": "170d6d1",
+     "time": "2026-12-12T05:51:15+01:00",
+     "subject": "factory: CLEAN rulesCheck caninecommonwealth",
+     "agent": "factory",
+     "branch": "factory/fan-rules-5"
+    },
     {
      "hash": "9ded4c2",
      "time": "2026-12-12T05:48:50+01:00",
@@ -5270,16 +5299,9 @@
      "subject": "factory: collegiumalfaromancy approval confirmed by final approver (fan-rules-3 pass 1)",
      "agent": "factory",
      "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "f316463",
-     "time": "2026-12-12T02:55:02+01:00",
-     "subject": "factory: collegiumalfaromancy approved (fan-rules-3 pass 1)",
-     "agent": "factory",
-     "branch": "factory/fan-rules-1"
     }
    ],
-   "last24Count": 108
+   "last24Count": 109
   },
   "trust": {
    "tests": {
@@ -11073,10 +11095,10 @@
     "total": 80675828
    },
    "caninecommonwealth": {
-    "input": 3108,
-    "output": 863047,
-    "cacheCreate": 16374285,
-    "cacheRead": 145934552,
+    "input": 3152,
+    "output": 874965,
+    "cacheCreate": 16466647,
+    "cacheRead": 147870123,
     "stages": {
      "reader": {
       "input": 74,
@@ -11103,20 +11125,20 @@
       "total": 21779165
      },
      "rulescheck": {
-      "input": 292,
-      "output": 78186,
-      "cacheCreate": 541521,
-      "cacheRead": 14314667,
-      "fresh": 619999,
-      "total": 14934666
+      "input": 300,
+      "output": 81848,
+      "cacheCreate": 544862,
+      "cacheRead": 14818873,
+      "fresh": 627010,
+      "total": 15445883
      },
      "hud": {
-      "input": 340,
-      "output": 84676,
-      "cacheCreate": 3101273,
-      "cacheRead": 18352497,
-      "fresh": 3186289,
-      "total": 21538786
+      "input": 376,
+      "output": 92932,
+      "cacheCreate": 3190294,
+      "cacheRead": 19783862,
+      "fresh": 3283602,
+      "total": 23067464
      },
      "hudcheck": {
       "input": 92,
@@ -11280,17 +11302,17 @@
       "id": "wf_645659ed-aa5",
       "first": "2026-12-12",
       "last": "2026-12-12",
-      "agents": 4
+      "agents": 5
      }
     ],
-    "agents": 69,
+    "agents": 70,
     "first": "2026-11-24",
     "last": "2026-12-12",
     "pictures": 4,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 17240440,
-    "total": 163174992
+    "fresh": 17344764,
+    "total": 165214887
    },
    "order_of_the_scale": {
     "input": 2022,
