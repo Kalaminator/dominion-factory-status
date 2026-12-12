@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T11:00:03.050Z",
+ "generatedAt": "2026-12-12T11:10:43.034Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -213,34 +213,37 @@
   }
  ],
  "run": {
-  "id": "wf_c7d32f05-923",
-  "modified": "2026-12-12T10:57:56.952Z",
+  "id": "wf_e2242c71-446",
+  "modified": "2026-12-12T11:00:43.778Z",
   "running": 1,
-  "faction": "corvid",
+  "faction": "duchy",
   "stageDone": [
    "setup",
    "officialPrep",
    "hudCheck",
-   "wireframe",
-   "quota",
-   "overlay",
-   "plate",
    "hud"
   ]
  },
  "now": {
-  "label": "cut:corvid",
-  "stage": "cut",
-  "faction": "",
-  "pass": null,
-  "try": null,
-  "phase": "Art",
+  "label": "stepfix:duchy:p1.1",
+  "stage": "stepfix",
+  "faction": "duchy",
+  "pass": 1,
+  "try": 1,
+  "phase": "Build",
   "model": "opus",
   "running": true,
-  "start": "2026-12-12T10:57:56.948Z",
+  "start": "2026-12-12T11:00:43.774Z",
   "end": null
  },
  "scores": [
+  {
+   "stage": "hudCheck",
+   "label": "hudcheck:duchy:p1.1",
+   "pass": 1,
+   "try": 1,
+   "score": 9
+  },
   {
    "stage": "hudCheck",
    "label": "hudcheck:corvid:p1.1",
@@ -815,13 +818,13 @@
    "commit": "d83486c"
   },
   {
-   "key": "corvid",
+   "key": "duchy",
    "passes": 0,
    "commit": "",
    "state": "RUNNING"
   },
   {
-   "key": "duchy",
+   "key": "corvid",
    "passes": 0,
    "commit": "",
    "state": "RUNNING"
@@ -838,16 +841,16 @@
  "doneCount": 90,
  "recentRuns": [
   {
-   "id": "wf_c7d32f05-923",
-   "modified": "2026-12-12T10:57:56.952Z",
+   "id": "wf_e2242c71-446",
+   "modified": "2026-12-12T11:00:43.778Z",
    "running": 1,
-   "agents": 10
+   "agents": 6
   },
   {
-   "id": "wf_e2242c71-446",
-   "modified": "2026-12-12T10:57:28.818Z",
+   "id": "wf_c7d32f05-923",
+   "modified": "2026-12-12T11:00:18.634Z",
    "running": 1,
-   "agents": 5
+   "agents": 11
   },
   {
    "id": "wf_645659ed-aa5",
@@ -912,20 +915,43 @@
  ],
  "factories": [
   {
+   "id": "wf_e2242c71-446",
+   "batch": "official-1",
+   "faction": "duchy",
+   "modified": "2026-12-12T11:00:43.778Z",
+   "now": {
+    "label": "stepfix:duchy:p1.1",
+    "stage": "stepfix",
+    "faction": "duchy",
+    "pass": 1,
+    "try": 1,
+    "phase": "Build",
+    "model": "opus",
+    "running": true,
+    "start": "2026-12-12T11:00:43.774Z",
+    "end": null
+   },
+   "stageDone": [
+    "setup",
+    "officialPrep",
+    "hudCheck",
+    "hud"
+   ]
+  },
+  {
    "id": "wf_c7d32f05-923",
    "batch": "official-2",
    "faction": "corvid",
-   "modified": "2026-12-12T10:57:56.952Z",
+   "modified": "2026-12-12T11:00:18.634Z",
    "now": {
-    "label": "cut:corvid",
-    "stage": "cut",
-    "faction": "",
-    "pass": null,
-    "try": null,
-    "phase": "Art",
+    "label": "skin:corvid:p1.1",
+    "stage": "skin",
+    "faction": "corvid",
+    "pass": 1,
+    "try": 1,
+    "phase": "Build",
     "model": "opus",
     "running": true,
-    "start": "2026-12-12T10:57:56.948Z",
     "end": null
    },
    "stageDone": [
@@ -936,34 +962,36 @@
     "quota",
     "overlay",
     "plate",
-    "hud"
-   ]
-  },
-  {
-   "id": "wf_e2242c71-446",
-   "batch": "official-1",
-   "faction": "duchy",
-   "modified": "2026-12-12T10:57:28.818Z",
-   "now": {
-    "label": "hudcheck:duchy:p1.1",
-    "stage": "hudCheck",
-    "faction": "duchy",
-    "pass": 1,
-    "try": 1,
-    "phase": "Review",
-    "model": "opus",
-    "running": true,
-    "start": "2026-12-12T10:57:28.814Z",
-    "end": null
-   },
-   "stageDone": [
-    "setup",
-    "officialPrep",
+    "cut",
     "hud"
    ]
   }
  ],
  "agents": [
+  {
+   "label": "skin:corvid:p1.1",
+   "stage": "skin",
+   "faction": "corvid",
+   "pass": 1,
+   "try": 1,
+   "phase": "Build",
+   "model": "opus",
+   "running": true,
+   "end": null
+  },
+  {
+   "label": "hud:corvid:p1.1",
+   "stage": "hud",
+   "faction": "corvid",
+   "pass": 1,
+   "try": 1,
+   "phase": "Build",
+   "model": "opus",
+   "running": false,
+   "end": "2026-12-12T10:43:29.553Z",
+   "score": null,
+   "findings": 0
+  },
   {
    "label": "hud:duchy:p1.2",
    "stage": "hud",
@@ -991,17 +1019,16 @@
    "findings": 0
   },
   {
-   "label": "hud:corvid:p1.1",
-   "stage": "hud",
-   "faction": "corvid",
+   "label": "stepfix:duchy:p1.1",
+   "stage": "stepfix",
+   "faction": "duchy",
    "pass": 1,
    "try": 1,
    "phase": "Build",
    "model": "opus",
-   "running": false,
-   "end": "2026-12-12T10:43:29.553Z",
-   "score": null,
-   "findings": 0
+   "running": true,
+   "start": "2026-12-12T11:00:43.774Z",
+   "end": null
   },
   {
    "label": "cut:corvid",
@@ -1011,9 +1038,11 @@
    "try": null,
    "phase": "Art",
    "model": "opus",
-   "running": true,
+   "running": false,
    "start": "2026-12-12T10:57:56.948Z",
-   "end": null
+   "end": "2026-12-12T11:00:18.625Z",
+   "score": null,
+   "findings": 0
   },
   {
    "label": "hudcheck:duchy:p1.1",
@@ -1023,9 +1052,12 @@
    "try": 1,
    "phase": "Review",
    "model": "opus",
-   "running": true,
+   "running": false,
    "start": "2026-12-12T10:57:28.814Z",
-   "end": null
+   "end": "2026-12-12T11:00:43.759Z",
+   "score": 9,
+   "pass_ok": false,
+   "findings": 1
   },
   {
    "label": "plate:corvid",
@@ -4812,17 +4844,12 @@
  },
  "overview": {
   "release": {
-   "live": "dominion-v285",
+   "live": null,
    "main": "dominion-v286",
-   "commitsSinceLive": 138
+   "commitsSinceLive": null
   },
   "branches": {
    "list": [
-    {
-     "name": "factory/nomads-parked",
-     "ahead": 12,
-     "date": "2026-12-12"
-    },
     {
      "name": "factory/official-1",
      "ahead": 3,
@@ -4830,7 +4857,7 @@
     },
     {
      "name": "factory/official-2",
-     "ahead": 7,
+     "ahead": 11,
      "date": "2026-12-12"
     },
     {
@@ -4883,7 +4910,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T11:00:02.000Z",
+    "lastRun": "2026-12-12T11:10:42.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4894,8 +4921,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T10:35:02.000Z",
-    "nextRun": "2026-12-12T11:05:00.000Z",
+    "lastRun": "2026-12-12T11:05:42.000Z",
+    "nextRun": "2026-12-12T11:35:00.000Z",
     "lastNote": null
    },
    {
@@ -4999,62 +5026,111 @@
     },
     {
      "date": "2026-12-12",
-     "commits": 136
+     "commits": 145
     }
    ],
    "latest": [
     {
+     "hash": "13ff894",
+     "date": "2026-12-12",
+     "subject": "progress: nomads PARKED -> TODO (rules incl. Gargantuan merged 12b1f52)"
+    },
+    {
+     "hash": "12b1f52",
+     "date": "2026-12-12",
+     "subject": "Merge factory/nomads-parked (Nomads rules + Gargantuan moving clearing)"
+    },
+    {
+     "hash": "bdc5464",
+     "date": "2026-12-12",
+     "subject": "nomads: final-review fixes, printed-map readers never see the shell"
+    },
+    {
+     "hash": "8758459",
+     "date": "2026-12-12",
+     "subject": "nomads: Gargantuan bot row, sweep, docs (Gargantuan plan step 5)"
+    },
+    {
+     "hash": "20962fb",
+     "date": "2026-12-12",
+     "subject": "nomads: Gargantuan render, the Tortoise bridges its clearing and the shell (Gargantuan plan step 4)"
+    },
+    {
+     "hash": "a20a9a5",
+     "date": "2026-12-12",
+     "subject": "nomads: Gargantuan, the shell clearing rides the Tortoise (Gargantuan plan step 3)"
+    },
+    {
+     "hash": "19ce997",
+     "date": "2026-12-12",
+     "subject": "engine: undo, online, replay carry a moving clearing (Gargantuan plan step 2, E6)"
+    },
+    {
+     "hash": "f77a19f",
+     "date": "2026-12-12",
+     "subject": "engine: a clearing that moves (Gargantuan plan step 1, E1-E5, E7)"
+    },
+    {
+     "hash": "1cbfe86",
+     "date": "2026-12-12",
+     "subject": "Merge main into factory/nomads-parked (Gargantuan plan step 0)"
+    },
+    {
      "hash": "06926ad",
      "date": "2026-12-12",
      "subject": "factory: official kind (fan: true, official: true) for official factions through the fan HUD pipeline"
-    },
-    {
-     "hash": "73c6536",
-     "date": "2026-12-12",
-     "subject": "plan: Nomads Gargantuan, the moving 13th clearing (user pick A)"
-    },
-    {
-     "hash": "df44dda",
-     "date": "2026-12-12",
-     "subject": "worries: Nomads moving-shell question on the status page"
-    },
-    {
-     "hash": "79d42d4",
-     "date": "2026-12-12",
-     "subject": "factory: token log caninecommonwealth (fan-rules-5)"
-    },
-    {
-     "hash": "79e7a97",
-     "date": "2026-12-12",
-     "subject": "Merge factory/fan-rules-5 (Canine Commonwealth, approved)"
-    },
-    {
-     "hash": "d4f448b",
-     "date": "2026-12-12",
-     "subject": "factory learner: caninecommonwealth (off medallion see-through, rule text on painted foot)"
-    },
-    {
-     "hash": "88e9bd9",
-     "date": "2026-12-12",
-     "subject": "factory: confirm caninecommonwealth approval pass 1"
-    },
-    {
-     "hash": "45b8030",
-     "date": "2026-12-12",
-     "subject": "factory: approve caninecommonwealth pass 1"
-    },
-    {
-     "hash": "04e5ac7",
-     "date": "2026-12-12",
-     "subject": "factory: CLEAN code caninecommonwealth"
-    },
-    {
-     "hash": "8eb2dc0",
-     "date": "2026-12-12",
-     "subject": "factory: judge p1.3 caninecommonwealth"
     }
    ],
    "last24": [
+    {
+     "hash": "6008a6a",
+     "time": "2026-12-12T12:09:41+01:00",
+     "subject": "corvid skin: accent ornaments, plain slates under text over art, tiles on the painted grid, recut tile + stat row",
+     "agent": "lead",
+     "branch": "factory/official-2"
+    },
+    {
+     "hash": "c27ce05",
+     "time": "2026-12-12T12:05:54+01:00",
+     "subject": "corvid skin: offline + top buttons on their painted boxes, abilities/crafted fit fixes",
+     "agent": "lead",
+     "branch": "factory/official-2"
+    },
+    {
+     "hash": "3df1ad9",
+     "time": "2026-12-12T12:03:58+01:00",
+     "subject": "corvid skin: cut parts on the HUD (first pass)",
+     "agent": "lead",
+     "branch": "factory/official-2"
+    },
+    {
+     "hash": "13ff894",
+     "time": "2026-12-12T12:02:05+01:00",
+     "subject": "progress: nomads PARKED -> TODO (rules incl. Gargantuan merged 12b1f52)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "12b1f52",
+     "time": "2026-12-12T12:01:27+01:00",
+     "subject": "Merge factory/nomads-parked (Nomads rules + Gargantuan moving clearing)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "bdc5464",
+     "time": "2026-12-12T12:00:59+01:00",
+     "subject": "nomads: final-review fixes, printed-map readers never see the shell",
+     "agent": "lead",
+     "branch": "factory/nomads-parked"
+    },
+    {
+     "hash": "fd255c6",
+     "time": "2026-12-12T12:00:12+01:00",
+     "subject": "corvid: cut plate (9 fixed, 15 repeated, 12 9-slice, plain buildings twin)",
+     "agent": "lead",
+     "branch": "factory/official-2"
+    },
     {
      "hash": "0202f54",
      "time": "2026-12-12T11:57:53+01:00",
@@ -5425,58 +5501,9 @@
      "subject": "factory learner croakers: highlight-skips check, croakers Evening ring fixed, lessons merged",
      "agent": "factory",
      "branch": "factory/fan-rules-5"
-    },
-    {
-     "hash": "9798f11",
-     "time": "2026-12-12T05:23:24+01:00",
-     "subject": "factory learner arachnid: TRACKSTATE check (cell state without its .is- rule), locked Mutations dimmed, bound judge FAILs skip the empty fix",
-     "agent": "factory",
-     "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "7c563c3",
-     "time": "2026-12-12T05:23:13+01:00",
-     "subject": "factory: final approver confirms croakers (fan-rules-5 pass 1)",
-     "agent": "factory",
-     "branch": "factory/fan-rules-5"
-    },
-    {
-     "hash": "d83486c",
-     "time": "2026-12-12T05:21:56+01:00",
-     "subject": "factory: approve croakers (fan-rules-5 pass 1)",
-     "agent": "factory",
-     "branch": "factory/fan-rules-5"
-    },
-    {
-     "hash": "027129e",
-     "time": "2026-12-12T05:20:00+01:00",
-     "subject": "factory: final approver confirms arachnid (fan-rules-1 pass 1)",
-     "agent": "factory",
-     "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "8c95e3a",
-     "time": "2026-12-12T05:19:55+01:00",
-     "subject": "factory: CLEAN code croakers",
-     "agent": "factory",
-     "branch": "factory/fan-rules-5"
-    },
-    {
-     "hash": "bb476eb",
-     "time": "2026-12-12T05:18:56+01:00",
-     "subject": "factory: approve arachnid (fan-rules-1 pass 1)",
-     "agent": "factory",
-     "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "6d533c9",
-     "time": "2026-12-12T05:16:28+01:00",
-     "subject": "factory: CLEAN artCheck croakers",
-     "agent": "factory",
-     "branch": "factory/fan-rules-5"
     }
    ],
-   "last24Count": 154
+   "last24Count": 161
   },
   "trust": {
    "tests": {
@@ -10270,10 +10297,10 @@
  "tokens": {
   "factions": {
    "other": {
-    "input": 3032,
-    "output": 822495,
-    "cacheCreate": 22882940,
-    "cacheRead": 100426780,
+    "input": 3162,
+    "output": 880111,
+    "cacheCreate": 23116921,
+    "cacheRead": 106643417,
     "stages": {
      "setup": {
       "input": 692,
@@ -10340,12 +10367,12 @@
       "total": 29192549
      },
      "hudcheck": {
-      "input": 12,
-      "output": 4014,
-      "cacheCreate": 122153,
-      "cacheRead": 229798,
-      "fresh": 126179,
-      "total": 355977
+      "input": 16,
+      "output": 4590,
+      "cacheCreate": 127116,
+      "cacheRead": 353177,
+      "fresh": 131722,
+      "total": 484899
      },
      "wireframe": {
       "input": 12,
@@ -10380,12 +10407,28 @@
       "total": 400862
      },
      "cut": {
-      "input": 44,
-      "output": 13372,
-      "cacheCreate": 67466,
-      "cacheRead": 1430260,
-      "fresh": 80882,
-      "total": 1511142
+      "input": 46,
+      "output": 14067,
+      "cacheCreate": 68156,
+      "cacheRead": 1510165,
+      "fresh": 82269,
+      "total": 1592434
+     },
+     "skin": {
+      "input": 66,
+      "output": 39865,
+      "cacheCreate": 146004,
+      "cacheRead": 3795773,
+      "fresh": 185935,
+      "total": 3981708
+     },
+     "stepfix": {
+      "input": 58,
+      "output": 16480,
+      "cacheCreate": 82324,
+      "cacheRead": 2217580,
+      "fresh": 98862,
+      "total": 2316442
      }
     },
     "runs": [
@@ -11353,23 +11396,23 @@
       "id": "wf_c7d32f05-923",
       "first": "2026-12-12",
       "last": "2026-12-12",
-      "agents": 10
+      "agents": 11
      },
      {
       "id": "wf_e2242c71-446",
       "first": "2026-12-12",
       "last": "2026-12-12",
-      "agents": 5
+      "agents": 6
      }
     ],
-    "agents": 377,
+    "agents": 379,
     "first": "2026-11-11",
     "last": "2026-12-12",
     "pictures": 0,
     "failedPictures": 0,
     "isFaction": false,
-    "fresh": 23708467,
-    "total": 124135247
+    "fresh": 24000194,
+    "total": 130643611
    },
    "caninecommonwealth": {
     "input": 4158,
