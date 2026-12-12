@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T07:36:26.925Z",
+ "generatedAt": "2026-12-12T07:40:43.020Z",
  "stages": [
   {
    "id": "reader",
@@ -5077,8 +5077,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T07:30:42.000Z",
-    "nextRun": "2026-12-12T07:40:00.000Z",
+    "lastRun": "2026-12-12T07:40:42.000Z",
+    "nextRun": null,
     "lastNote": null
    },
    {
@@ -6791,6 +6791,23 @@
  },
  "feedbackAvailable": true,
  "questions": [
+  {
+   "number": 315,
+   "state": "open",
+   "title": "[nomads] Nomads of the Great Shell is parked: its Gargantuan shell is a 13th clearing that moves...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    },
+    {
+     "name": "q:raw"
+    }
+   ],
+   "body": "Nomads of the Great Shell is parked: its Gargantuan shell is a 13th clearing that moves around the map. Please pick: A = build full engine rules for a moving clearing (a big change, then Nomads gets its factory run), or C = leave the moving shell out and finish the other 44 of 45 rules rows. Recommended: A.\n\nLedger rows: docs/factory/all-factions/progress.md (branch factory/nomads-parked)\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: b10f9fb67711"
+  },
   {
    "number": 314,
    "state": "open",
