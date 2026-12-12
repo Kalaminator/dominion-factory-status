@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Root Rules KB</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clerk's index: every ruling with its source, the best answer first.
+   IDEA: one page per rules entity; rulings of the same question are grouped, the highest trust rank wins.
+   COLOUR and TYPE: same as the Law book: white page, near-black ink, forest green; Source Serif 4 + Inter.
+   LAYOUT: entity list and search on the left, the entity or pair on the right; phones fold the list away. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121614);--ink:light-dark(#1a1d1b,#e6ebe7);--mute:light-dark(#5f6862,#9eaaa2);
+--line:light-dark(#e3e6e2,#29302c);--acc:light-dark(#1f6b45,#7fcf9f);--side:light-dark(#f6f7f5,#181d1a);--mark:light-dark(#fff2b8,#5a4d12);--warn:light-dark(#9a4b00,#f0b060)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
+.wrap{display:grid;grid-template-columns:minmax(250px,330px) minmax(0,1fr);min-height:100vh}
+nav{background:var(--side);border-right:1px solid var(--line);position:sticky;top:0;height:100vh;display:flex;flex-direction:column;font:15px/1.4 Inter,sans-serif}
+nav header{padding:20px 18px 12px}nav h1{font:600 22px/1.15 "Source Serif 4",serif;margin:0 0 4px}nav p{margin:0;color:var(--mute);font-size:13px}
+select,input[type=search]{font:15px Inter,sans-serif;width:100%;margin-top:10px;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+input:focus-visible,a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+#list{overflow-y:auto;padding:0 10px 20px;flex:1}
+#list a{display:flex;gap:8px;padding:7px 8px;border-radius:6px;color:var(--ink);text-decoration:none;min-height:38px;align-items:center}
+#list a[aria-current=true]{background:var(--bg);box-shadow:inset 3px 0 0 var(--acc)}#list a:hover{background:var(--bg)}
+#list .k{font-size:11px;color:var(--mute);text-transform:uppercase;letter-spacing:.05em;margin-left:auto;white-space:nowrap}
+#list .part{font:600 12px/1.3 Inter,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:14px 8px 4px}
+main{padding:clamp(20px,4vw,56px) clamp(16px,5vw,72px);max-width:920px}
+.meta{font:13px Inter,sans-serif;color:var(--mute);margin-bottom:6px}
+main h1{font:600 clamp(30px,4vw,44px)/1.08 "Source Serif 4",serif;margin:0 0 6px;text-wrap:balance}
+main h2{font:600 22px/1.2 "Source Serif 4",serif;margin:34px 0 8px;padding-top:10px;border-top:1px solid var(--line)}
+a{color:var(--acc)}mark{background:var(--mark);color:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;font:14px Inter,sans-serif}
+.chips a,.chips span{padding:4px 12px;border:1px solid var(--line);border-radius:16px;text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
+.cl{border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:12px 0}
+.cl.dis{border-color:var(--warn)}
+.cl .q{font-weight:600;margin:0 0 6px}
+.tier{font:600 11px Inter,sans-serif;letter-spacing:.06em;padding:2px 8px;border-radius:10px;background:var(--side);border:1px solid var(--line);margin-right:8px;white-space:nowrap}
+.tier.LAW{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+.flag{font:600 12px Inter,sans-serif;color:var(--warn);margin-left:6px}
+.ln{margin:8px 0 0;padding-left:12px;border-left:3px solid var(--line)}.ln.win{border-color:var(--acc)}
+.ln small{display:block;font:13px Inter,sans-serif;color:var(--mute)}
+.ln.sup{opacity:.7}
+.cnt{font:14px Inter,sans-serif;color:var(--mute)}
+ul.plain{padding-left:20px}
+#menu{display:none}main:focus{outline:none}
+@media(max-width:820px){.wrap{grid-template-columns:1fr}nav{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line)}
+ #list{max-height:50vh}nav.closed #list,nav.closed input,nav.closed select{display:none}
+ #menu{display:inline-flex;align-items:center;margin-top:10px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:22px;background:var(--bg);color:var(--ink);font:14px Inter,sans-serif}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav id="nav" class="closed" aria-label="Entities">
+ <header><h1>Root Rules KB</h1><p id="count">Rulings from the Law, designers, staff and players</p>
+ <button id="menu" aria-expanded="false">Entities</button>
+ <select id="kind" aria-label="Kind"><option value="">Every kind</option></select>
+ <input type="search" id="q" placeholder="Search entities and rulings" aria-label="Search"></header>
+ <div id="list"></div>
+</nav>
+<main id="main" tabindex="-1"><p class="meta">Loading…</p></main>
+</div>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const RANK=['LAW','FANLAW','DESIGNER','STAFF','EXPERT','CONSENSUS','DISPUTED','UNANSWERED'];
+const TIERNAME={LAW:'Law',FANLAW:'Fan Law',DESIGNER:'Designer',STAFF:'Staff',EXPERT:'Expert',CONSENSUS:'Consensus',DISPUTED:'Disputed',UNANSWERED:'Unanswered'};
+const get=u=>fetch('data/'+u).then(r=>{if(!r.ok)throw new Error(u+' '+r.status);return r.json()});
+let FAN=null;
+const fname=id=>id.replace(':','-'); // must match build.py fname()
+let E=[],BYID={},S=null,CACHE={},SH={},cur='';
+get('entities.json').then(d=>{E=d;E.forEach(e=>BYID[e.id]=e);
+ const ks=[...new Set(E.map(e=>e.kind))].sort();$('#kind').innerHTML+=ks.map(k=>`<option>${esc(k)}</option>`).join('');
+ list();route()}).catch(e=>$('#main').innerHTML='<p class="meta">Could not load ('+esc(e.message)+').</p>');
+function list(){
+ const k=$('#kind').value,t=$('#q').value.trim().toLowerCase();
+ const rows=E.filter(e=>(!k||e.kind===k)&&(!t||e.name.toLowerCase().includes(t)||e.id.includes(t))&&(t||e.lines>0));
+ rows.sort((a,b)=>b.lines-a.lines);
+ let h=t?'<h2 class="part">Entities</h2>':'';
+ h+=rows.slice(0,t?60:400).map(e=>`<a href="#e/${encodeURIComponent(e.id)}" data-id="${esc(e.id)}"><span>${esc(e.name)}</span><span class="k">${esc(e.kind)} ${e.lines}</span></a>`).join('')||'<p class="meta" style="padding:8px">No entity.</p>';
+ $('#list').innerHTML=h;mark();
+ if(t&&t.length>2)rul(t);
+}
+async function rul(t){
+ if(!S)S=await get('search.json');
+ if($('#q').value.trim().toLowerCase()!==t)return;
+ const ws=t.split(/\s+/);
+ const hit=S.rulings.filter(r=>{const x=(r[2]+' '+r[3]).toLowerCase();return ws.every(w=>x.includes(w))}).sort((a,b)=>RANK.indexOf(a[4])-RANK.indexOf(b[4])).slice(0,40);
+ $('#list').insertAdjacentHTML('beforeend','<h2 class="part">Rulings ('+hit.length+(hit.length==40?'+':'')+')</h2>'+hit.map(r=>`<a href="#e/${encodeURIComponent(r[1][0])}" style="display:block;font-size:13px"><span class="tier ${r[4]}">${r[4]}</span>${esc(r[2])}</a>`).join(''));
+}
+function mark(){const c=location.hash.slice(1).split('/')[1];document.querySelectorAll('#list a[data-id]').forEach(a=>a.setAttribute('aria-current',String(a.dataset.id===decodeURIComponent(c||''))))}
+async function ent(id){
+ if(CACHE[id])return CACHE[id];
+ const d=await get('entities/'+fname(id)+'.json');
+ const sh=[...new Set(d.clusters.flatMap(c=>c.lines.map(i=>i[0])))];
+ await Promise.all(sh.filter(k=>!SH[k]).map(async k=>SH[k]=await get('lines-'+k+'.json')));
+ d.clusters.forEach(c=>c.lines=c.lines.map(i=>SH[i[0]][i]));
+ return CACHE[id]=d}
+const nm=id=>BYID[id]?.name||id;
+const elink=id=>`<a href="#e/${encodeURIComponent(id)}">${esc(nm(id))}</a>`;
+function src(l){
+ const u=l.link||'';let host='source';
+ if(/boardgamegeek/.test(u))host='BGG';else if(/reddit/.test(u))host='Reddit';else if(/discord/.test(u))host='Discord';else if(/therootdatabase/.test(u))host='Root Database';else if(/github/.test(u))host='Issue';
+ return /^https?:\/\//.test(u)?`<a href="${esc(u)}" rel="noopener">${host}</a>`:host;
+}
+function line(l,cl,win){
+ const sup=cl.superseded_by_law.includes(l.id),old=l.date&&l.date<'2020';
+ // Discord: l.a is already a short paraphrase (built by import), never the message text
+ return `<div class="ln${win?' win':''}${sup?' sup':''}"><span class="tier ${l.tier}">${TIERNAME[l.tier]||l.tier}</span>${esc(l.a)}
+ <small>${src(l)} · ${esc(l.date)}${l.law&&l.law!=='-'?' · Law '+esc(l.law):''}${sup?' · superseded by the Law':''}${old?' · print-and-play era, may be superseded':''}</small></div>`;
+}
+function cluster(c){
+ const w=c.lines.find(x=>x.id===c.winner)||c.lines[0];
+ const rest=c.lines.filter(x=>x!==w);
+ return `<div class="cl${c.disputed?' dis':''}"><p class="q">${esc(c.q)}${c.disputed?'<span class="flag">DISPUTED</span>':''}</p>${line(w,c,true)}${rest.map(x=>line(x,c,false)).join('')}</div>`;
+}
+function links(L){
+ const o=[];
+ if(L.atlas)o.push(`<a href="../atlas/#${esc(L.atlas.split('#')[1])}">Atlas</a>`);
+ if(L.fanlaw_chapter)o.push(`<a href="../law/#c${L.fanlaw_chapter}">Fan Law chapter ${L.fanlaw_chapter}</a>`);
+ (L.rootdb||[]).forEach(r=>o.push(`<a href="${esc(r.url)}" rel="noopener">Root Database: ${esc(r.slug)}</a>`));
+ if(L.rootdb_law)o.push(`<a href="${esc(L.rootdb_law)}" rel="noopener">Root Database: Law page</a>`);
+ if(L.vault)o.push(`<span>Vault: ${esc(L.vault)}</span>`);
+ return o.length?`<div class="chips">${o.join('')}</div>`:'';
+}
+async function showEnt(id){
+ const d=await ent(id),e=d.entity;
+ let h=`<p class="meta">${esc(e.kind)}${e.expansion?' · '+esc(e.expansion):''}${e.designer?' · '+esc(e.designer):''}${e.in_game?'':' · not in the game'}</p><h1>${esc(e.name)}</h1>`;
+ h+=`<p class="cnt">${d.counts.lines} rulings in ${d.counts.clusters} questions, ${d.counts.disputed} disputed. Threads: ${Object.entries(d.threads).map(([k,v])=>k+' '+v).join(', ')||'none'}.</p>`+links(d.links);
+ if(d.decisions.length)h+=`<h2>House rulings (decision-log)</h2><ul class="plain">${d.decisions.map(x=>`<li>${esc(x.slug)} <span class="cnt">${esc(x.date)}</span></li>`).join('')}</ul>`;
+ h+=`<h2>Rulings</h2>`+(d.clusters.map(cluster).join('')||'<p class="cnt">No ruling yet.</p>');
+ if(d.pairs.length)h+=`<h2>Interactions</h2><div class="chips">${d.pairs.slice(0,60).map(p=>p.page?`<a href="#p/${encodeURIComponent(e.id)}/${encodeURIComponent(p.with)}">${esc(nm(p.with))} (${p.n})</a>`:`<span>${esc(nm(p.with))} (${p.n})</span>`).join('')}</div>`;
+ const fp=(FAN||(FAN=await get('fan-index.json').catch(()=>({}))))[e.id]||[];
+ if(fp.length)h+=`<h2>Posts that mention it (${fp.length})</h2><p class="cnt">Links only, found by name; posts marked rules were read for the rulings above.</p><ul class="plain">${fp.slice(0,300).map(x=>`<li><a href="${esc(x.link)}" rel="noopener">${esc(x.title)}</a> <span class="cnt">${esc(x.source)} ${esc(x.date)}${x.rules?' · rules':''}</span></li>`).join('')}</ul>${fp.length>300?`<p class="cnt">${fp.length-300} older posts not shown.</p>`:''}`;
+ if(d.open_questions.length)h+=`<h2>Open questions</h2><ul class="plain">${d.open_questions.map(q=>`<li><a href="${esc(q.source)}" rel="noopener">#${q.number}</a> ${esc(q.title)}</li>`).join('')}</ul>`;
+ return h;
+}
+async function showPair(a,b){
+ const [da]=await Promise.all([ent(a)]);
+ const pf=await get('pairs/'+fname(a)+'__'+fname(b)+'.json').catch(()=>get('pairs/'+fname(b)+'__'+fname(a)+'.json'));
+ const ids=new Set(pf.lines);
+ const cls=da.clusters.map(c=>({...c,lines:c.lines.filter(l=>ids.has(l.id))})).filter(c=>c.lines.length&&c.lines.some(l=>l.ents.includes(b)));
+ return `<p class="meta">Interaction</p><h1>${elink(a)} + ${elink(b)}</h1><p class="cnt">${pf.n} rulings tag both.</p>`+(cls.map(cluster).join('')||'<p class="cnt">No ruling.</p>');
+}
+async function route(){
+ const [k,x,y]=location.hash.slice(1).split('/').map(decodeURIComponent);
+ const m=$('#main');
+ try{
+  if(k==='e'&&BYID[x])m.innerHTML=await showEnt(x);
+  else if(k==='p'&&BYID[x]&&BYID[y])m.innerHTML=await showPair(x,y);
+  else m.innerHTML=home();
+ }catch(e){m.innerHTML='<p class="meta">Could not load ('+esc(e.message)+').</p>'}
+ mark();document.title=(k&&BYID[x]?nm(x)+' · ':'')+'Root Rules KB';
+ if(cur!==location.hash){window.scrollTo(0,0);cur=location.hash}
+}
+function home(){
+ const top=[...E].sort((a,b)=>b.lines-a.lines).slice(0,24);
+ return `<p class="meta">Root Rules KB</p><h1>Find the ruling</h1><p>Search an entity or a question on the left. Each ruling shows its trust rank (Law, Fan Law, Designer, Staff, Consensus) and its source link; the best answer of a question comes first.</p><h2>Most asked</h2><div class="chips">${top.map(e=>`<a href="#e/${encodeURIComponent(e.id)}">${esc(e.name)} (${e.lines})</a>`).join('')}</div>`;
+}
+function clear(){location.hash='';$('#q').value='';list()}
+addEventListener('hashchange',route);
+$('#q').addEventListener('input',list);$('#kind').addEventListener('change',list);
+$('#menu').onclick=()=>{const c=$('#nav').classList.toggle('closed');$('#menu').setAttribute('aria-expanded',String(!c))};
+addEventListener('keydown',e=>{if(e.key==='Escape')clear()});
+document.addEventListener('click',e=>{if(e.target===document.body||e.target.classList.contains('wrap')||e.target.id==='main')if(location.hash)clear()});
+}
+</script>
+</body>
+</html>
