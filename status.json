@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T07:00:01.811Z",
+ "generatedAt": "2026-12-12T07:10:43.017Z",
  "stages": [
   {
    "id": "reader",
@@ -207,7 +207,7 @@
  ],
  "run": {
   "id": "wf_645659ed-aa5",
-  "modified": "2026-12-12T06:59:53.996Z",
+  "modified": "2026-12-12T07:09:09.171Z",
   "running": 1,
   "faction": "caninecommonwealth",
   "stageDone": [
@@ -229,15 +229,15 @@
   ]
  },
  "now": {
-  "label": "judge:caninecommonwealth:p1.2",
+  "label": "judge:caninecommonwealth:p1.3",
   "stage": "judge",
   "faction": "caninecommonwealth",
   "pass": 1,
-  "try": 2,
+  "try": 3,
   "phase": "Review",
   "model": "opus",
   "running": true,
-  "start": "2026-12-12T06:59:53.995Z",
+  "start": "2026-12-12T07:09:09.167Z",
   "end": null
  },
  "scores": [
@@ -260,6 +260,13 @@
    "label": "judge:caninecommonwealth:p1.1",
    "pass": 1,
    "try": 1,
+   "score": 2.6
+  },
+  {
+   "stage": "judge",
+   "label": "judge:caninecommonwealth:p1.2",
+   "pass": 1,
+   "try": 2,
    "score": 2.6
   }
  ],
@@ -841,9 +848,9 @@
  "recentRuns": [
   {
    "id": "wf_645659ed-aa5",
-   "modified": "2026-12-12T06:59:53.996Z",
+   "modified": "2026-12-12T07:09:09.171Z",
    "running": 1,
-   "agents": 19
+   "agents": 21
   },
   {
    "id": "wf_51776594-92b",
@@ -917,17 +924,17 @@
    "id": "wf_645659ed-aa5",
    "batch": "fan-rules-5",
    "faction": "caninecommonwealth",
-   "modified": "2026-12-12T06:59:53.996Z",
+   "modified": "2026-12-12T07:09:09.171Z",
    "now": {
-    "label": "judge:caninecommonwealth:p1.2",
+    "label": "judge:caninecommonwealth:p1.3",
     "stage": "judge",
     "faction": "caninecommonwealth",
     "pass": 1,
-    "try": 2,
+    "try": 3,
     "phase": "Review",
     "model": "opus",
     "running": true,
-    "start": "2026-12-12T06:59:53.995Z",
+    "start": "2026-12-12T07:09:09.167Z",
     "end": null
    },
    "stageDone": [
@@ -990,6 +997,32 @@
    "findings": 0
   },
   {
+   "label": "judge:caninecommonwealth:p1.3",
+   "stage": "judge",
+   "faction": "caninecommonwealth",
+   "pass": 1,
+   "try": 3,
+   "phase": "Review",
+   "model": "opus",
+   "running": true,
+   "start": "2026-12-12T07:09:09.167Z",
+   "end": null
+  },
+  {
+   "label": "stepfix:caninecommonwealth:p1.1",
+   "stage": "stepfix",
+   "faction": "caninecommonwealth",
+   "pass": 1,
+   "try": 1,
+   "phase": "Build",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T07:03:28.332Z",
+   "end": "2026-12-12T07:09:09.153Z",
+   "score": null,
+   "findings": 0
+  },
+  {
    "label": "judge:caninecommonwealth:p1.2",
    "stage": "judge",
    "faction": "caninecommonwealth",
@@ -997,9 +1030,12 @@
    "try": 2,
    "phase": "Review",
    "model": "opus",
-   "running": true,
+   "running": false,
    "start": "2026-12-12T06:59:53.995Z",
-   "end": null
+   "end": "2026-12-12T07:03:28.319Z",
+   "score": 2.6,
+   "pass_ok": false,
+   "findings": 10
   },
   {
    "label": "stepfix:caninecommonwealth:p1.2",
@@ -4868,7 +4904,7 @@
    "list": [
     {
      "name": "factory/fan-rules-5",
-     "ahead": 16,
+     "ahead": 21,
      "date": "2026-12-12"
     },
     {
@@ -4926,7 +4962,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T07:00:01.000Z",
+    "lastRun": "2026-12-12T07:10:42.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4937,8 +4973,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T06:35:24.000Z",
-    "nextRun": "2026-12-12T07:05:00.000Z",
+    "lastRun": "2026-12-12T07:05:42.000Z",
+    "nextRun": "2026-12-12T07:35:00.000Z",
     "lastNote": null
    },
    {
@@ -5098,6 +5134,41 @@
     }
    ],
    "last24": [
+    {
+     "hash": "26beead",
+     "time": "2026-12-12T08:09:01+01:00",
+     "subject": "caninecommonwealth handoff: theme step fix p1 done",
+     "agent": "lead",
+     "branch": "factory/fan-rules-5"
+    },
+    {
+     "hash": "ed3d138",
+     "time": "2026-12-12T08:08:52+01:00",
+     "subject": "caninecommonwealth theme fix p1: title tabs on the concept's dog-collar strap, round brass-rimmed icon medallions, bone tiles and locked foo",
+     "agent": "lead",
+     "branch": "factory/fan-rules-5"
+    },
+    {
+     "hash": "4c81c23",
+     "time": "2026-12-12T08:03:21+01:00",
+     "subject": "factory: judge p1.2 caninecommonwealth",
+     "agent": "factory",
+     "branch": "factory/fan-rules-5"
+    },
+    {
+     "hash": "4b609cf",
+     "time": "2026-12-12T08:03:05+01:00",
+     "subject": "Revert \"caninecommonwealth judge fix p1 leg 1: crafted box re-cut whole (right frame), header labels off the strap, row tags on the concept\"",
+     "agent": "lead",
+     "branch": "factory/fan-rules-5"
+    },
+    {
+     "hash": "e8e75af",
+     "time": "2026-12-12T08:03:05+01:00",
+     "subject": "Revert \"caninecommonwealth judge fix p1 leg 2: hint plate ticks cleaned, Birdsong guard hint says what to do (two lines at 1181), crafted he",
+     "agent": "lead",
+     "branch": "factory/fan-rules-5"
+    },
     {
      "hash": "99965e6",
      "time": "2026-12-12T07:59:44+01:00",
@@ -5482,44 +5553,9 @@
      "subject": "factory: CLEAN rulesCheck arachnid",
      "agent": "factory",
      "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "09b1a87",
-     "time": "2026-12-12T03:49:07+01:00",
-     "subject": "factory fix run arachnid (fan-rules-1): Mutations named + gained state + rules in Abilities, Egg costs + card icon, off tiles dimmed",
-     "agent": "factory",
-     "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "6198497",
-     "time": "2026-12-12T03:38:54+01:00",
-     "subject": "factory: CLEAN hudCheck croakers",
-     "agent": "factory",
-     "branch": "factory/fan-rules-5"
-    },
-    {
-     "hash": "3d16bef",
-     "time": "2026-12-12T03:34:49+01:00",
-     "subject": "croakers HUD fix run: unlearned spells locked look, Summon ghost art, phone Pieces + crafted, Spanish plates (overflow --lang both 20/20), o",
-     "agent": "lead",
-     "branch": "factory/fan-rules-5"
-    },
-    {
-     "hash": "c535c71",
-     "time": "2026-12-12T03:30:20+01:00",
-     "subject": "factory token log: fan-rules-4 bristling",
-     "agent": "factory",
-     "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "855b40d",
-     "time": "2026-12-12T03:26:03+01:00",
-     "subject": "Merge factory/fan-rules-4 (Bristling Brigade, approved)",
-     "agent": "lead",
-     "branch": "factory/fan-rules-1"
     }
    ],
-   "last24Count": 123
+   "last24Count": 128
   },
   "trust": {
    "tests": {
@@ -11310,10 +11346,10 @@
     "total": 80675828
    },
    "caninecommonwealth": {
-    "input": 3832,
-    "output": 1101121,
-    "cacheCreate": 17953221,
-    "cacheRead": 186816254,
+    "input": 3926,
+    "output": 1129372,
+    "cacheCreate": 18142980,
+    "cacheRead": 191357735,
     "stages": {
      "reader": {
       "input": 74,
@@ -11364,12 +11400,12 @@
       "total": 3468908
      },
      "stepfix": {
-      "input": 1264,
-      "output": 367690,
-      "cacheCreate": 4758344,
-      "cacheRead": 62673914,
-      "fresh": 5127298,
-      "total": 67801212
+      "input": 1344,
+      "output": 391882,
+      "cacheCreate": 4880385,
+      "cacheRead": 66842816,
+      "fresh": 5273611,
+      "total": 72116427
      },
      "wireframe": {
       "input": 20,
@@ -11420,12 +11456,12 @@
       "total": 29779208
      },
      "judge": {
-      "input": 116,
-      "output": 23153,
-      "cacheCreate": 1382212,
-      "cacheRead": 2593993,
-      "fresh": 1405481,
-      "total": 3999474
+      "input": 130,
+      "output": 27212,
+      "cacheCreate": 1449930,
+      "cacheRead": 2966572,
+      "fresh": 1477272,
+      "total": 4443844
      },
      "coverage": {
       "input": 20,
@@ -11517,17 +11553,17 @@
       "id": "wf_645659ed-aa5",
       "first": "2026-12-12",
       "last": "2026-12-12",
-      "agents": 18
+      "agents": 20
      }
     ],
-    "agents": 83,
+    "agents": 85,
     "first": "2026-11-24",
     "last": "2026-12-12",
     "pictures": 8,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 19058174,
-    "total": 205874428
+    "fresh": 19276278,
+    "total": 210634013
    },
    "order_of_the_scale": {
     "input": 2022,
