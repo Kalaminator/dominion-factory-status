@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T13:00:06.178Z",
+ "generatedAt": "2026-12-12T13:10:01.761Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -214,7 +214,7 @@
  ],
  "run": {
   "id": "wf_c7d32f05-923",
-  "modified": "2026-12-12T12:59:56.004Z",
+  "modified": "2026-12-12T13:04:48.916Z",
   "running": 2,
   "faction": "corvid",
   "stageDone": [
@@ -230,22 +230,24 @@
    "stepfix",
    "coverage",
    "gates",
+   "rules",
    "code",
    "ux",
+   "approve",
    "hud",
    "skin"
   ]
  },
  "now": {
-  "label": "rules:corvid:p1",
-  "stage": "rules",
+  "label": "confirm:corvid:p1",
+  "stage": "confirm",
   "faction": "corvid",
   "pass": null,
   "try": null,
-  "phase": "Review",
+  "phase": "Approve",
   "model": "opus",
   "running": true,
-  "start": "2026-12-12T12:57:18.944Z",
+  "start": "2026-12-12T13:04:48.914Z",
   "end": null
  },
  "scores": [
@@ -269,6 +271,13 @@
    "pass": 1,
    "try": 2,
    "score": 7
+  },
+  {
+   "stage": "rules",
+   "label": "rules:corvid:p1",
+   "pass": null,
+   "try": null,
+   "score": 9
   },
   {
    "stage": "code",
@@ -873,8 +882,8 @@
   },
   {
    "key": "corvid",
-   "passes": 0,
-   "commit": "",
+   "passes": 1,
+   "commit": "d2ed0d4",
    "state": "RUNNING"
   },
   {
@@ -896,9 +905,9 @@
  "recentRuns": [
   {
    "id": "wf_c7d32f05-923",
-   "modified": "2026-12-12T12:59:56.004Z",
+   "modified": "2026-12-12T13:04:48.916Z",
    "running": 2,
-   "agents": 22
+   "agents": 24
   },
   {
    "id": "wf_e2242c71-446",
@@ -972,17 +981,17 @@
    "id": "wf_c7d32f05-923",
    "batch": "official-2",
    "faction": "corvid",
-   "modified": "2026-12-12T12:59:56.004Z",
+   "modified": "2026-12-12T13:04:48.916Z",
    "now": {
-    "label": "rules:corvid:p1",
-    "stage": "rules",
+    "label": "confirm:corvid:p1",
+    "stage": "confirm",
     "faction": "corvid",
     "pass": null,
     "try": null,
-    "phase": "Review",
+    "phase": "Approve",
     "model": "opus",
     "running": true,
-    "start": "2026-12-12T12:57:18.944Z",
+    "start": "2026-12-12T13:04:48.914Z",
     "end": null
    },
    "stageDone": [
@@ -998,8 +1007,10 @@
     "stepfix",
     "coverage",
     "gates",
+    "rules",
     "code",
     "ux",
+    "approve",
     "hud",
     "skin"
    ]
@@ -1127,6 +1138,33 @@
    "findings": 0
   },
   {
+   "label": "confirm:corvid:p1",
+   "stage": "confirm",
+   "faction": "corvid",
+   "pass": null,
+   "try": null,
+   "phase": "Approve",
+   "model": "opus",
+   "running": true,
+   "start": "2026-12-12T13:04:48.914Z",
+   "end": null
+  },
+  {
+   "label": "approve:corvid:p1",
+   "stage": "approve",
+   "faction": "corvid",
+   "pass": null,
+   "try": null,
+   "phase": "Approve",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T13:04:16.428Z",
+   "end": "2026-12-12T13:04:48.906Z",
+   "score": null,
+   "approve": true,
+   "findings": 14
+  },
+  {
    "label": "ux:corvid:p1",
    "stage": "ux",
    "faction": "corvid",
@@ -1164,9 +1202,12 @@
    "try": null,
    "phase": "Review",
    "model": "opus",
-   "running": true,
+   "running": false,
    "start": "2026-12-12T12:57:18.944Z",
-   "end": null
+   "end": "2026-12-12T13:04:16.416Z",
+   "score": 9,
+   "pass_ok": true,
+   "findings": 3
   },
   {
    "label": "gates:corvid:p1",
@@ -1421,35 +1462,6 @@
    "end": "2026-12-12T11:21:33.926Z",
    "score": null,
    "findings": 0
-  },
-  {
-   "label": "cut:corvid",
-   "stage": "cut",
-   "faction": "",
-   "pass": null,
-   "try": null,
-   "phase": "Art",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T10:57:56.948Z",
-   "end": "2026-12-12T11:00:18.625Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "hudcheck:duchy:p1.1",
-   "stage": "hudCheck",
-   "faction": "duchy",
-   "pass": 1,
-   "try": 1,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T10:57:28.814Z",
-   "end": "2026-12-12T11:00:43.759Z",
-   "score": 9,
-   "pass_ok": false,
-   "findings": 1
   }
  ],
  "elements": [
@@ -3148,7 +3160,7 @@
    },
    "img": "img/factions/corvid.webp",
    "thumb": "img/factions/corvid-thumb.webp",
-   "shotAt": "2026-11-18T20:59:11.875Z"
+   "shotAt": "2026-12-12T13:04:41.279Z"
   },
   {
    "key": "lord",
@@ -5112,7 +5124,7 @@
     },
     {
      "name": "factory/official-2",
-     "ahead": 22,
+     "ahead": 24,
      "date": "2026-12-12"
     },
     {
@@ -5165,7 +5177,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T13:00:06.000Z",
+    "lastRun": "2026-12-12T13:10:01.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5176,8 +5188,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T12:35:08.000Z",
-    "nextRun": "2026-12-12T13:05:00.000Z",
+    "lastRun": "2026-12-12T13:05:17.000Z",
+    "nextRun": "2026-12-12T13:35:00.000Z",
     "lastNote": null
    },
    {
@@ -5337,6 +5349,20 @@
     }
    ],
    "last24": [
+    {
+     "hash": "e3b6039",
+     "time": "2026-12-12T14:04:33+01:00",
+     "subject": "corvid: approver pass 1 APPROVED (official-2)",
+     "agent": "lead",
+     "branch": "factory/official-2"
+    },
+    {
+     "hash": "d2ed0d4",
+     "time": "2026-12-12T14:04:10+01:00",
+     "subject": "factory: CLEAN rulesReview corvid",
+     "agent": "factory",
+     "branch": "factory/official-2"
+    },
     {
      "hash": "8cc7573",
      "time": "2026-12-12T13:57:36+01:00",
@@ -5742,23 +5768,9 @@
      "subject": "factory: CLEAN code caninecommonwealth",
      "agent": "factory",
      "branch": "factory/fan-rules-3"
-    },
-    {
-     "hash": "8eb2dc0",
-     "time": "2026-12-12T08:12:31+01:00",
-     "subject": "factory: judge p1.3 caninecommonwealth",
-     "agent": "factory",
-     "branch": "factory/fan-rules-3"
-    },
-    {
-     "hash": "26beead",
-     "time": "2026-12-12T08:09:01+01:00",
-     "subject": "caninecommonwealth handoff: theme step fix p1 done",
-     "agent": "lead",
-     "branch": "factory/fan-rules-3"
     }
    ],
-   "last24Count": 185
+   "last24Count": 187
   },
   "trust": {
    "tests": {
@@ -10679,10 +10691,10 @@
  "tokens": {
   "factions": {
    "other": {
-    "input": 4376,
-    "output": 1280717,
-    "cacheCreate": 26304031,
-    "cacheRead": 166501388,
+    "input": 3344,
+    "output": 944796,
+    "cacheCreate": 23421957,
+    "cacheRead": 115083643,
     "stages": {
      "setup": {
       "input": 692,
@@ -10733,132 +10745,92 @@
       "total": 19369656
      },
      "officialPrep": {
-      "input": 196,
-      "output": 55592,
-      "cacheCreate": 494564,
-      "cacheRead": 9545355,
-      "fresh": 550352,
-      "total": 10095707
+      "input": 104,
+      "output": 28460,
+      "cacheCreate": 254792,
+      "cacheRead": 5093795,
+      "fresh": 283356,
+      "total": 5377151
      },
      "hud": {
-      "input": 428,
-      "output": 143885,
-      "cacheCreate": 1174604,
-      "cacheRead": 27873632,
-      "fresh": 1318917,
-      "total": 29192549
+      "input": 246,
+      "output": 86975,
+      "cacheCreate": 664698,
+      "cacheRead": 14880007,
+      "fresh": 751919,
+      "total": 15631926
      },
      "hudcheck": {
-      "input": 24,
-      "output": 6879,
-      "cacheCreate": 190812,
-      "cacheRead": 530370,
-      "fresh": 197715,
-      "total": 728085
-     },
-     "wireframe": {
-      "input": 20,
-      "output": 2620,
-      "cacheCreate": 89980,
-      "cacheRead": 467303,
-      "fresh": 92620,
-      "total": 559923
-     },
-     "quota": {
       "input": 16,
-      "output": 730,
-      "cacheCreate": 218502,
-      "cacheRead": 203360,
-      "fresh": 219248,
-      "total": 422608
-     },
-     "overlay": {
-      "input": 52,
-      "output": 12973,
-      "cacheCreate": 113752,
-      "cacheRead": 1531984,
-      "fresh": 126777,
-      "total": 1658761
-     },
-     "plate": {
-      "input": 26,
-      "output": 3557,
-      "cacheCreate": 93040,
-      "cacheRead": 648500,
-      "fresh": 96623,
-      "total": 745123
-     },
-     "cut": {
-      "input": 118,
-      "output": 29798,
-      "cacheCreate": 136844,
-      "cacheRead": 3983529,
-      "fresh": 166760,
-      "total": 4150289
-     },
-     "skin": {
-      "input": 576,
-      "output": 224981,
-      "cacheCreate": 1418736,
-      "cacheRead": 34342512,
-      "fresh": 1644293,
-      "total": 35986805
-     },
-     "judge": {
-      "input": 34,
-      "output": 11170,
-      "cacheCreate": 183895,
-      "cacheRead": 858343,
-      "fresh": 195099,
-      "total": 1053442
+      "output": 4654,
+      "cacheCreate": 128019,
+      "cacheRead": 355059,
+      "fresh": 132689,
+      "total": 487748
      },
      "stepfix": {
-      "input": 454,
-      "output": 168666,
-      "cacheCreate": 1025292,
-      "cacheRead": 21737790,
-      "fresh": 1194412,
-      "total": 22932202
+      "input": 188,
+      "output": 62532,
+      "cacheCreate": 394364,
+      "cacheRead": 8635644,
+      "fresh": 457084,
+      "total": 9092728
      },
-     "coverage": {
-      "input": 4,
-      "output": 334,
-      "cacheCreate": 55470,
-      "cacheRead": 51433,
-      "fresh": 55808,
-      "total": 107241
-     },
-     "gates": {
+     "wireframe": {
       "input": 8,
-      "output": 1536,
-      "cacheCreate": 100116,
-      "cacheRead": 128818,
-      "fresh": 101660,
-      "total": 230478
+      "output": 1023,
+      "cacheCreate": 44103,
+      "cacheRead": 176336,
+      "fresh": 45134,
+      "total": 221470
      },
-     "rules": {
-      "input": 24,
-      "output": 6052,
-      "cacheCreate": 91686,
-      "cacheRead": 757941,
-      "fresh": 97762,
-      "total": 855703
+     "quota": {
+      "input": 8,
+      "output": 364,
+      "cacheCreate": 109232,
+      "cacheRead": 101662,
+      "fresh": 109604,
+      "total": 211266
      },
-     "code": {
+     "overlay": {
+      "input": 22,
+      "output": 6092,
+      "cacheCreate": 55450,
+      "cacheRead": 628764,
+      "fresh": 61564,
+      "total": 690328
+     },
+     "plate": {
       "input": 12,
-      "output": 1960,
-      "cacheCreate": 66626,
-      "cacheRead": 305883,
-      "fresh": 68598,
-      "total": 374481
+      "output": 1786,
+      "cacheCreate": 46711,
+      "cacheRead": 295752,
+      "fresh": 48509,
+      "total": 344261
      },
-     "ux": {
-      "input": 96,
-      "output": 14967,
-      "cacheCreate": 85737,
-      "cacheRead": 3835533,
-      "fresh": 100800,
-      "total": 3936333
+     "cut": {
+      "input": 72,
+      "output": 15731,
+      "cacheCreate": 68688,
+      "cacheRead": 2473364,
+      "fresh": 84491,
+      "total": 2557855
+     },
+     "skin": {
+      "input": 368,
+      "output": 138237,
+      "cacheCreate": 826247,
+      "cacheRead": 22442389,
+      "fresh": 964852,
+      "total": 23407241
+     },
+     "judge": {
+      "input": 12,
+      "output": 3925,
+      "cacheCreate": 65278,
+      "cacheRead": 301769,
+      "fresh": 69215,
+      "total": 370984
      }
     },
     "runs": [
@@ -11826,7 +11798,7 @@
       "id": "wf_c7d32f05-923",
       "first": "2026-12-12",
       "last": "2026-12-12",
-      "agents": 22
+      "agents": 1
      },
      {
       "id": "wf_e2242c71-446",
@@ -11835,14 +11807,14 @@
       "agents": 18
      }
     ],
-    "agents": 402,
+    "agents": 381,
     "first": "2026-11-11",
     "last": "2026-12-12",
     "pictures": 0,
     "failedPictures": 0,
     "isFaction": false,
-    "fresh": 27589124,
-    "total": 194090512
+    "fresh": 24370097,
+    "total": 139453740
    },
    "caninecommonwealth": {
     "input": 4158,
@@ -32156,6 +32128,174 @@
     "fresh": 3610367,
     "total": 73440907
    },
+   "corvid": {
+    "input": 1064,
+    "output": 345450,
+    "cacheCreate": 3091930,
+    "cacheRead": 52561449,
+    "stages": {
+     "officialPrep": {
+      "input": 92,
+      "output": 27132,
+      "cacheCreate": 239772,
+      "cacheRead": 4451560,
+      "fresh": 266996,
+      "total": 4718556
+     },
+     "hud": {
+      "input": 182,
+      "output": 56910,
+      "cacheCreate": 509906,
+      "cacheRead": 12993625,
+      "fresh": 566998,
+      "total": 13560623
+     },
+     "hudcheck": {
+      "input": 8,
+      "output": 2225,
+      "cacheCreate": 62793,
+      "cacheRead": 175311,
+      "fresh": 65026,
+      "total": 240337
+     },
+     "wireframe": {
+      "input": 12,
+      "output": 1597,
+      "cacheCreate": 45877,
+      "cacheRead": 290967,
+      "fresh": 47486,
+      "total": 338453
+     },
+     "quota": {
+      "input": 8,
+      "output": 366,
+      "cacheCreate": 109270,
+      "cacheRead": 101698,
+      "fresh": 109644,
+      "total": 211342
+     },
+     "overlay": {
+      "input": 30,
+      "output": 6881,
+      "cacheCreate": 58302,
+      "cacheRead": 903220,
+      "fresh": 65213,
+      "total": 968433
+     },
+     "plate": {
+      "input": 14,
+      "output": 1771,
+      "cacheCreate": 46329,
+      "cacheRead": 352748,
+      "fresh": 48114,
+      "total": 400862
+     },
+     "cut": {
+      "input": 46,
+      "output": 14067,
+      "cacheCreate": 68156,
+      "cacheRead": 1510165,
+      "fresh": 82269,
+      "total": 1592434
+     },
+     "skin": {
+      "input": 208,
+      "output": 86744,
+      "cacheCreate": 592489,
+      "cacheRead": 11900123,
+      "fresh": 679441,
+      "total": 12579564
+     },
+     "judge": {
+      "input": 22,
+      "output": 7245,
+      "cacheCreate": 118617,
+      "cacheRead": 556574,
+      "fresh": 125884,
+      "total": 682458
+     },
+     "stepfix": {
+      "input": 272,
+      "output": 108748,
+      "cacheCreate": 636276,
+      "cacheRead": 13541035,
+      "fresh": 745296,
+      "total": 14286331
+     },
+     "coverage": {
+      "input": 4,
+      "output": 334,
+      "cacheCreate": 55470,
+      "cacheRead": 51433,
+      "fresh": 55808,
+      "total": 107241
+     },
+     "gates": {
+      "input": 8,
+      "output": 1536,
+      "cacheCreate": 100116,
+      "cacheRead": 128818,
+      "fresh": 101660,
+      "total": 230478
+     },
+     "rules": {
+      "input": 30,
+      "output": 7798,
+      "cacheCreate": 173708,
+      "cacheRead": 957076,
+      "fresh": 181536,
+      "total": 1138612
+     },
+     "code": {
+      "input": 12,
+      "output": 1960,
+      "cacheCreate": 66626,
+      "cacheRead": 305883,
+      "fresh": 68598,
+      "total": 374481
+     },
+     "ux": {
+      "input": 96,
+      "output": 14967,
+      "cacheCreate": 85737,
+      "cacheRead": 3835533,
+      "fresh": 100800,
+      "total": 3936333
+     },
+     "approve": {
+      "input": 8,
+      "output": 2952,
+      "cacheCreate": 62682,
+      "cacheRead": 177338,
+      "fresh": 65642,
+      "total": 242980
+     },
+     "confirm": {
+      "input": 12,
+      "output": 2217,
+      "cacheCreate": 59804,
+      "cacheRead": 328342,
+      "fresh": 62033,
+      "total": 390375
+     }
+    },
+    "runs": [
+     {
+      "id": "wf_c7d32f05-923",
+      "first": "2026-12-12",
+      "last": "2026-12-12",
+      "agents": 23
+     }
+    ],
+    "agents": 23,
+    "first": "2026-12-12",
+    "last": "2026-12-12",
+    "pictures": 3,
+    "failedPictures": 0,
+    "isFaction": true,
+    "fresh": 3438444,
+    "total": 55999893
+   },
    "cat": {
     "input": 0,
     "output": 0,
@@ -32167,20 +32307,6 @@
     "first": "",
     "last": "",
     "pictures": 2,
-    "failedPictures": 0,
-    "isFaction": false
-   },
-   "corvid": {
-    "input": 0,
-    "output": 0,
-    "cacheCreate": 0,
-    "cacheRead": 0,
-    "stages": {},
-    "runs": {},
-    "agents": 0,
-    "first": "",
-    "last": "",
-    "pictures": 3,
     "failedPictures": 0,
     "isFaction": false
    },
