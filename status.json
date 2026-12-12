@@ -1,6 +1,13 @@
 {
- "generatedAt": "2026-12-12T09:50:43.020Z",
+ "generatedAt": "2026-12-12T10:00:43.048Z",
  "stages": [
+  {
+   "id": "officialPrep",
+   "title": "1 Official prep (official: true): brief.md + abilities.md ledger from Vault/factions/<key>.md, the running code and the existing HUD; no card reader, no rules build, no theme stage",
+   "phase": "Read",
+   "model": "opus",
+   "effort": "high"
+  },
   {
    "id": "reader",
    "title": "1 Card reader -> abilities.md ledger + brief.md + Vault board transcription",
@@ -143,14 +150,14 @@
   },
   {
    "id": "gates",
-   "title": "Hard gates (test-fan, piece-art check, test-hud-overflow, accent) + the review shots in the same browser turn (check-review-shots.sh)",
+   "title": "Hard gates (test-fan, piece-art check, test-hud-overflow, accent; official: the rules guard instead of test-fan + piece-art) + the review shots in the same browser turn (check-review-shots.sh)",
    "phase": "Review",
    "model": "opus",
    "effort": "low"
   },
   {
    "id": "rulesReview",
-   "title": "10 Rules review vs the ledger",
+   "title": "10 Rules review vs the ledger (official: the existing tests pass + no rules file changed)",
    "phase": "Review",
    "model": "opus",
    "effort": "high"
@@ -206,90 +213,27 @@
   }
  ],
  "run": {
-  "id": "wf_645659ed-aa5",
-  "modified": "2026-12-12T07:27:36.768Z",
-  "running": 0,
+  "id": "wf_c7d32f05-923",
+  "modified": "2026-12-12T09:59:54.493Z",
+  "running": 1,
   "faction": "",
   "stageDone": [
-   "setup",
-   "reader",
-   "theme",
-   "rules",
-   "rulesCheck",
-   "hudCheck",
-   "wireframe",
-   "quota",
-   "overlay",
-   "plate",
-   "cut",
-   "judge",
-   "stepfix",
-   "coverage",
-   "art",
-   "artCheck",
-   "gates",
-   "code",
-   "ux",
-   "approve",
-   "confirm",
-   "learn",
-   "gate",
-   "hud",
-   "skin"
+   "setup"
   ]
  },
- "now": null,
- "scores": [
-  {
-   "stage": "rulesCheck",
-   "label": "rulescheck:caninecommonwealth:p1.1",
-   "pass": 1,
-   "try": 1,
-   "score": 8.8
-  },
-  {
-   "stage": "hudCheck",
-   "label": "hudcheck:caninecommonwealth:p1.1",
-   "pass": 1,
-   "try": 1,
-   "score": 10
-  },
-  {
-   "stage": "judge",
-   "label": "judge:caninecommonwealth:p1.1",
-   "pass": 1,
-   "try": 1,
-   "score": 2.6
-  },
-  {
-   "stage": "judge",
-   "label": "judge:caninecommonwealth:p1.2",
-   "pass": 1,
-   "try": 2,
-   "score": 2.6
-  },
-  {
-   "stage": "judge",
-   "label": "judge:caninecommonwealth:p1.3",
-   "pass": 1,
-   "try": 3,
-   "score": 2.6
-  },
-  {
-   "stage": "code",
-   "label": "code:caninecommonwealth:p1",
-   "pass": null,
-   "try": null,
-   "score": 8
-  },
-  {
-   "stage": "ux",
-   "label": "ux:caninecommonwealth:p1",
-   "pass": null,
-   "try": null,
-   "score": 6
-  }
- ],
+ "now": {
+  "label": "officialPrep:corvid",
+  "stage": "officialPrep",
+  "faction": "",
+  "pass": null,
+  "try": null,
+  "phase": "Read",
+  "model": "opus",
+  "running": true,
+  "start": "2026-12-12T09:59:54.490Z",
+  "end": null
+ },
+ "scores": [],
  "factions": [
   {
    "key": "lupine_pact",
@@ -866,6 +810,18 @@
  "doneCount": 90,
  "recentRuns": [
   {
+   "id": "wf_c7d32f05-923",
+   "modified": "2026-12-12T09:59:54.493Z",
+   "running": 1,
+   "agents": 2
+  },
+  {
+   "id": "wf_e2242c71-446",
+   "modified": "2026-12-12T09:59:53.618Z",
+   "running": 1,
+   "agents": 2
+  },
+  {
    "id": "wf_645659ed-aa5",
    "modified": "2026-12-12T07:27:36.768Z",
    "running": 0,
@@ -924,449 +880,100 @@
    "modified": "2026-12-08T14:16:25.785Z",
    "running": 0,
    "agents": 16
-  },
-  {
-   "id": "wf_ff93e509-066",
-   "modified": "2026-12-08T13:55:29.001Z",
-   "running": 0,
-   "agents": 32
-  },
-  {
-   "id": "wf_b0dec246-263",
-   "modified": "2026-12-08T12:51:22.340Z",
-   "running": 0,
-   "agents": 44
   }
  ],
- "factories": [],
+ "factories": [
+  {
+   "id": "wf_c7d32f05-923",
+   "batch": "official-2",
+   "faction": "",
+   "modified": "2026-12-12T09:59:54.493Z",
+   "now": {
+    "label": "officialPrep:corvid",
+    "stage": "officialPrep",
+    "faction": "",
+    "pass": null,
+    "try": null,
+    "phase": "Read",
+    "model": "opus",
+    "running": true,
+    "start": "2026-12-12T09:59:54.490Z",
+    "end": null
+   },
+   "stageDone": [
+    "setup"
+   ]
+  },
+  {
+   "id": "wf_e2242c71-446",
+   "batch": "official-1",
+   "faction": "",
+   "modified": "2026-12-12T09:59:53.618Z",
+   "now": {
+    "label": "officialPrep:duchy",
+    "stage": "officialPrep",
+    "faction": "",
+    "pass": null,
+    "try": null,
+    "phase": "Read",
+    "model": "opus",
+    "running": true,
+    "start": "2026-12-12T09:59:53.616Z",
+    "end": null
+   },
+   "stageDone": [
+    "setup"
+   ]
+  }
+ ],
  "agents": [
   {
-   "label": "skin:caninecommonwealth:p1.2",
-   "stage": "skin",
-   "faction": "caninecommonwealth",
-   "pass": 1,
-   "try": 2,
-   "phase": "Build",
-   "model": "opus",
-   "running": false,
-   "end": "2026-12-12T06:02:20.091Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "skin:caninecommonwealth:p1.1",
-   "stage": "skin",
-   "faction": "caninecommonwealth",
-   "pass": 1,
-   "try": 1,
-   "phase": "Build",
-   "model": "opus",
-   "running": false,
-   "end": "2026-12-12T05:45:55.990Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "hud:caninecommonwealth:p1.1",
-   "stage": "hud",
-   "faction": "caninecommonwealth",
-   "pass": 1,
-   "try": 1,
-   "phase": "Build",
-   "model": "opus",
-   "running": false,
-   "end": "2026-12-12T05:23:43.959Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "gate:fan-rules-5",
-   "stage": "gate",
+   "label": "officialPrep:corvid",
+   "stage": "officialPrep",
    "faction": "",
    "pass": null,
    "try": null,
-   "phase": "Human",
+   "phase": "Read",
    "model": "opus",
-   "running": false,
-   "start": "2026-12-12T07:27:25.613Z",
-   "end": "2026-12-12T07:27:36.757Z",
-   "score": null,
-   "findings": 0
+   "running": true,
+   "start": "2026-12-12T09:59:54.490Z",
+   "end": null
   },
   {
-   "label": "learn:caninecommonwealth",
-   "stage": "learn",
+   "label": "officialPrep:duchy",
+   "stage": "officialPrep",
    "faction": "",
    "pass": null,
    "try": null,
-   "phase": "Approve",
+   "phase": "Read",
    "model": "opus",
-   "running": false,
-   "start": "2026-12-12T07:20:02.237Z",
-   "end": "2026-12-12T07:27:25.608Z"
+   "running": true,
+   "start": "2026-12-12T09:59:53.616Z",
+   "end": null
   },
   {
-   "label": "confirm:caninecommonwealth:p1",
-   "stage": "confirm",
-   "faction": "caninecommonwealth",
-   "pass": null,
-   "try": null,
-   "phase": "Approve",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T07:19:03.452Z",
-   "end": "2026-12-12T07:20:02.216Z",
-   "score": null,
-   "approve": true,
-   "findings": 9
-  },
-  {
-   "label": "approve:caninecommonwealth:p1",
-   "stage": "approve",
-   "faction": "caninecommonwealth",
-   "pass": null,
-   "try": null,
-   "phase": "Approve",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T07:18:26.116Z",
-   "end": "2026-12-12T07:19:03.444Z",
-   "score": null,
-   "approve": true,
-   "findings": 9
-  },
-  {
-   "label": "ux:caninecommonwealth:p1",
-   "stage": "ux",
-   "faction": "caninecommonwealth",
-   "pass": null,
-   "try": null,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T07:16:07.991Z",
-   "end": "2026-12-12T07:18:26.095Z",
-   "score": 6,
-   "pass_ok": false,
-   "findings": 6
-  },
-  {
-   "label": "code:caninecommonwealth:p1",
-   "stage": "code",
-   "faction": "caninecommonwealth",
-   "pass": null,
-   "try": null,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T07:16:07.991Z",
-   "end": "2026-12-12T07:16:34.699Z",
-   "score": 8,
-   "pass_ok": true,
-   "findings": 1
-  },
-  {
-   "label": "gates:caninecommonwealth:p1",
-   "stage": "gates",
-   "faction": "caninecommonwealth",
-   "pass": null,
-   "try": null,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T07:13:14.196Z",
-   "end": "2026-12-12T07:16:07.974Z",
-   "score": null,
-   "pass_ok": true,
-   "findings": 0
-  },
-  {
-   "label": "artcheck:caninecommonwealth:p1.1",
-   "stage": "artCheck",
-   "faction": "caninecommonwealth",
-   "pass": 1,
-   "try": 1,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T07:13:08.643Z",
-   "end": "2026-12-12T07:13:14.183Z",
-   "score": null,
-   "pass_ok": true,
-   "findings": 0,
-   "unchanged": "9a5d298"
-  },
-  {
-   "label": "quota:caninecommonwealth:art-p1",
-   "stage": "quota",
-   "faction": "caninecommonwealth",
-   "pass": null,
-   "try": null,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T07:13:00.396Z",
-   "end": "2026-12-12T07:13:08.634Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "art:caninecommonwealth",
-   "stage": "art",
+   "label": "setup:official-2",
+   "stage": "setup",
    "faction": "",
    "pass": null,
    "try": null,
-   "phase": "Art",
+   "phase": "Setup",
    "model": "opus",
    "running": false,
-   "start": "2026-12-12T07:12:56.810Z",
-   "end": "2026-12-12T07:13:00.384Z",
-   "score": null,
-   "findings": 0
+   "start": "2026-12-12T09:59:50.174Z",
+   "end": "2026-12-12T09:59:54.329Z"
   },
   {
-   "label": "coverage:caninecommonwealth:p1",
-   "stage": "coverage",
-   "faction": "caninecommonwealth",
-   "pass": null,
-   "try": null,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T07:12:39.502Z",
-   "end": "2026-12-12T07:12:56.804Z",
-   "score": null,
-   "pass_ok": true,
-   "findings": 0
-  },
-  {
-   "label": "judge:caninecommonwealth:p1.3",
-   "stage": "judge",
-   "faction": "caninecommonwealth",
-   "pass": 1,
-   "try": 3,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T07:09:09.167Z",
-   "end": "2026-12-12T07:12:39.488Z",
-   "score": 2.6,
-   "pass_ok": false,
-   "findings": 13
-  },
-  {
-   "label": "stepfix:caninecommonwealth:p1.1",
-   "stage": "stepfix",
-   "faction": "caninecommonwealth",
-   "pass": 1,
-   "try": 1,
-   "phase": "Build",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T07:03:28.332Z",
-   "end": "2026-12-12T07:09:09.153Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "judge:caninecommonwealth:p1.2",
-   "stage": "judge",
-   "faction": "caninecommonwealth",
-   "pass": 1,
-   "try": 2,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T06:59:53.995Z",
-   "end": "2026-12-12T07:03:28.319Z",
-   "score": 2.6,
-   "pass_ok": false,
-   "findings": 10
-  },
-  {
-   "label": "stepfix:caninecommonwealth:p1.2",
-   "stage": "stepfix",
-   "faction": "caninecommonwealth",
-   "pass": 1,
-   "try": 1,
-   "phase": "Build",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T06:20:33.367Z",
-   "end": "2026-12-12T06:59:53.984Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "stepfix:caninecommonwealth:p1.1",
-   "stage": "stepfix",
-   "faction": "caninecommonwealth",
-   "pass": 1,
-   "try": 1,
-   "phase": "Build",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T06:05:40.169Z",
-   "end": "2026-12-12T06:20:33.355Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "judge:caninecommonwealth:p1.1",
-   "stage": "judge",
-   "faction": "caninecommonwealth",
-   "pass": 1,
-   "try": 1,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T06:02:20.103Z",
-   "end": "2026-12-12T06:05:40.154Z",
-   "score": 2.6,
-   "pass_ok": false,
-   "findings": 12
-  },
-  {
-   "label": "cut:caninecommonwealth",
-   "stage": "cut",
+   "label": "setup:official-1",
+   "stage": "setup",
    "faction": "",
    "pass": null,
    "try": null,
-   "phase": "Art",
+   "phase": "Setup",
    "model": "opus",
    "running": false,
-   "start": "2026-12-12T05:28:13.115Z",
-   "end": "2026-12-12T05:28:17.724Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "plate:caninecommonwealth",
-   "stage": "plate",
-   "faction": "",
-   "pass": null,
-   "try": null,
-   "phase": "Art",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T05:28:08.776Z",
-   "end": "2026-12-12T05:28:13.103Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "quota:caninecommonwealth:plate",
-   "stage": "quota",
-   "faction": "caninecommonwealth",
-   "pass": null,
-   "try": null,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T05:28:01.471Z",
-   "end": "2026-12-12T05:28:08.765Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "overlay:caninecommonwealth",
-   "stage": "overlay",
-   "faction": "",
-   "pass": null,
-   "try": null,
-   "phase": "Concept",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T05:27:56.446Z",
-   "end": "2026-12-12T05:28:01.456Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "quota:caninecommonwealth:overlay",
-   "stage": "quota",
-   "faction": "caninecommonwealth",
-   "pass": null,
-   "try": null,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T05:27:47.545Z",
-   "end": "2026-12-12T05:27:56.437Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "wireframe:caninecommonwealth",
-   "stage": "wireframe",
-   "faction": "",
-   "pass": null,
-   "try": null,
-   "phase": "Screenshot",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T05:27:43.794Z",
-   "end": "2026-12-12T05:27:47.521Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "hudcheck:caninecommonwealth:p1.1",
-   "stage": "hudCheck",
-   "faction": "caninecommonwealth",
-   "pass": 1,
-   "try": 1,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T05:23:43.968Z",
-   "end": "2026-12-12T05:27:43.782Z",
-   "score": 10,
-   "pass_ok": true,
-   "findings": 0
-  },
-  {
-   "label": "rulescheck:caninecommonwealth:p1.1",
-   "stage": "rulesCheck",
-   "faction": "caninecommonwealth",
-   "pass": 1,
-   "try": 1,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T04:48:16.245Z",
-   "end": "2026-12-12T04:51:24.965Z",
-   "score": 8.8,
-   "pass_ok": true,
-   "findings": 4
-  },
-  {
-   "label": "rules:caninecommonwealth:p1.1",
-   "stage": "rules",
-   "faction": "caninecommonwealth",
-   "pass": 1,
-   "try": 1,
-   "phase": "Build",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T04:44:35.748Z",
-   "end": "2026-12-12T04:48:16.232Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "theme:caninecommonwealth",
-   "stage": "theme",
-   "faction": "",
-   "pass": null,
-   "try": null,
-   "phase": "Concept",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T04:44:31.108Z",
-   "end": "2026-12-12T04:44:35.736Z",
-   "score": null,
-   "findings": 0
+   "start": "2026-12-12T09:59:49.204Z",
+   "end": "2026-12-12T09:59:53.610Z"
   }
  ],
  "elements": [
@@ -5018,10 +4625,15 @@
   "release": {
    "live": "dominion-v285",
    "main": "dominion-v286",
-   "commitsSinceLive": 136
+   "commitsSinceLive": 138
   },
   "branches": {
    "list": [
+    {
+     "name": "factory/nomads-parked",
+     "ahead": 7,
+     "date": "2026-12-12"
+    },
     {
      "name": "factory/hud-batch",
      "ahead": 2,
@@ -5031,11 +4643,6 @@
      "name": "patrol",
      "ahead": 22,
      "date": "2026-12-03"
-    },
-    {
-     "name": "factory/nomads-parked",
-     "ahead": 6,
-     "date": "2026-11-27"
     },
     {
      "name": "gpu-root-ai-inputs",
@@ -5077,7 +4684,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T09:50:42.000Z",
+    "lastRun": "2026-12-12T10:00:42.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5193,10 +4800,20 @@
     },
     {
      "date": "2026-12-12",
-     "commits": 134
+     "commits": 136
     }
    ],
    "latest": [
+    {
+     "hash": "06926ad",
+     "date": "2026-12-12",
+     "subject": "factory: official kind (fan: true, official: true) for official factions through the fan HUD pipeline"
+    },
+    {
+     "hash": "73c6536",
+     "date": "2026-12-12",
+     "subject": "plan: Nomads Gargantuan, the moving 13th clearing (user pick A)"
+    },
     {
      "hash": "df44dda",
      "date": "2026-12-12",
@@ -5236,19 +4853,30 @@
      "hash": "8eb2dc0",
      "date": "2026-12-12",
      "subject": "factory: judge p1.3 caninecommonwealth"
-    },
-    {
-     "hash": "26beead",
-     "date": "2026-12-12",
-     "subject": "caninecommonwealth handoff: theme step fix p1 done"
-    },
-    {
-     "hash": "ed3d138",
-     "date": "2026-12-12",
-     "subject": "caninecommonwealth theme fix p1: title tabs on the concept's dog-collar strap, round brass-rimmed icon medallions, bone tiles and locked foo"
     }
    ],
    "last24": [
+    {
+     "hash": "1cbfe86",
+     "time": "2026-12-12T10:59:08+01:00",
+     "subject": "Merge main into factory/nomads-parked (Gargantuan plan step 0)",
+     "agent": "lead",
+     "branch": "factory/nomads-parked"
+    },
+    {
+     "hash": "06926ad",
+     "time": "2026-12-12T10:56:17+01:00",
+     "subject": "factory: official kind (fan: true, official: true) for official factions through the fan HUD pipeline",
+     "agent": "factory",
+     "branch": "factory/nomads-parked"
+    },
+    {
+     "hash": "73c6536",
+     "time": "2026-12-12T10:56:14+01:00",
+     "subject": "plan: Nomads Gargantuan, the moving 13th clearing (user pick A)",
+     "agent": "lead",
+     "branch": "factory/nomads-parked"
+    },
     {
      "hash": "df44dda",
      "time": "2026-12-12T08:34:15+01:00",
@@ -5647,30 +5275,9 @@
      "subject": "croakers skin leg 1: hint plate rims, Items pill 1:1 ends, phone fits; overflow 20/20, accent 1.28%, theme-judge PASS 8; handoff",
      "agent": "lead",
      "branch": "factory/fan-rules-5"
-    },
-    {
-     "hash": "f2413cd",
-     "time": "2026-12-12T04:34:28+01:00",
-     "subject": "factory: arachnid hud fix p1 try 1 (house title on every tab, spider crest centres the name, stat-row accent underline, items chip)",
-     "agent": "factory",
-     "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "40cf6c2",
-     "time": "2026-12-12T04:29:25+01:00",
-     "subject": "croakers skin: Items strip on its painted pill, dark Undo ink on the bone stone, phone hint/tag fit; theme-judge PASS median 8 (3/3 strong)",
-     "agent": "lead",
-     "branch": "factory/fan-rules-5"
-    },
-    {
-     "hash": "d228151",
-     "time": "2026-12-12T04:25:23+01:00",
-     "subject": "croakers skin (bold concept): every part cut from the concept with words lifted (no flat clean-plate boxes), mud grounds, per-button painted",
-     "agent": "lead",
-     "branch": "factory/fan-rules-5"
     }
    ],
-   "last24Count": 136
+   "last24Count": 139
   },
   "trust": {
    "tests": {
@@ -10463,18 +10070,18 @@
  "tokens": {
   "factions": {
    "other": {
-    "input": 2280,
-    "output": 594221,
-    "cacheCreate": 20666105,
-    "cacheRead": 59583570,
+    "input": 2378,
+    "output": 606195,
+    "cacheCreate": 20951854,
+    "cacheRead": 63069723,
     "stages": {
      "setup": {
-      "input": 684,
-      "output": 60268,
-      "cacheCreate": 8968257,
-      "cacheRead": 11082533,
-      "fresh": 9029209,
-      "total": 20111742
+      "input": 692,
+      "output": 61064,
+      "cacheCreate": 9066527,
+      "cacheRead": 11198065,
+      "fresh": 9128283,
+      "total": 20326348
      },
      "gate": {
       "input": 948,
@@ -10515,6 +10122,14 @@
       "cacheRead": 17851769,
       "fresh": 1517887,
       "total": 19369656
+     },
+     "officialPrep": {
+      "input": 90,
+      "output": 11178,
+      "cacheCreate": 187479,
+      "cacheRead": 3370621,
+      "fresh": 198747,
+      "total": 3569368
      }
     },
     "runs": [
@@ -11477,16 +11092,28 @@
       "first": "2026-12-12",
       "last": "2026-12-12",
       "agents": 2
+     },
+     {
+      "id": "wf_c7d32f05-923",
+      "first": "2026-12-12",
+      "last": "2026-12-12",
+      "agents": 2
+     },
+     {
+      "id": "wf_e2242c71-446",
+      "first": "2026-12-12",
+      "last": "2026-12-12",
+      "agents": 2
      }
     ],
-    "agents": 362,
+    "agents": 366,
     "first": "2026-11-11",
     "last": "2026-12-12",
     "pictures": 0,
     "failedPictures": 0,
     "isFaction": false,
-    "fresh": 21262606,
-    "total": 80846176
+    "fresh": 21560427,
+    "total": 84630150
    },
    "caninecommonwealth": {
     "input": 4158,
