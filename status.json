@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T08:00:43.021Z",
+ "generatedAt": "2026-12-12T08:10:43.016Z",
  "stages": [
   {
    "id": "reader",
@@ -5077,7 +5077,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T08:00:42.000Z",
+    "lastRun": "2026-12-12T08:10:42.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5088,9 +5088,9 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T07:35:42.000Z",
-    "nextRun": "2026-12-12T08:05:00.000Z",
-    "lastNote": "2026-12-12T08:36:11+01:00 end: exit 0"
+    "lastRun": "2026-12-12T08:05:42.000Z",
+    "nextRun": "2026-12-12T08:35:00.000Z",
+    "lastNote": "2026-12-12T09:06:13+01:00 end: exit 0"
    },
    {
     "key": "patrol",
@@ -6801,12 +6801,9 @@
     },
     {
      "name": "q:open"
-    },
-    {
-     "name": "q:raw"
     }
    ],
-   "body": "Nomads of the Great Shell is parked: its Gargantuan shell is a 13th clearing that moves around the map. Please pick: A = build full engine rules for a moving clearing (a big change, then Nomads gets its factory run), or C = leave the moving shell out and finish the other 44 of 45 rules rows. Recommended: A.\n\nLedger rows: docs/factory/all-factions/progress.md (branch factory/nomads-parked)\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: b10f9fb67711"
+   "body": "Plain: Nomads has a big shell that is a moving 13th clearing. Should we build the moving shell, or leave it out?\nChoice A: Build full rules for a clearing that moves around the map. This is a big change. Then Nomads gets its factory run. (Recommended.)\nChoice B (built now): Leave the moving shell out. Finish the other 44 of 45 rules.\n\n---\nNomads of the Great Shell is parked: its Gargantuan shell is a 13th clearing that moves around the map. Please pick: A = build full engine rules for a moving clearing (a big change, then Nomads gets its factory run), or C = leave the moving shell out and finish the other 44 of 45 rules rows. Recommended: A.\n\nLedger rows: docs/factory/all-factions/progress.md (branch factory/nomads-parked)\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: b10f9fb67711\n"
   },
   {
    "number": 314,
@@ -31821,6 +31818,16 @@
   "helpers": {
    "runs": [
     {
+     "time": "2026-12-12T08:06:13.926Z",
+     "agent": "feedback",
+     "issues": [],
+     "elements": [],
+     "fresh": 56560,
+     "total": 335333,
+     "costUsd": 0.5282706,
+     "durationMs": 23474
+    },
+    {
      "time": "2026-12-12T07:36:11.133Z",
      "agent": "feedback",
      "issues": [],
@@ -32294,35 +32301,6 @@
      "total": 3108417,
      "costUsd": 1.6314022000000004,
      "durationMs": 1256104
-    },
-    {
-     "time": "2026-11-29T13:02:05.183Z",
-     "agent": "feedback",
-     "issues": [
-      100,
-      99,
-      98,
-      95,
-      94,
-      93,
-      92,
-      91,
-      89
-     ],
-     "elements": [
-      "collegiumalfaromancy",
-      "doomsayers",
-      "darkforest",
-      "chameleander",
-      "bonepatrol",
-      "boars",
-      "pirates2",
-      "angry_riverfolk"
-     ],
-     "fresh": 120940,
-     "total": 3641748,
-     "costUsd": 1.9499776,
-     "durationMs": 535031
     }
    ],
    "perDay": [
@@ -32408,8 +32386,8 @@
     },
     {
      "day": "2026-12-12",
-     "fresh": 169246,
-     "total": 1006327
+     "fresh": 225806,
+     "total": 1341660
     }
    ],
    "byElement": {
@@ -32498,8 +32476,8 @@
      "runs": 3
     }
    },
-   "fresh": 4177390,
-   "total": 77816368
+   "fresh": 4233950,
+   "total": 78151701
   },
   "check": {
    "wf_f80ad8f3-b88": {
