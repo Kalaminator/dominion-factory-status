@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T05:20:43.034Z",
+ "generatedAt": "2026-12-12T05:30:43.019Z",
  "stages": [
   {
    "id": "reader",
@@ -207,7 +207,7 @@
  ],
  "run": {
   "id": "wf_645659ed-aa5",
-  "modified": "2026-12-12T04:51:24.985Z",
+  "modified": "2026-12-12T05:28:17.740Z",
   "running": 1,
   "faction": "caninecommonwealth",
   "stageDone": [
@@ -215,12 +215,19 @@
    "reader",
    "theme",
    "rules",
-   "rulesCheck"
+   "rulesCheck",
+   "hudCheck",
+   "wireframe",
+   "quota",
+   "overlay",
+   "plate",
+   "cut",
+   "hud"
   ]
  },
  "now": {
-  "label": "hud:caninecommonwealth:p1.1",
-  "stage": "hud",
+  "label": "skin:caninecommonwealth:p1.1",
+  "stage": "skin",
   "faction": "caninecommonwealth",
   "pass": 1,
   "try": 1,
@@ -236,6 +243,13 @@
    "pass": 1,
    "try": 1,
    "score": 8.8
+  },
+  {
+   "stage": "hudCheck",
+   "label": "hudcheck:caninecommonwealth:p1.1",
+   "pass": 1,
+   "try": 1,
+   "score": 10
   }
  ],
  "factions": [
@@ -816,9 +830,9 @@
  "recentRuns": [
   {
    "id": "wf_645659ed-aa5",
-   "modified": "2026-12-12T04:51:24.985Z",
+   "modified": "2026-12-12T05:28:17.740Z",
    "running": 1,
-   "agents": 6
+   "agents": 14
   },
   {
    "id": "wf_51776594-92b",
@@ -892,10 +906,10 @@
    "id": "wf_645659ed-aa5",
    "batch": "fan-rules-5",
    "faction": "caninecommonwealth",
-   "modified": "2026-12-12T04:51:24.985Z",
+   "modified": "2026-12-12T05:28:17.740Z",
    "now": {
-    "label": "hud:caninecommonwealth:p1.1",
-    "stage": "hud",
+    "label": "skin:caninecommonwealth:p1.1",
+    "stage": "skin",
     "faction": "caninecommonwealth",
     "pass": 1,
     "try": 1,
@@ -909,11 +923,29 @@
     "reader",
     "theme",
     "rules",
-    "rulesCheck"
+    "rulesCheck",
+    "hudCheck",
+    "wireframe",
+    "quota",
+    "overlay",
+    "plate",
+    "cut",
+    "hud"
    ]
   }
  ],
  "agents": [
+  {
+   "label": "skin:caninecommonwealth:p1.1",
+   "stage": "skin",
+   "faction": "caninecommonwealth",
+   "pass": 1,
+   "try": 1,
+   "phase": "Build",
+   "model": "opus",
+   "running": true,
+   "end": null
+  },
   {
    "label": "hud:caninecommonwealth:p1.1",
    "stage": "hud",
@@ -922,8 +954,109 @@
    "try": 1,
    "phase": "Build",
    "model": "opus",
-   "running": true,
-   "end": null
+   "running": false,
+   "end": "2026-12-12T05:23:43.959Z",
+   "score": null,
+   "findings": 0
+  },
+  {
+   "label": "cut:caninecommonwealth",
+   "stage": "cut",
+   "faction": "",
+   "pass": null,
+   "try": null,
+   "phase": "Art",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T05:28:13.115Z",
+   "end": "2026-12-12T05:28:17.724Z",
+   "score": null,
+   "findings": 0
+  },
+  {
+   "label": "plate:caninecommonwealth",
+   "stage": "plate",
+   "faction": "",
+   "pass": null,
+   "try": null,
+   "phase": "Art",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T05:28:08.776Z",
+   "end": "2026-12-12T05:28:13.103Z",
+   "score": null,
+   "findings": 0
+  },
+  {
+   "label": "quota:caninecommonwealth:plate",
+   "stage": "quota",
+   "faction": "caninecommonwealth",
+   "pass": null,
+   "try": null,
+   "phase": "Review",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T05:28:01.471Z",
+   "end": "2026-12-12T05:28:08.765Z",
+   "score": null,
+   "findings": 0
+  },
+  {
+   "label": "overlay:caninecommonwealth",
+   "stage": "overlay",
+   "faction": "",
+   "pass": null,
+   "try": null,
+   "phase": "Concept",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T05:27:56.446Z",
+   "end": "2026-12-12T05:28:01.456Z",
+   "score": null,
+   "findings": 0
+  },
+  {
+   "label": "quota:caninecommonwealth:overlay",
+   "stage": "quota",
+   "faction": "caninecommonwealth",
+   "pass": null,
+   "try": null,
+   "phase": "Review",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T05:27:47.545Z",
+   "end": "2026-12-12T05:27:56.437Z",
+   "score": null,
+   "findings": 0
+  },
+  {
+   "label": "wireframe:caninecommonwealth",
+   "stage": "wireframe",
+   "faction": "",
+   "pass": null,
+   "try": null,
+   "phase": "Screenshot",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T05:27:43.794Z",
+   "end": "2026-12-12T05:27:47.521Z",
+   "score": null,
+   "findings": 0
+  },
+  {
+   "label": "hudcheck:caninecommonwealth:p1.1",
+   "stage": "hudCheck",
+   "faction": "caninecommonwealth",
+   "pass": 1,
+   "try": 1,
+   "phase": "Review",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T05:23:43.968Z",
+   "end": "2026-12-12T05:27:43.782Z",
+   "score": 10,
+   "pass_ok": true,
+   "findings": 0
   },
   {
    "label": "rulescheck:caninecommonwealth:p1.1",
@@ -4650,7 +4783,7 @@
    "list": [
     {
      "name": "factory/fan-rules-5",
-     "ahead": 3,
+     "ahead": 5,
      "date": "2026-12-12"
     },
     {
@@ -4708,7 +4841,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T05:20:42.000Z",
+    "lastRun": "2026-12-12T05:30:42.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4880,6 +5013,20 @@
     }
    ],
    "last24": [
+    {
+     "hash": "3e20338",
+     "time": "2026-12-12T06:27:42+01:00",
+     "subject": "factory: CLEAN hudCheck caninecommonwealth",
+     "agent": "factory",
+     "branch": "factory/fan-rules-5"
+    },
+    {
+     "hash": "a687105",
+     "time": "2026-12-12T06:23:33+01:00",
+     "subject": "caninecommonwealth HUD fix run 3: every HUD gate green (overflow 20/20, text-overlap, contrast, off tiles, tab rule), unused painted tab cut",
+     "agent": "lead",
+     "branch": "factory/fan-rules-5"
+    },
     {
      "hash": "9a5c561",
      "time": "2026-12-12T06:14:50+01:00",
@@ -5285,23 +5432,9 @@
      "subject": "Merge factory/fan-rules-3 (Collegium of Alfaromancy, approved)",
      "agent": "lead",
      "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "ddc0462",
-     "time": "2026-12-12T03:04:47+01:00",
-     "subject": "factory learner collegiumalfaromancy: AUTO CHIP + SEE-THROUGH checks, lessons merged",
-     "agent": "factory",
-     "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "187655d",
-     "time": "2026-12-12T02:58:06+01:00",
-     "subject": "factory: bristling judge p1.1 leg 1: every COVERED text closed (suit labels on cut pills, FAN on its chip, hint-plain parchment, right heade",
-     "agent": "factory",
-     "branch": "factory/fan-rules-1"
     }
    ],
-   "last24Count": 110
+   "last24Count": 112
   },
   "trust": {
    "tests": {
@@ -11092,10 +11225,10 @@
     "total": 80675828
    },
    "caninecommonwealth": {
-    "input": 3258,
-    "output": 909340,
-    "cacheCreate": 16644239,
-    "cacheRead": 155389620,
+    "input": 3362,
+    "output": 931509,
+    "cacheCreate": 17056316,
+    "cacheRead": 160200538,
     "stages": {
      "reader": {
       "input": 74,
@@ -11130,20 +11263,20 @@
       "total": 15445883
      },
      "hud": {
-      "input": 482,
-      "output": 127307,
-      "cacheCreate": 3367886,
-      "cacheRead": 27303359,
-      "fresh": 3495675,
-      "total": 30799034
+      "input": 502,
+      "output": 134209,
+      "cacheCreate": 3379618,
+      "cacheRead": 29129325,
+      "fresh": 3514329,
+      "total": 32643654
      },
      "hudcheck": {
-      "input": 92,
-      "output": 15077,
-      "cacheCreate": 1069511,
-      "cacheRead": 2080368,
-      "fresh": 1084680,
-      "total": 3165048
+      "input": 102,
+      "output": 17780,
+      "cacheCreate": 1134024,
+      "cacheRead": 2317002,
+      "fresh": 1151906,
+      "total": 3468908
      },
      "stepfix": {
       "input": 986,
@@ -11154,52 +11287,52 @@
       "total": 52225657
      },
      "wireframe": {
-      "input": 16,
-      "output": 2036,
-      "cacheCreate": 250656,
-      "cacheRead": 246111,
-      "fresh": 252708,
-      "total": 498819
+      "input": 20,
+      "output": 2322,
+      "cacheCreate": 294090,
+      "cacheRead": 310614,
+      "fresh": 296432,
+      "total": 607046
      },
      "quota": {
-      "input": 24,
-      "output": 924,
-      "cacheCreate": 303718,
-      "cacheRead": 409704,
-      "fresh": 304666,
-      "total": 714370
+      "input": 32,
+      "output": 1232,
+      "cacheCreate": 358318,
+      "cacheRead": 565990,
+      "fresh": 359582,
+      "total": 925572
      },
      "overlay": {
-      "input": 28,
-      "output": 6441,
-      "cacheCreate": 183384,
-      "cacheRead": 839838,
-      "fresh": 189853,
-      "total": 1029691
+      "input": 32,
+      "output": 6882,
+      "cacheCreate": 229652,
+      "cacheRead": 907179,
+      "fresh": 236566,
+      "total": 1143745
      },
      "plate": {
-      "input": 18,
-      "output": 2527,
-      "cacheCreate": 86732,
-      "cacheRead": 476156,
-      "fresh": 89277,
-      "total": 565433
+      "input": 22,
+      "output": 2936,
+      "cacheCreate": 131095,
+      "cacheRead": 541500,
+      "fresh": 134053,
+      "total": 675553
      },
      "cut": {
-      "input": 14,
-      "output": 2702,
-      "cacheCreate": 90352,
-      "cacheRead": 358239,
-      "fresh": 93068,
-      "total": 451307
+      "input": 18,
+      "output": 3096,
+      "cacheCreate": 135047,
+      "cacheRead": 424005,
+      "fresh": 138161,
+      "total": 562166
      },
      "skin": {
-      "input": 294,
-      "output": 100762,
-      "cacheCreate": 1244991,
-      "cacheRead": 14372664,
-      "fresh": 1346047,
-      "total": 15718711
+      "input": 344,
+      "output": 111488,
+      "cacheCreate": 1347463,
+      "cacheRead": 16701742,
+      "fresh": 1459295,
+      "total": 18161037
      },
      "judge": {
       "input": 100,
@@ -11299,17 +11432,17 @@
       "id": "wf_645659ed-aa5",
       "first": "2026-12-12",
       "last": "2026-12-12",
-      "agents": 5
+      "agents": 13
      }
     ],
-    "agents": 70,
+    "agents": 78,
     "first": "2026-11-24",
     "last": "2026-12-12",
     "pictures": 4,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 17556837,
-    "total": 172946457
+    "fresh": 17991187,
+    "total": 178191725
    },
    "order_of_the_scale": {
     "input": 2022,
