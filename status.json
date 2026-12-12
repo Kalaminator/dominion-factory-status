@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T04:40:01.657Z",
+ "generatedAt": "2026-12-12T04:50:43.012Z",
  "stages": [
   {
    "id": "reader",
@@ -206,97 +206,30 @@
   }
  ],
  "run": {
-  "id": "wf_51776594-92b",
-  "modified": "2026-12-12T04:29:01.717Z",
-  "running": 0,
-  "faction": "",
+  "id": "wf_645659ed-aa5",
+  "modified": "2026-12-12T04:48:16.247Z",
+  "running": 1,
+  "faction": "caninecommonwealth",
   "stageDone": [
    "setup",
    "reader",
    "theme",
-   "rulesCheck",
-   "hudCheck",
-   "stepfix",
-   "wireframe",
-   "quota",
-   "overlay",
-   "plate",
-   "cut",
-   "judge",
-   "coverage",
-   "art",
-   "artCheck",
-   "gates",
-   "code",
-   "ux",
-   "approve",
-   "confirm",
-   "learn",
-   "gate",
-   "rules",
-   "hud",
-   "skin"
+   "rules"
   ]
  },
- "now": null,
- "scores": [
-  {
-   "stage": "rulesCheck",
-   "label": "rulescheck:croakers:p1.1",
-   "pass": 1,
-   "try": 1,
-   "score": 9
-  },
-  {
-   "stage": "hudCheck",
-   "label": "hudcheck:croakers:p1.1",
-   "pass": 1,
-   "try": 1,
-   "score": 0
-  },
-  {
-   "stage": "hudCheck",
-   "label": "hudcheck:croakers:p1.2",
-   "pass": 1,
-   "try": 2,
-   "score": 10
-  },
-  {
-   "stage": "judge",
-   "label": "judge:croakers:p1.1",
-   "pass": 1,
-   "try": 1,
-   "score": 7
-  },
-  {
-   "stage": "judge",
-   "label": "judge:croakers:p1.2",
-   "pass": 1,
-   "try": 2,
-   "score": 7.1
-  },
-  {
-   "stage": "artCheck",
-   "label": "artcheck:croakers:p1.1",
-   "pass": 1,
-   "try": 1,
-   "score": 8
-  },
-  {
-   "stage": "code",
-   "label": "code:croakers:p1",
-   "pass": null,
-   "try": null,
-   "score": 8
-  },
-  {
-   "stage": "ux",
-   "label": "ux:croakers:p1",
-   "pass": null,
-   "try": null,
-   "score": 7
-  }
- ],
+ "now": {
+  "label": "rulescheck:caninecommonwealth:p1.1",
+  "stage": "rulesCheck",
+  "faction": "caninecommonwealth",
+  "pass": 1,
+  "try": 1,
+  "phase": "Review",
+  "model": "opus",
+  "running": true,
+  "start": "2026-12-12T04:48:16.245Z",
+  "end": null
+ },
+ "scores": [],
  "factions": [
   {
    "key": "lupine_pact",
@@ -414,9 +347,9 @@
   },
   {
    "key": "caninecommonwealth",
-   "state": "DONE-OPEN",
    "passes": 1,
-   "commit": "2f54c4d"
+   "commit": "2f54c4d",
+   "state": "RUNNING"
   },
   {
    "key": "caninerepublic",
@@ -865,13 +798,20 @@
  ],
  "counts": {
   "DONE": 88,
-  "DONE-OPEN": 2,
+  "RUNNING": 1,
   "PARKED": 1,
-  "TODO": 3
+  "TODO": 3,
+  "DONE-OPEN": 1
  },
  "total": 94,
- "doneCount": 90,
+ "doneCount": 89,
  "recentRuns": [
+  {
+   "id": "wf_645659ed-aa5",
+   "modified": "2026-12-12T04:48:16.247Z",
+   "running": 1,
+   "agents": 5
+  },
   {
    "id": "wf_51776594-92b",
    "modified": "2026-12-12T04:29:01.717Z",
@@ -937,416 +877,63 @@
    "modified": "2026-12-08T12:51:22.340Z",
    "running": 0,
    "agents": 44
-  },
-  {
-   "id": "wf_42381782-b00",
-   "modified": "2026-12-08T11:30:55.544Z",
-   "running": 0,
-   "agents": 33
   }
  ],
- "factories": [],
+ "factories": [
+  {
+   "id": "wf_645659ed-aa5",
+   "batch": "fan-rules-5",
+   "faction": "caninecommonwealth",
+   "modified": "2026-12-12T04:48:16.247Z",
+   "now": {
+    "label": "rulescheck:caninecommonwealth:p1.1",
+    "stage": "rulesCheck",
+    "faction": "caninecommonwealth",
+    "pass": 1,
+    "try": 1,
+    "phase": "Review",
+    "model": "opus",
+    "running": true,
+    "start": "2026-12-12T04:48:16.245Z",
+    "end": null
+   },
+   "stageDone": [
+    "setup",
+    "reader",
+    "theme",
+    "rules"
+   ]
+  }
+ ],
  "agents": [
   {
-   "label": "skin:croakers:p1.2",
-   "stage": "skin",
-   "faction": "croakers",
-   "pass": 1,
-   "try": 2,
-   "phase": "Build",
-   "model": "opus",
-   "running": false,
-   "end": "2026-12-12T03:56:44.426Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "skin:croakers:p1.1",
-   "stage": "skin",
-   "faction": "croakers",
-   "pass": 1,
-   "try": 1,
-   "phase": "Build",
-   "model": "opus",
-   "running": false,
-   "end": "2026-12-12T03:37:42.525Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "hud:croakers:p1.1",
-   "stage": "hud",
-   "faction": "croakers",
-   "pass": 1,
-   "try": 1,
-   "phase": "Build",
-   "model": "opus",
-   "running": false,
-   "end": "2026-12-12T02:34:59.256Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "rules:croakers:p1.1",
-   "stage": "rules",
-   "faction": "croakers",
-   "pass": 1,
-   "try": 1,
-   "phase": "Build",
-   "model": "opus",
-   "running": false,
-   "end": "2026-12-12T02:12:03.984Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "gate:fan-rules-5",
-   "stage": "gate",
-   "faction": "",
-   "pass": null,
-   "try": null,
-   "phase": "Human",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T04:28:50.796Z",
-   "end": "2026-12-12T04:29:01.711Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "learn:croakers",
-   "stage": "learn",
-   "faction": "",
-   "pass": null,
-   "try": null,
-   "phase": "Approve",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T04:23:28.851Z",
-   "end": "2026-12-12T04:28:50.790Z"
-  },
-  {
-   "label": "confirm:croakers:p1",
-   "stage": "confirm",
-   "faction": "croakers",
-   "pass": null,
-   "try": null,
-   "phase": "Approve",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T04:22:08.866Z",
-   "end": "2026-12-12T04:23:28.843Z",
-   "score": null,
-   "approve": true,
-   "findings": 6
-  },
-  {
-   "label": "approve:croakers:p1",
-   "stage": "approve",
-   "faction": "croakers",
-   "pass": null,
-   "try": null,
-   "phase": "Approve",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T04:21:38.694Z",
-   "end": "2026-12-12T04:22:08.858Z",
-   "score": null,
-   "approve": true,
-   "findings": 9
-  },
-  {
-   "label": "ux:croakers:p1",
-   "stage": "ux",
-   "faction": "croakers",
-   "pass": null,
-   "try": null,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T04:19:35.780Z",
-   "end": "2026-12-12T04:21:38.681Z",
-   "score": 7,
-   "pass_ok": false,
-   "findings": 6
-  },
-  {
-   "label": "code:croakers:p1",
-   "stage": "code",
-   "faction": "croakers",
-   "pass": null,
-   "try": null,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T04:19:35.779Z",
-   "end": "2026-12-12T04:20:00.484Z",
-   "score": 8,
-   "pass_ok": true,
-   "findings": 2
-  },
-  {
-   "label": "gates:croakers:p1",
-   "stage": "gates",
-   "faction": "croakers",
-   "pass": null,
-   "try": null,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T04:16:32.455Z",
-   "end": "2026-12-12T04:19:35.768Z",
-   "score": null,
-   "pass_ok": true,
-   "findings": 0
-  },
-  {
-   "label": "artcheck:croakers:p1.1",
-   "stage": "artCheck",
-   "faction": "croakers",
-   "pass": 1,
-   "try": 1,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T04:15:29.366Z",
-   "end": "2026-12-12T04:16:32.443Z",
-   "score": 8,
-   "pass_ok": true,
-   "findings": 2
-  },
-  {
-   "label": "quota:croakers:art-p1",
-   "stage": "quota",
-   "faction": "croakers",
-   "pass": null,
-   "try": null,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T04:15:20.953Z",
-   "end": "2026-12-12T04:15:29.357Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "art:croakers",
-   "stage": "art",
-   "faction": "",
-   "pass": null,
-   "try": null,
-   "phase": "Art",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T04:15:16.296Z",
-   "end": "2026-12-12T04:15:20.946Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "coverage:croakers:p1",
-   "stage": "coverage",
-   "faction": "croakers",
-   "pass": null,
-   "try": null,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T04:14:59.245Z",
-   "end": "2026-12-12T04:15:16.285Z",
-   "score": null,
-   "pass_ok": true,
-   "findings": 0
-  },
-  {
-   "label": "judge:croakers:p1.2",
-   "stage": "judge",
-   "faction": "croakers",
-   "pass": 1,
-   "try": 2,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T04:11:41.775Z",
-   "end": "2026-12-12T04:14:59.230Z",
-   "score": 7.1,
-   "pass_ok": true,
-   "findings": 10
-  },
-  {
-   "label": "stepfix:croakers:p1.1",
-   "stage": "stepfix",
-   "faction": "croakers",
-   "pass": 1,
-   "try": 2,
-   "phase": "Build",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T04:00:05.557Z",
-   "end": "2026-12-12T04:11:41.757Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "judge:croakers:p1.1",
-   "stage": "judge",
-   "faction": "croakers",
-   "pass": 1,
-   "try": 1,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T03:56:44.435Z",
-   "end": "2026-12-12T04:00:05.547Z",
-   "score": 7,
-   "pass_ok": false,
-   "findings": 23
-  },
-  {
-   "label": "cut:croakers",
-   "stage": "cut",
-   "faction": "",
-   "pass": null,
-   "try": null,
-   "phase": "Art",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T03:17:57.545Z",
-   "end": "2026-12-12T03:19:41.383Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "plate:croakers",
-   "stage": "plate",
-   "faction": "",
-   "pass": null,
-   "try": null,
-   "phase": "Art",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T03:16:07.001Z",
-   "end": "2026-12-12T03:17:57.540Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "quota:croakers:plate",
-   "stage": "quota",
-   "faction": "croakers",
-   "pass": null,
-   "try": null,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T03:15:58.854Z",
-   "end": "2026-12-12T03:16:06.991Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "overlay:croakers",
-   "stage": "overlay",
-   "faction": "",
-   "pass": null,
-   "try": null,
-   "phase": "Concept",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T03:01:06.512Z",
-   "end": "2026-12-12T03:15:58.839Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "quota:croakers:overlay",
-   "stage": "quota",
-   "faction": "croakers",
-   "pass": null,
-   "try": null,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T03:00:57.753Z",
-   "end": "2026-12-12T03:01:06.505Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "wireframe:croakers",
-   "stage": "wireframe",
-   "faction": "",
-   "pass": null,
-   "try": null,
-   "phase": "Screenshot",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T03:00:54.283Z",
-   "end": "2026-12-12T03:00:57.746Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "hudcheck:croakers:p1.2",
-   "stage": "hudCheck",
-   "faction": "croakers",
-   "pass": 1,
-   "try": 2,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T02:56:58.129Z",
-   "end": "2026-12-12T03:00:54.275Z",
-   "score": 10,
-   "pass_ok": true,
-   "findings": 0
-  },
-  {
-   "label": "stepfix:croakers:p1.1",
-   "stage": "stepfix",
-   "faction": "croakers",
-   "pass": 1,
-   "try": 1,
-   "phase": "Build",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T02:39:02.855Z",
-   "end": "2026-12-12T02:56:58.118Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "hudcheck:croakers:p1.1",
-   "stage": "hudCheck",
-   "faction": "croakers",
-   "pass": 1,
-   "try": 1,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T02:34:59.267Z",
-   "end": "2026-12-12T02:39:02.834Z",
-   "score": 0,
-   "pass_ok": false,
-   "findings": 10
-  },
-  {
-   "label": "rulescheck:croakers:p1.1",
+   "label": "rulescheck:caninecommonwealth:p1.1",
    "stage": "rulesCheck",
-   "faction": "croakers",
+   "faction": "caninecommonwealth",
    "pass": 1,
    "try": 1,
    "phase": "Review",
    "model": "opus",
-   "running": false,
-   "start": "2026-12-12T02:12:03.997Z",
-   "end": "2026-12-12T02:14:26.510Z",
-   "score": 9,
-   "pass_ok": true,
-   "findings": 1
+   "running": true,
+   "start": "2026-12-12T04:48:16.245Z",
+   "end": null
   },
   {
-   "label": "theme:croakers",
+   "label": "rules:caninecommonwealth:p1.1",
+   "stage": "rules",
+   "faction": "caninecommonwealth",
+   "pass": 1,
+   "try": 1,
+   "phase": "Build",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T04:44:35.748Z",
+   "end": "2026-12-12T04:48:16.232Z",
+   "score": null,
+   "findings": 0
+  },
+  {
+   "label": "theme:caninecommonwealth",
    "stage": "theme",
    "faction": "",
    "pass": null,
@@ -1354,13 +941,13 @@
    "phase": "Concept",
    "model": "opus",
    "running": false,
-   "start": "2026-12-12T02:05:53.298Z",
-   "end": "2026-12-12T02:05:57.292Z",
+   "start": "2026-12-12T04:44:31.108Z",
+   "end": "2026-12-12T04:44:35.736Z",
    "score": null,
    "findings": 0
   },
   {
-   "label": "reader:croakers",
+   "label": "reader:caninecommonwealth",
    "stage": "reader",
    "faction": "",
    "pass": null,
@@ -1368,10 +955,22 @@
    "phase": "Read",
    "model": "opus",
    "running": false,
-   "start": "2026-12-12T02:05:48.892Z",
-   "end": "2026-12-12T02:05:53.277Z",
+   "start": "2026-12-12T04:44:25.663Z",
+   "end": "2026-12-12T04:44:31.096Z",
    "score": null,
    "findings": 0
+  },
+  {
+   "label": "setup:fan-rules-5",
+   "stage": "setup",
+   "faction": "",
+   "pass": null,
+   "try": null,
+   "phase": "Setup",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T04:44:21.442Z",
+   "end": "2026-12-12T04:44:25.658Z"
   }
  ],
  "elements": [
@@ -2971,6 +2570,23 @@
    "shotAt": "2026-12-12T04:23:20.964Z"
   },
   {
+   "key": "caninecommonwealth",
+   "name": "Caninecommonwealth",
+   "group": "Factions",
+   "what": "Fan faction.",
+   "state": "running",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
+   "img": "img/factions/caninecommonwealth.webp",
+   "thumb": "img/factions/caninecommonwealth-thumb.webp",
+   "shotAt": "2026-11-25T16:39:42.786Z"
+  },
+  {
    "key": "woodland",
    "name": "Woodland",
    "group": "Factions",
@@ -3139,23 +2755,6 @@
    "img": "img/factions/twilight.webp",
    "thumb": "img/factions/twilight-thumb.webp",
    "shotAt": "2026-11-18T20:59:41.328Z"
-  },
-  {
-   "key": "caninecommonwealth",
-   "name": "Caninecommonwealth",
-   "group": "Factions",
-   "what": "Fan faction.",
-   "state": "built",
-   "feedback": {
-    "open": 0,
-    "fixed": 0,
-    "queued": 0,
-    "needsLead": 0,
-    "issues": []
-   },
-   "img": "img/factions/caninecommonwealth.webp",
-   "thumb": "img/factions/caninecommonwealth-thumb.webp",
-   "shotAt": "2026-11-25T16:39:42.786Z"
   },
   {
    "key": "wyrm",
@@ -5023,13 +4622,13 @@
   "release": {
    "live": "dominion-v285",
    "main": "dominion-v286",
-   "commitsSinceLive": 81
+   "commitsSinceLive": 107
   },
   "branches": {
    "list": [
     {
      "name": "factory/fan-rules-5",
-     "ahead": 23,
+     "ahead": 1,
      "date": "2026-12-12"
     },
     {
@@ -5087,7 +4686,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T04:40:01.000Z",
+    "lastRun": "2026-12-12T04:50:42.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5203,10 +4802,25 @@
     },
     {
      "date": "2026-12-12",
-     "commits": 79
+     "commits": 105
     }
    ],
    "latest": [
+    {
+     "hash": "9ded4c2",
+     "date": "2026-12-12",
+     "subject": "Arachnid Battle / Chameleander Quell: a cancelled clearing pick owes nothing"
+    },
+    {
+     "hash": "8110689",
+     "date": "2026-12-12",
+     "subject": "factory token log: fan-rules-5 croakers"
+    },
+    {
+     "hash": "5d75055",
+     "date": "2026-12-12",
+     "subject": "Merge factory/fan-rules-5 (Croakers Coven, approved)"
+    },
     {
      "hash": "4d9e019",
      "date": "2026-12-12",
@@ -5218,47 +4832,60 @@
      "subject": "Merge factory/fan-rules-1 (Arachnid Circle, approved)"
     },
     {
+     "hash": "6f8bf23",
+     "date": "2026-12-12",
+     "subject": "factory learner croakers: highlight-skips check, croakers Evening ring fixed, lessons merged"
+    },
+    {
      "hash": "9798f11",
      "date": "2026-12-12",
      "subject": "factory learner arachnid: TRACKSTATE check (cell state without its .is- rule), locked Mutations dimmed, bound judge FAILs skip the empty fix"
     },
     {
+     "hash": "7c563c3",
+     "date": "2026-12-12",
+     "subject": "factory: final approver confirms croakers (fan-rules-5 pass 1)"
+    },
+    {
+     "hash": "d83486c",
+     "date": "2026-12-12",
+     "subject": "factory: approve croakers (fan-rules-5 pass 1)"
+    },
+    {
      "hash": "027129e",
      "date": "2026-12-12",
      "subject": "factory: final approver confirms arachnid (fan-rules-1 pass 1)"
-    },
-    {
-     "hash": "bb476eb",
-     "date": "2026-12-12",
-     "subject": "factory: approve arachnid (fan-rules-1 pass 1)"
-    },
-    {
-     "hash": "b0e8af0",
-     "date": "2026-12-12",
-     "subject": "factory: CLEAN code arachnid"
-    },
-    {
-     "hash": "8cb52a1",
-     "date": "2026-12-12",
-     "subject": "factory: judge arachnid p1.2"
-    },
-    {
-     "hash": "958ba34",
-     "date": "2026-12-12",
-     "subject": "factory step fix judge p1.1 arachnid (fan-rules-1): no change, all button FAILs rule-bound; handoff"
-    },
-    {
-     "hash": "de703d6",
-     "date": "2026-12-12",
-     "subject": "factory: judge arachnid p1.1"
-    },
-    {
-     "hash": "60e9003",
-     "date": "2026-12-12",
-     "subject": "factory log: arachnid skin fix run"
     }
    ],
    "last24": [
+    {
+     "hash": "9ded4c2",
+     "time": "2026-12-12T05:48:50+01:00",
+     "subject": "Arachnid Battle / Chameleander Quell: a cancelled clearing pick owes nothing",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "031dbc1",
+     "time": "2026-12-12T05:48:07+01:00",
+     "subject": "caninecommonwealth rules fix run: Budget and Build card paid on confirm, per-warrior Secure Funding Department, Coup marked at the end, shor",
+     "agent": "lead",
+     "branch": "factory/fan-rules-5"
+    },
+    {
+     "hash": "8110689",
+     "time": "2026-12-12T05:43:53+01:00",
+     "subject": "factory token log: fan-rules-5 croakers",
+     "agent": "factory",
+     "branch": "factory/fan-rules-5"
+    },
+    {
+     "hash": "5d75055",
+     "time": "2026-12-12T05:43:45+01:00",
+     "subject": "Merge factory/fan-rules-5 (Croakers Coven, approved)",
+     "agent": "lead",
+     "branch": "factory/fan-rules-5"
+    },
     {
      "hash": "4d9e019",
      "time": "2026-12-12T05:34:25+01:00",
@@ -5650,37 +5277,9 @@
      "subject": "factory: collegiumalfaromancy approved (fan-rules-3 pass 1)",
      "agent": "factory",
      "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "8020ac0",
-     "time": "2026-12-12T02:54:33+01:00",
-     "subject": "factory: CLEAN ux collegiumalfaromancy",
-     "agent": "factory",
-     "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "90dd52b",
-     "time": "2026-12-12T02:52:06+01:00",
-     "subject": "factory: CLEAN code collegiumalfaromancy",
-     "agent": "factory",
-     "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "be86e4a",
-     "time": "2026-12-12T02:48:43+01:00",
-     "subject": "factory: CLEAN artCheck collegiumalfaromancy",
-     "agent": "factory",
-     "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "20c8d5e",
-     "time": "2026-12-12T02:48:08+01:00",
-     "subject": "collegiumalfaromancy art fix: fill see-through holes in sentinel and defamer",
-     "agent": "lead",
-     "branch": "factory/fan-rules-1"
     }
    ],
-   "last24Count": 104
+   "last24Count": 108
   },
   "trust": {
    "tests": {
@@ -6801,6 +6400,23 @@
  },
  "feedbackAvailable": true,
  "questions": [
+  {
+   "number": 313,
+   "state": "open",
+   "title": "[croakers] CC.2.3 Summon: \"move it to the matching clearing with the most pieces\" has no tie rule.",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    },
+    {
+     "name": "q:raw"
+    }
+   ],
+   "body": "CC.2.3 Summon: \"move it to the matching clearing with the most pieces\" has no tie rule. Built as read, please confirm: on a tie the Mudman stays if its own clearing is among the tied ones, else it goes to the tied clearing with the lowest number (no one chooses).\n\nLedger rows: public/factions/croakers_coven.js mudmanRoll\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 97da1dee050c"
+  },
   {
    "number": 312,
    "state": "open",
@@ -10431,18 +10047,18 @@
  "tokens": {
   "factions": {
    "other": {
-    "input": 2270,
-    "output": 592508,
-    "cacheCreate": 20550417,
-    "cacheRead": 59423352,
+    "input": 2274,
+    "output": 592894,
+    "cacheCreate": 20605847,
+    "cacheRead": 59474813,
     "stages": {
      "setup": {
-      "input": 680,
-      "output": 59882,
-      "cacheCreate": 8912827,
-      "cacheRead": 11031072,
-      "fresh": 8973389,
-      "total": 20004461
+      "input": 684,
+      "output": 60268,
+      "cacheCreate": 8968257,
+      "cacheRead": 11082533,
+      "fresh": 9029209,
+      "total": 20111742
      },
      "gate": {
       "input": 942,
@@ -11435,58 +11051,64 @@
       "agents": 2
      },
      {
+      "id": "wf_645659ed-aa5",
+      "first": "2026-12-12",
+      "last": "2026-12-12",
+      "agents": 1
+     },
+     {
       "id": "wf_9180b3e5-ed3",
       "first": "2026-12-12",
       "last": "2026-12-12",
       "agents": 2
      }
     ],
-    "agents": 360,
+    "agents": 361,
     "first": "2026-11-11",
     "last": "2026-12-12",
     "pictures": 0,
     "failedPictures": 0,
     "isFaction": false,
-    "fresh": 21145195,
-    "total": 80568547
+    "fresh": 21201015,
+    "total": 80675828
    },
    "caninecommonwealth": {
-    "input": 2984,
-    "output": 826462,
-    "cacheCreate": 16040128,
-    "cacheRead": 140245849,
+    "input": 3108,
+    "output": 863047,
+    "cacheCreate": 16374285,
+    "cacheRead": 145934552,
     "stages": {
      "reader": {
-      "input": 70,
-      "output": 31200,
-      "cacheCreate": 147971,
-      "cacheRead": 3039963,
-      "fresh": 179241,
-      "total": 3219204
+      "input": 74,
+      "output": 31701,
+      "cacheCreate": 205031,
+      "cacheRead": 3092688,
+      "fresh": 236806,
+      "total": 3329494
      },
      "theme": {
-      "input": 14,
-      "output": 1990,
-      "cacheCreate": 106801,
-      "cacheRead": 324819,
-      "fresh": 108805,
-      "total": 433624
+      "input": 18,
+      "output": 2413,
+      "cacheCreate": 151371,
+      "cacheRead": 389158,
+      "fresh": 153802,
+      "total": 542960
      },
      "rules": {
-      "input": 276,
-      "output": 96677,
-      "cacheCreate": 395627,
-      "cacheRead": 18668831,
-      "fresh": 492580,
-      "total": 19161411
+      "input": 328,
+      "output": 116809,
+      "cacheCreate": 503031,
+      "cacheRead": 21158997,
+      "fresh": 620168,
+      "total": 21779165
      },
      "rulescheck": {
-      "input": 228,
-      "output": 62657,
-      "cacheCreate": 416398,
-      "cacheRead": 11233194,
-      "fresh": 479283,
-      "total": 11712477
+      "input": 292,
+      "output": 78186,
+      "cacheCreate": 541521,
+      "cacheRead": 14314667,
+      "fresh": 619999,
+      "total": 14934666
      },
      "hud": {
       "input": 340,
@@ -11653,16 +11275,22 @@
       "first": "2026-11-25",
       "last": "2026-11-25",
       "agents": 30
+     },
+     {
+      "id": "wf_645659ed-aa5",
+      "first": "2026-12-12",
+      "last": "2026-12-12",
+      "agents": 4
      }
     ],
-    "agents": 65,
+    "agents": 69,
     "first": "2026-11-24",
-    "last": "2026-11-25",
+    "last": "2026-12-12",
     "pictures": 4,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 16869574,
-    "total": 157115423
+    "fresh": 17240440,
+    "total": 163174992
    },
    "order_of_the_scale": {
     "input": 2022,
