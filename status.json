@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T12:00:43.025Z",
+ "generatedAt": "2026-12-12T12:10:19.721Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -214,7 +214,7 @@
  ],
  "run": {
   "id": "wf_c7d32f05-923",
-  "modified": "2026-12-12T11:44:47.430Z",
+  "modified": "2026-12-12T12:05:31.168Z",
   "running": 1,
   "faction": "corvid",
   "stageDone": [
@@ -227,12 +227,13 @@
    "plate",
    "cut",
    "judge",
+   "stepfix",
    "hud",
    "skin"
   ]
  },
  "now": {
-  "label": "stepfix:corvid:p1.1",
+  "label": "stepfix:corvid:p1.2",
   "stage": "stepfix",
   "faction": "corvid",
   "pass": 1,
@@ -240,7 +241,7 @@
   "phase": "Build",
   "model": "opus",
   "running": true,
-  "start": "2026-12-12T11:44:47.426Z",
+  "start": "2026-12-12T12:05:31.165Z",
   "end": null
  },
  "scores": [
@@ -863,15 +864,15 @@
  "recentRuns": [
   {
    "id": "wf_c7d32f05-923",
-   "modified": "2026-12-12T11:44:47.430Z",
+   "modified": "2026-12-12T12:05:31.168Z",
    "running": 1,
-   "agents": 14
+   "agents": 15
   },
   {
    "id": "wf_e2242c71-446",
-   "modified": "2026-12-12T11:41:12.557Z",
+   "modified": "2026-12-12T12:03:36.662Z",
    "running": 1,
-   "agents": 14
+   "agents": 15
   },
   {
    "id": "wf_645659ed-aa5",
@@ -939,9 +940,9 @@
    "id": "wf_c7d32f05-923",
    "batch": "official-2",
    "faction": "corvid",
-   "modified": "2026-12-12T11:44:47.430Z",
+   "modified": "2026-12-12T12:05:31.168Z",
    "now": {
-    "label": "stepfix:corvid:p1.1",
+    "label": "stepfix:corvid:p1.2",
     "stage": "stepfix",
     "faction": "corvid",
     "pass": 1,
@@ -949,7 +950,7 @@
     "phase": "Build",
     "model": "opus",
     "running": true,
-    "start": "2026-12-12T11:44:47.426Z",
+    "start": "2026-12-12T12:05:31.165Z",
     "end": null
    },
    "stageDone": [
@@ -962,6 +963,7 @@
     "plate",
     "cut",
     "judge",
+    "stepfix",
     "hud",
     "skin"
    ]
@@ -970,13 +972,13 @@
    "id": "wf_e2242c71-446",
    "batch": "official-1",
    "faction": "duchy",
-   "modified": "2026-12-12T11:41:12.557Z",
+   "modified": "2026-12-12T12:03:36.662Z",
    "now": {
-    "label": "skin:duchy:p1.1",
+    "label": "skin:duchy:p1.2",
     "stage": "skin",
     "faction": "duchy",
     "pass": 1,
-    "try": 1,
+    "try": 2,
     "phase": "Build",
     "model": "opus",
     "running": true,
@@ -992,11 +994,23 @@
     "overlay",
     "plate",
     "cut",
-    "hud"
+    "hud",
+    "skin"
    ]
   }
  ],
  "agents": [
+  {
+   "label": "skin:duchy:p1.2",
+   "stage": "skin",
+   "faction": "duchy",
+   "pass": 1,
+   "try": 2,
+   "phase": "Build",
+   "model": "opus",
+   "running": true,
+   "end": null
+  },
   {
    "label": "skin:duchy:p1.1",
    "stage": "skin",
@@ -1005,8 +1019,10 @@
    "try": 1,
    "phase": "Build",
    "model": "opus",
-   "running": true,
-   "end": null
+   "running": false,
+   "end": "2026-12-12T12:03:36.651Z",
+   "score": null,
+   "findings": 0
   },
   {
    "label": "hud:duchy:p1.2",
@@ -1074,7 +1090,7 @@
    "findings": 0
   },
   {
-   "label": "stepfix:corvid:p1.1",
+   "label": "stepfix:corvid:p1.2",
    "stage": "stepfix",
    "faction": "corvid",
    "pass": 1,
@@ -1082,8 +1098,22 @@
    "phase": "Build",
    "model": "opus",
    "running": true,
-   "start": "2026-12-12T11:44:47.426Z",
+   "start": "2026-12-12T12:05:31.165Z",
    "end": null
+  },
+  {
+   "label": "stepfix:corvid:p1.1",
+   "stage": "stepfix",
+   "faction": "corvid",
+   "pass": 1,
+   "try": 1,
+   "phase": "Build",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T11:44:47.426Z",
+   "end": "2026-12-12T12:05:31.151Z",
+   "score": null,
+   "findings": 0
   },
   {
    "label": "judge:corvid:p1.1",
@@ -5035,12 +5065,12 @@
    "list": [
     {
      "name": "factory/official-1",
-     "ahead": 11,
+     "ahead": 13,
      "date": "2026-12-12"
     },
     {
      "name": "factory/official-2",
-     "ahead": 18,
+     "ahead": 19,
      "date": "2026-12-12"
     },
     {
@@ -5093,7 +5123,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T12:00:42.000Z",
+    "lastRun": "2026-12-12T12:10:19.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5104,9 +5134,9 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T11:35:42.000Z",
-    "nextRun": "2026-12-12T12:05:00.000Z",
-    "lastNote": "2026-12-12T12:36:49+01:00 end: exit 0"
+    "lastRun": "2026-12-12T12:05:04.000Z",
+    "nextRun": "2026-12-12T12:35:00.000Z",
+    "lastNote": null
    },
    {
     "key": "patrol",
@@ -5265,6 +5295,27 @@
     }
    ],
    "last24": [
+    {
+     "hash": "884bf67",
+     "time": "2026-12-12T13:07:14+01:00",
+     "subject": "duchy skin leg 2: Offline pill + stat plank cut from concept.png, stat rows / crafted / row tags / ability names on their paint",
+     "agent": "lead",
+     "branch": "factory/official-1"
+    },
+    {
+     "hash": "568bdd1",
+     "time": "2026-12-12T13:05:22+01:00",
+     "subject": "corvid skin: judge p1.1 step fix: divider split at 256 (stats/plots plates re-cut), stat rows on painted rows, End painted plate + hue accen",
+     "agent": "lead",
+     "branch": "factory/official-2"
+    },
+    {
+     "hash": "255a362",
+     "time": "2026-12-12T13:03:25+01:00",
+     "subject": "duchy skin pass 1 leg 1: plain Burrow plate, frame-only right column below full size, Undo rim, title ink by size, abilities fold, handoff (",
+     "agent": "lead",
+     "branch": "factory/official-1"
+    },
     {
      "hash": "d7ad8aa",
      "time": "2026-12-12T12:44:38+01:00",
@@ -5663,30 +5714,9 @@
      "subject": "factory: judge p1.1 caninecommonwealth",
      "agent": "factory",
      "branch": "factory/fan-rules-3"
-    },
-    {
-     "hash": "d7c8d40",
-     "time": "2026-12-12T07:02:10+01:00",
-     "subject": "caninecommonwealth skin fix run 3 leg 2: crafted words inside the frame (overflow 20/20), handoff",
-     "agent": "lead",
-     "branch": "factory/fan-rules-3"
-    },
-    {
-     "hash": "bdb4410",
-     "time": "2026-12-12T06:58:00+01:00",
-     "subject": "caninecommonwealth skin fix run 3 leg 2: overflow fixes (crafted box 14 px frame, six rows close), ghost rows full width, phase words 16 px,",
-     "agent": "lead",
-     "branch": "factory/fan-rules-3"
-    },
-    {
-     "hash": "3117222",
-     "time": "2026-12-12T06:54:08+01:00",
-     "subject": "caninecommonwealth skin fix run 3 leg 2: concept faces (hint paws, buckle pill, bone tiles, crafted box, painted top-button icons) with word",
-     "agent": "lead",
-     "branch": "factory/fan-rules-3"
     }
    ],
-   "last24Count": 175
+   "last24Count": 178
   },
   "trust": {
    "tests": {
@@ -10607,10 +10637,10 @@
  "tokens": {
   "factions": {
    "other": {
-    "input": 3656,
-    "output": 1045038,
-    "cacheCreate": 24484868,
-    "cacheRead": 130426511,
+    "input": 3814,
+    "output": 1097233,
+    "cacheCreate": 25023560,
+    "cacheRead": 138348350,
     "stages": {
      "setup": {
       "input": 692,
@@ -10725,12 +10755,12 @@
       "total": 4150289
      },
      "skin": {
-      "input": 302,
-      "output": 131388,
-      "cacheCreate": 755136,
-      "cacheRead": 17891466,
-      "fresh": 886826,
-      "total": 18778292
+      "input": 404,
+      "output": 163802,
+      "cacheCreate": 1067404,
+      "cacheRead": 23485499,
+      "fresh": 1231610,
+      "total": 24717109
      },
      "judge": {
       "input": 12,
@@ -10741,12 +10771,12 @@
       "total": 375345
      },
      "stepfix": {
-      "input": 174,
-      "output": 58953,
-      "cacheCreate": 386923,
-      "cacheRead": 7746559,
-      "fresh": 446050,
-      "total": 8192609
+      "input": 230,
+      "output": 78734,
+      "cacheCreate": 613347,
+      "cacheRead": 10074365,
+      "fresh": 692311,
+      "total": 10766676
      }
     },
     "runs": [
@@ -11714,23 +11744,23 @@
       "id": "wf_c7d32f05-923",
       "first": "2026-12-12",
       "last": "2026-12-12",
-      "agents": 14
+      "agents": 15
      },
      {
       "id": "wf_e2242c71-446",
       "first": "2026-12-12",
       "last": "2026-12-12",
-      "agents": 14
+      "agents": 15
      }
     ],
-    "agents": 390,
+    "agents": 392,
     "first": "2026-11-11",
     "last": "2026-12-12",
     "pictures": 0,
     "failedPictures": 0,
     "isFaction": false,
-    "fresh": 25533562,
-    "total": 155960073
+    "fresh": 26124607,
+    "total": 164472957
    },
    "caninecommonwealth": {
     "input": 4158,
