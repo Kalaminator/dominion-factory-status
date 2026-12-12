@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T06:20:04.236Z",
+ "generatedAt": "2026-12-12T06:30:12.315Z",
  "stages": [
   {
    "id": "reader",
@@ -207,7 +207,7 @@
  ],
  "run": {
   "id": "wf_645659ed-aa5",
-  "modified": "2026-12-12T06:05:40.172Z",
+  "modified": "2026-12-12T06:20:33.370Z",
   "running": 1,
   "faction": "caninecommonwealth",
   "stageDone": [
@@ -223,12 +223,13 @@
    "plate",
    "cut",
    "judge",
+   "stepfix",
    "hud",
    "skin"
   ]
  },
  "now": {
-  "label": "stepfix:caninecommonwealth:p1.1",
+  "label": "stepfix:caninecommonwealth:p1.2",
   "stage": "stepfix",
   "faction": "caninecommonwealth",
   "pass": 1,
@@ -236,7 +237,7 @@
   "phase": "Build",
   "model": "opus",
   "running": true,
-  "start": "2026-12-12T06:05:40.169Z",
+  "start": "2026-12-12T06:20:33.367Z",
   "end": null
  },
  "scores": [
@@ -840,9 +841,9 @@
  "recentRuns": [
   {
    "id": "wf_645659ed-aa5",
-   "modified": "2026-12-12T06:05:40.172Z",
+   "modified": "2026-12-12T06:20:33.370Z",
    "running": 1,
-   "agents": 17
+   "agents": 18
   },
   {
    "id": "wf_51776594-92b",
@@ -916,9 +917,9 @@
    "id": "wf_645659ed-aa5",
    "batch": "fan-rules-5",
    "faction": "caninecommonwealth",
-   "modified": "2026-12-12T06:05:40.172Z",
+   "modified": "2026-12-12T06:20:33.370Z",
    "now": {
-    "label": "stepfix:caninecommonwealth:p1.1",
+    "label": "stepfix:caninecommonwealth:p1.2",
     "stage": "stepfix",
     "faction": "caninecommonwealth",
     "pass": 1,
@@ -926,7 +927,7 @@
     "phase": "Build",
     "model": "opus",
     "running": true,
-    "start": "2026-12-12T06:05:40.169Z",
+    "start": "2026-12-12T06:20:33.367Z",
     "end": null
    },
    "stageDone": [
@@ -942,6 +943,7 @@
     "plate",
     "cut",
     "judge",
+    "stepfix",
     "hud",
     "skin"
    ]
@@ -988,7 +990,7 @@
    "findings": 0
   },
   {
-   "label": "stepfix:caninecommonwealth:p1.1",
+   "label": "stepfix:caninecommonwealth:p1.2",
    "stage": "stepfix",
    "faction": "caninecommonwealth",
    "pass": 1,
@@ -996,8 +998,22 @@
    "phase": "Build",
    "model": "opus",
    "running": true,
-   "start": "2026-12-12T06:05:40.169Z",
+   "start": "2026-12-12T06:20:33.367Z",
    "end": null
+  },
+  {
+   "label": "stepfix:caninecommonwealth:p1.1",
+   "stage": "stepfix",
+   "faction": "caninecommonwealth",
+   "pass": 1,
+   "try": 1,
+   "phase": "Build",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T06:05:40.169Z",
+   "end": "2026-12-12T06:20:33.355Z",
+   "score": null,
+   "findings": 0
   },
   {
    "label": "judge:caninecommonwealth:p1.1",
@@ -4838,7 +4854,7 @@
    "list": [
     {
      "name": "factory/fan-rules-5",
-     "ahead": 14,
+     "ahead": 15,
      "date": "2026-12-12"
     },
     {
@@ -4896,7 +4912,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T06:20:04.000Z",
+    "lastRun": "2026-12-12T06:30:12.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5068,6 +5084,13 @@
     }
    ],
    "last24": [
+    {
+     "hash": "9c0d9d7",
+     "time": "2026-12-12T07:20:23+01:00",
+     "subject": "caninecommonwealth judge fix p1 leg 1: crafted box re-cut whole (right frame), header labels off the strap, row tags on the concept",
+     "agent": "lead",
+     "branch": "factory/fan-rules-5"
+    },
     {
      "hash": "30c823a",
      "time": "2026-12-12T07:05:32+01:00",
@@ -5480,16 +5503,9 @@
      "subject": "factory learner bristling: TRACK STRIKE + stale-wireframe checks, lessons merged",
      "agent": "factory",
      "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "66f3431",
-     "time": "2026-12-12T03:19:52+01:00",
-     "subject": "factory: final approver confirms bristling (fan-rules-4 pass 1)",
-     "agent": "factory",
-     "branch": "factory/fan-rules-1"
     }
    ],
-   "last24Count": 121
+   "last24Count": 122
   },
   "trust": {
    "tests": {
@@ -11280,10 +11296,10 @@
     "total": 80675828
    },
    "caninecommonwealth": {
-    "input": 3672,
-    "output": 1052233,
-    "cacheCreate": 17464636,
-    "cacheRead": 178372575,
+    "input": 3776,
+    "output": 1086601,
+    "cacheCreate": 17584725,
+    "cacheRead": 183439504,
     "stages": {
      "reader": {
       "input": 74,
@@ -11334,12 +11350,12 @@
       "total": 3468908
      },
      "stepfix": {
-      "input": 1108,
-      "output": 319780,
-      "cacheCreate": 4328740,
-      "cacheRead": 54285149,
-      "fresh": 4649628,
-      "total": 58934777
+      "input": 1212,
+      "output": 354148,
+      "cacheCreate": 4448829,
+      "cacheRead": 59352078,
+      "fresh": 4804189,
+      "total": 64156267
      },
      "wireframe": {
       "input": 20,
@@ -11487,17 +11503,17 @@
       "id": "wf_645659ed-aa5",
       "first": "2026-12-12",
       "last": "2026-12-12",
-      "agents": 16
+      "agents": 17
      }
     ],
-    "agents": 81,
+    "agents": 82,
     "first": "2026-11-24",
     "last": "2026-12-12",
     "pictures": 8,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 18520541,
-    "total": 196893116
+    "fresh": 18675102,
+    "total": 202114606
    },
    "order_of_the_scale": {
     "input": 2022,
