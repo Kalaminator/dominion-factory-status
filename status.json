@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T10:20:01.491Z",
+ "generatedAt": "2026-12-12T10:30:43.041Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -4670,12 +4670,12 @@
    "list": [
     {
      "name": "factory/nomads-parked",
-     "ahead": 9,
+     "ahead": 10,
      "date": "2026-12-12"
     },
     {
      "name": "factory/official-1",
-     "ahead": 1,
+     "ahead": 2,
      "date": "2026-12-12"
     },
     {
@@ -4733,7 +4733,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T10:20:01.000Z",
+    "lastRun": "2026-12-12T10:30:42.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4905,6 +4905,20 @@
     }
    ],
    "last24": [
+    {
+     "hash": "5099ae4",
+     "time": "2026-12-12T11:30:36+01:00",
+     "subject": "factory official-1 duchy: HUD build leg 1 (spec, minister rig, Actions counter, track bonuses, off/used/highlight tiles, compact Parliament)",
+     "agent": "factory",
+     "branch": "factory/official-1"
+    },
+    {
+     "hash": "a20a9a5",
+     "time": "2026-12-12T11:20:55+01:00",
+     "subject": "nomads: Gargantuan, the shell clearing rides the Tortoise (Gargantuan plan step 3)",
+     "agent": "lead",
+     "branch": "factory/nomads-parked"
+    },
     {
      "hash": "09c5500",
      "time": "2026-12-12T11:11:11+01:00",
@@ -5310,23 +5324,9 @@
      "subject": "factory: judge croakers p1.1",
      "agent": "factory",
      "branch": "factory/fan-rules-5"
-    },
-    {
-     "hash": "8fc4f0c",
-     "time": "2026-12-12T04:58:35+01:00",
-     "subject": "factory skin fix run arachnid (fan-rules-1): hint 9-slice draws, state card rows on the painted card, Eggs row on its painted y, accent move",
-     "agent": "factory",
-     "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "0f8da1b",
-     "time": "2026-12-12T04:56:34+01:00",
-     "subject": "croakers skin leg 2: next-step ring drawn, phone hint rule own; handoff SKIN BUILD: DONE",
-     "agent": "lead",
-     "branch": "factory/fan-rules-5"
     }
    ],
-   "last24Count": 143
+   "last24Count": 145
   },
   "trust": {
    "tests": {
@@ -10119,10 +10119,10 @@
  "tokens": {
   "factions": {
    "other": {
-    "input": 2634,
-    "output": 701777,
-    "cacheCreate": 21512019,
-    "cacheRead": 76740755,
+    "input": 2718,
+    "output": 733675,
+    "cacheCreate": 21900780,
+    "cacheRead": 83075448,
     "stages": {
      "setup": {
       "input": 692,
@@ -10181,12 +10181,12 @@
       "total": 10095707
      },
      "hud": {
-      "input": 150,
-      "output": 51168,
-      "cacheCreate": 253080,
-      "cacheRead": 7496298,
-      "fresh": 304398,
-      "total": 7800696
+      "input": 234,
+      "output": 83066,
+      "cacheCreate": 641841,
+      "cacheRead": 13830991,
+      "fresh": 725141,
+      "total": 14556132
      }
     },
     "runs": [
@@ -11160,17 +11160,17 @@
       "id": "wf_e2242c71-446",
       "first": "2026-12-12",
       "last": "2026-12-12",
-      "agents": 3
+      "agents": 4
      }
     ],
-    "agents": 368,
+    "agents": 369,
     "first": "2026-11-11",
     "last": "2026-12-12",
     "pictures": 0,
     "failedPictures": 0,
     "isFaction": false,
-    "fresh": 22216430,
-    "total": 98957185
+    "fresh": 22637173,
+    "total": 105712621
    },
    "caninecommonwealth": {
     "input": 4158,
