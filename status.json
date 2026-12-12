@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T07:20:43.015Z",
+ "generatedAt": "2026-12-12T07:30:43.023Z",
  "stages": [
   {
    "id": "reader",
@@ -207,9 +207,9 @@
  ],
  "run": {
   "id": "wf_645659ed-aa5",
-  "modified": "2026-12-12T07:20:02.237Z",
-  "running": 1,
-  "faction": "caninecommonwealth",
+  "modified": "2026-12-12T07:27:36.768Z",
+  "running": 0,
+  "faction": "",
   "stageDone": [
    "setup",
    "reader",
@@ -232,22 +232,13 @@
    "ux",
    "approve",
    "confirm",
+   "learn",
+   "gate",
    "hud",
    "skin"
   ]
  },
- "now": {
-  "label": "learn:caninecommonwealth",
-  "stage": "learn",
-  "faction": "",
-  "pass": null,
-  "try": null,
-  "phase": "Approve",
-  "model": "opus",
-  "running": true,
-  "start": "2026-12-12T07:20:02.237Z",
-  "end": null
- },
+ "now": null,
  "scores": [
   {
    "stage": "rulesCheck",
@@ -416,9 +407,9 @@
   },
   {
    "key": "caninecommonwealth",
+   "state": "DONE",
    "passes": 1,
-   "commit": "04e5ac7",
-   "state": "RUNNING"
+   "commit": "04e5ac7"
   },
   {
    "key": "caninerepublic",
@@ -866,20 +857,19 @@
   }
  ],
  "counts": {
-  "DONE": 88,
-  "RUNNING": 1,
+  "DONE": 89,
   "PARKED": 1,
   "TODO": 3,
   "DONE-OPEN": 1
  },
  "total": 94,
- "doneCount": 89,
+ "doneCount": 90,
  "recentRuns": [
   {
    "id": "wf_645659ed-aa5",
-   "modified": "2026-12-12T07:20:02.237Z",
-   "running": 1,
-   "agents": 31
+   "modified": "2026-12-12T07:27:36.768Z",
+   "running": 0,
+   "agents": 32
   },
   {
    "id": "wf_51776594-92b",
@@ -948,51 +938,7 @@
    "agents": 44
   }
  ],
- "factories": [
-  {
-   "id": "wf_645659ed-aa5",
-   "batch": "fan-rules-5",
-   "faction": "caninecommonwealth",
-   "modified": "2026-12-12T07:20:02.237Z",
-   "now": {
-    "label": "learn:caninecommonwealth",
-    "stage": "learn",
-    "faction": "",
-    "pass": null,
-    "try": null,
-    "phase": "Approve",
-    "model": "opus",
-    "running": true,
-    "start": "2026-12-12T07:20:02.237Z",
-    "end": null
-   },
-   "stageDone": [
-    "setup",
-    "reader",
-    "theme",
-    "rules",
-    "rulesCheck",
-    "hudCheck",
-    "wireframe",
-    "quota",
-    "overlay",
-    "plate",
-    "cut",
-    "judge",
-    "stepfix",
-    "coverage",
-    "art",
-    "artCheck",
-    "gates",
-    "code",
-    "ux",
-    "approve",
-    "confirm",
-    "hud",
-    "skin"
-   ]
-  }
- ],
+ "factories": [],
  "agents": [
   {
    "label": "skin:caninecommonwealth:p1.2",
@@ -1034,6 +980,20 @@
    "findings": 0
   },
   {
+   "label": "gate:fan-rules-5",
+   "stage": "gate",
+   "faction": "",
+   "pass": null,
+   "try": null,
+   "phase": "Human",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T07:27:25.613Z",
+   "end": "2026-12-12T07:27:36.757Z",
+   "score": null,
+   "findings": 0
+  },
+  {
    "label": "learn:caninecommonwealth",
    "stage": "learn",
    "faction": "",
@@ -1041,9 +1001,9 @@
    "try": null,
    "phase": "Approve",
    "model": "opus",
-   "running": true,
+   "running": false,
    "start": "2026-12-12T07:20:02.237Z",
-   "end": null
+   "end": "2026-12-12T07:27:25.608Z"
   },
   {
    "label": "confirm:caninecommonwealth:p1",
@@ -1405,20 +1365,6 @@
    "running": false,
    "start": "2026-12-12T04:44:31.108Z",
    "end": "2026-12-12T04:44:35.736Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "reader:caninecommonwealth",
-   "stage": "reader",
-   "faction": "",
-   "pass": null,
-   "try": null,
-   "phase": "Read",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T04:44:25.663Z",
-   "end": "2026-12-12T04:44:31.096Z",
    "score": null,
    "findings": 0
   }
@@ -1835,6 +1781,23 @@
    "img": "img/factions/camarilla.webp",
    "thumb": "img/factions/camarilla-thumb.webp",
    "shotAt": "2026-11-24T14:42:09.678Z"
+  },
+  {
+   "key": "caninecommonwealth",
+   "name": "Caninecommonwealth",
+   "group": "Factions",
+   "what": "Fan faction.",
+   "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
+   "img": "img/factions/caninecommonwealth.webp",
+   "thumb": "img/factions/caninecommonwealth-thumb.webp",
+   "shotAt": "2026-12-12T07:19:48.106Z"
   },
   {
    "key": "caninerepublic",
@@ -3018,23 +2981,6 @@
    "img": "img/factions/croakers.webp",
    "thumb": "img/factions/croakers-thumb.webp",
    "shotAt": "2026-12-12T04:23:20.964Z"
-  },
-  {
-   "key": "caninecommonwealth",
-   "name": "Caninecommonwealth",
-   "group": "Factions",
-   "what": "Fan faction.",
-   "state": "running",
-   "feedback": {
-    "open": 0,
-    "fixed": 0,
-    "queued": 0,
-    "needsLead": 0,
-    "issues": []
-   },
-   "img": "img/factions/caninecommonwealth.webp",
-   "thumb": "img/factions/caninecommonwealth-thumb.webp",
-   "shotAt": "2026-12-12T07:19:48.106Z"
   },
   {
    "key": "woodland",
@@ -5072,15 +5018,10 @@
   "release": {
    "live": "dominion-v285",
    "main": "dominion-v286",
-   "commitsSinceLive": 107
+   "commitsSinceLive": 134
   },
   "branches": {
    "list": [
-    {
-     "name": "factory/fan-rules-5",
-     "ahead": 25,
-     "date": "2026-12-12"
-    },
     {
      "name": "factory/hud-batch",
      "ahead": 2,
@@ -5136,7 +5077,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T07:20:42.000Z",
+    "lastRun": "2026-12-12T07:30:42.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5252,62 +5193,76 @@
     },
     {
      "date": "2026-12-12",
-     "commits": 105
+     "commits": 132
     }
    ],
    "latest": [
     {
-     "hash": "9ded4c2",
+     "hash": "79e7a97",
      "date": "2026-12-12",
-     "subject": "Arachnid Battle / Chameleander Quell: a cancelled clearing pick owes nothing"
+     "subject": "Merge factory/fan-rules-5 (Canine Commonwealth, approved)"
     },
     {
-     "hash": "8110689",
+     "hash": "d4f448b",
      "date": "2026-12-12",
-     "subject": "factory token log: fan-rules-5 croakers"
+     "subject": "factory learner: caninecommonwealth (off medallion see-through, rule text on painted foot)"
     },
     {
-     "hash": "5d75055",
+     "hash": "88e9bd9",
      "date": "2026-12-12",
-     "subject": "Merge factory/fan-rules-5 (Croakers Coven, approved)"
+     "subject": "factory: confirm caninecommonwealth approval pass 1"
     },
     {
-     "hash": "4d9e019",
+     "hash": "45b8030",
      "date": "2026-12-12",
-     "subject": "factory token log: fan-rules-1 arachnid"
+     "subject": "factory: approve caninecommonwealth pass 1"
     },
     {
-     "hash": "94fc967",
+     "hash": "04e5ac7",
      "date": "2026-12-12",
-     "subject": "Merge factory/fan-rules-1 (Arachnid Circle, approved)"
+     "subject": "factory: CLEAN code caninecommonwealth"
     },
     {
-     "hash": "6f8bf23",
+     "hash": "8eb2dc0",
      "date": "2026-12-12",
-     "subject": "factory learner croakers: highlight-skips check, croakers Evening ring fixed, lessons merged"
+     "subject": "factory: judge p1.3 caninecommonwealth"
     },
     {
-     "hash": "9798f11",
+     "hash": "26beead",
      "date": "2026-12-12",
-     "subject": "factory learner arachnid: TRACKSTATE check (cell state without its .is- rule), locked Mutations dimmed, bound judge FAILs skip the empty fix"
+     "subject": "caninecommonwealth handoff: theme step fix p1 done"
     },
     {
-     "hash": "7c563c3",
+     "hash": "ed3d138",
      "date": "2026-12-12",
-     "subject": "factory: final approver confirms croakers (fan-rules-5 pass 1)"
+     "subject": "caninecommonwealth theme fix p1: title tabs on the concept's dog-collar strap, round brass-rimmed icon medallions, bone tiles and locked foo"
     },
     {
-     "hash": "d83486c",
+     "hash": "4c81c23",
      "date": "2026-12-12",
-     "subject": "factory: approve croakers (fan-rules-5 pass 1)"
+     "subject": "factory: judge p1.2 caninecommonwealth"
     },
     {
-     "hash": "027129e",
+     "hash": "4b609cf",
      "date": "2026-12-12",
-     "subject": "factory: final approver confirms arachnid (fan-rules-1 pass 1)"
+     "subject": "Revert \"caninecommonwealth judge fix p1 leg 1: crafted box re-cut whole (right frame), header labels off the strap, row tags on the concept\""
     }
    ],
    "last24": [
+    {
+     "hash": "79e7a97",
+     "time": "2026-12-12T08:27:53+01:00",
+     "subject": "Merge factory/fan-rules-5 (Canine Commonwealth, approved)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "d4f448b",
+     "time": "2026-12-12T08:27:17+01:00",
+     "subject": "factory learner: caninecommonwealth (off medallion see-through, rule text on painted foot)",
+     "agent": "factory",
+     "branch": "factory/fan-rules-5"
+    },
     {
      "hash": "88e9bd9",
      "time": "2026-12-12T08:19:50+01:00",
@@ -5713,23 +5668,9 @@
      "subject": "croakers: cut plate from bold concept (6 fixed, 10 repeated, 8 9-slice)",
      "agent": "lead",
      "branch": "factory/fan-rules-5"
-    },
-    {
-     "hash": "90dbf9c",
-     "time": "2026-12-12T04:19:15+01:00",
-     "subject": "factory HUD fix run arachnid (fan-rules-1): off tiles + blocked End dim with off marks, auto Draw, accent, Spanish fit",
-     "agent": "factory",
-     "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "fdea33f",
-     "time": "2026-12-12T04:17:53+01:00",
-     "subject": "croakers: clean plate from bold concept redo",
-     "agent": "lead",
-     "branch": "factory/fan-rules-5"
     }
    ],
-   "last24Count": 132
+   "last24Count": 134
   },
   "trust": {
    "tests": {
@@ -10494,10 +10435,10 @@
  "tokens": {
   "factions": {
    "other": {
-    "input": 2274,
-    "output": 592894,
-    "cacheCreate": 20605847,
-    "cacheRead": 59474813,
+    "input": 2280,
+    "output": 594221,
+    "cacheCreate": 20666105,
+    "cacheRead": 59583570,
     "stages": {
      "setup": {
       "input": 684,
@@ -10508,12 +10449,12 @@
       "total": 20111742
      },
      "gate": {
-      "input": 942,
-      "output": 304860,
-      "cacheCreate": 9373692,
-      "cacheRead": 19744035,
-      "fresh": 9679494,
-      "total": 29423529
+      "input": 948,
+      "output": 306187,
+      "cacheCreate": 9433950,
+      "cacheRead": 19852792,
+      "fresh": 9741085,
+      "total": 29593877
      },
      "concept": {
       "input": 28,
@@ -11501,7 +11442,7 @@
       "id": "wf_645659ed-aa5",
       "first": "2026-12-12",
       "last": "2026-12-12",
-      "agents": 1
+      "agents": 2
      },
      {
       "id": "wf_9180b3e5-ed3",
@@ -11510,20 +11451,20 @@
       "agents": 2
      }
     ],
-    "agents": 361,
+    "agents": 362,
     "first": "2026-11-11",
     "last": "2026-12-12",
     "pictures": 0,
     "failedPictures": 0,
     "isFaction": false,
-    "fresh": 21201015,
-    "total": 80675828
+    "fresh": 21262606,
+    "total": 80846176
    },
    "caninecommonwealth": {
-    "input": 4074,
-    "output": 1163573,
-    "cacheCreate": 18753584,
-    "cacheRead": 195841623,
+    "input": 4158,
+    "output": 1188369,
+    "cacheCreate": 18800491,
+    "cacheRead": 200547223,
     "stages": {
      "reader": {
       "input": 74,
@@ -11702,12 +11643,12 @@
       "total": 1410066
      },
      "learn": {
-      "input": 214,
-      "output": 69537,
-      "cacheCreate": 1348188,
-      "cacheRead": 10885390,
-      "fresh": 1417939,
-      "total": 12303329
+      "input": 298,
+      "output": 94333,
+      "cacheCreate": 1395095,
+      "cacheRead": 15590990,
+      "fresh": 1489726,
+      "total": 17080716
      },
      "confirm": {
       "input": 18,
@@ -11744,8 +11685,8 @@
     "pictures": 8,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 19921231,
-    "total": 215762854
+    "fresh": 19993018,
+    "total": 220540241
    },
    "order_of_the_scale": {
     "input": 2022,
