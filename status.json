@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T13:26:37.806Z",
+ "generatedAt": "2026-12-12T13:27:02.516Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -5077,13 +5077,13 @@
   "release": {
    "live": "dominion-v285",
    "main": "dominion-v286",
-   "commitsSinceLive": 182
+   "commitsSinceLive": 183
   },
   "branches": {
    "list": [
     {
      "name": "factory/fan-rules-3",
-     "ahead": 1,
+     "ahead": 3,
      "date": "2026-12-12"
     },
     {
@@ -5257,10 +5257,15 @@
     },
     {
      "date": "2026-12-12",
-     "commits": 174
+     "commits": 175
     }
    ],
    "latest": [
+    {
+     "hash": "b70c428",
+     "date": "2026-12-12",
+     "subject": "factory: token log official-2 corvid"
+    },
     {
      "hash": "4f42c38",
      "date": "2026-12-12",
@@ -5305,14 +5310,30 @@
      "hash": "b607ceb",
      "date": "2026-12-12",
      "subject": "corvid skin: judge p1.1 step fix leg 2: phase pill + hint banner re-cut at painted boxes, End/Undo on their painted boxes, tab/phase/offline"
-    },
-    {
-     "hash": "568bdd1",
-     "date": "2026-12-12",
-     "subject": "corvid skin: judge p1.1 step fix: divider split at 256 (stats/plots plates re-cut), stat rows on painted rows, End painted plate + hue accen"
     }
    ],
    "last24": [
+    {
+     "hash": "b70c428",
+     "time": "2026-12-12T14:27:02+01:00",
+     "subject": "factory: token log official-2 corvid",
+     "agent": "factory",
+     "branch": "main"
+    },
+    {
+     "hash": "c97c0b1",
+     "time": "2026-12-12T14:26:56+01:00",
+     "subject": "nomads: handoff after rules step fix pass 1",
+     "agent": "lead",
+     "branch": "factory/fan-rules-3"
+    },
+    {
+     "hash": "50b9f3d",
+     "time": "2026-12-12T14:26:46+01:00",
+     "subject": "nomads: rules step fix pass 1 (craft ends Peace/War, camp carry counts for the Hunting Parties cap, camp loss on Fine Swine + Legends, Hunt ",
+     "agent": "lead",
+     "branch": "factory/fan-rules-3"
+    },
     {
      "hash": "4f42c38",
      "time": "2026-12-12T14:26:26+01:00",
@@ -5711,30 +5732,9 @@
      "subject": "engine: undo, online, replay carry a moving clearing (Gargantuan plan step 2, E6)",
      "agent": "lead",
      "branch": "factory/fan-rules-3"
-    },
-    {
-     "hash": "f77a19f",
-     "time": "2026-12-12T11:04:09+01:00",
-     "subject": "engine: a clearing that moves (Gargantuan plan step 1, E1-E5, E7)",
-     "agent": "lead",
-     "branch": "factory/fan-rules-3"
-    },
-    {
-     "hash": "1cbfe86",
-     "time": "2026-12-12T10:59:08+01:00",
-     "subject": "Merge main into factory/nomads-parked (Gargantuan plan step 0)",
-     "agent": "lead",
-     "branch": "factory/fan-rules-3"
-    },
-    {
-     "hash": "06926ad",
-     "time": "2026-12-12T10:56:17+01:00",
-     "subject": "factory: official kind (fan: true, official: true) for official factions through the fan HUD pipeline",
-     "agent": "factory",
-     "branch": "factory/fan-rules-3"
     }
    ],
-   "last24Count": 195
+   "last24Count": 198
   },
   "trust": {
    "tests": {
@@ -13151,10 +13151,10 @@
     "total": 109623268
    },
    "nomads": {
-    "input": 398,
-    "output": 157050,
-    "cacheCreate": 824282,
-    "cacheRead": 20610577,
+    "input": 406,
+    "output": 159851,
+    "cacheCreate": 871815,
+    "cacheRead": 20904358,
     "stages": {
      "reader": {
       "input": 64,
@@ -13189,20 +13189,20 @@
       "total": 265051
      },
      "rulescheck": {
-      "input": 62,
-      "output": 17094,
-      "cacheCreate": 115909,
-      "cacheRead": 2751388,
-      "fresh": 133065,
-      "total": 2884453
+      "input": 66,
+      "output": 17543,
+      "cacheCreate": 161453,
+      "cacheRead": 2817021,
+      "fresh": 179062,
+      "total": 2996083
      },
      "stepfix": {
-      "input": 86,
-      "output": 20122,
-      "cacheCreate": 101284,
-      "cacheRead": 3928588,
-      "fresh": 121492,
-      "total": 4050080
+      "input": 90,
+      "output": 22474,
+      "cacheCreate": 103273,
+      "cacheRead": 4156736,
+      "fresh": 125837,
+      "total": 4282573
      }
     },
     "runs": [
@@ -13216,17 +13216,17 @@
       "id": "wf_fd57416a-362",
       "first": "2026-12-12",
       "last": "2026-12-12",
-      "agents": 5
+      "agents": 6
      }
     ],
-    "agents": 10,
+    "agents": 11,
     "first": "2026-11-27",
     "last": "2026-12-12",
     "pictures": 0,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 981730,
-    "total": 21592307
+    "fresh": 1032072,
+    "total": 21936430
    },
    "eyriesend": {
     "input": 2630,
