@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T04:33:52.980Z",
+ "generatedAt": "2026-12-12T04:40:01.657Z",
  "stages": [
   {
    "id": "reader",
@@ -449,12 +449,6 @@
    "commit": "bf71f75"
   },
   {
-   "key": "croakers",
-   "state": "DONE",
-   "passes": 1,
-   "commit": "d83486c"
-  },
-  {
    "key": "darkforest",
    "state": "DONE",
    "passes": 1,
@@ -861,6 +855,12 @@
    "state": "DONE",
    "passes": 1,
    "commit": "d5e53b4"
+  },
+  {
+   "key": "croakers",
+   "state": "DONE",
+   "passes": 1,
+   "commit": "d83486c"
   }
  ],
  "counts": {
@@ -1876,23 +1876,6 @@
    "img": "img/factions/crumblingcourt.webp",
    "thumb": "img/factions/crumblingcourt-thumb.webp",
    "shotAt": "2026-11-26T06:19:09.389Z"
-  },
-  {
-   "key": "croakers",
-   "name": "Croakers",
-   "group": "Factions",
-   "what": "Fan faction.",
-   "state": "finished",
-   "feedback": {
-    "open": 0,
-    "fixed": 0,
-    "queued": 0,
-    "needsLead": 0,
-    "issues": []
-   },
-   "img": "img/factions/croakers.webp",
-   "thumb": "img/factions/croakers-thumb.webp",
-   "shotAt": "2026-12-12T04:23:20.964Z"
   },
   {
    "key": "darkforest",
@@ -2969,6 +2952,23 @@
    "img": "img/factions/workshopcat.webp",
    "thumb": "img/factions/workshopcat-thumb.webp",
    "shotAt": "2026-12-08T17:35:55.855Z"
+  },
+  {
+   "key": "croakers",
+   "name": "Croakers",
+   "group": "Factions",
+   "what": "Fan faction.",
+   "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
+   "img": "img/factions/croakers.webp",
+   "thumb": "img/factions/croakers-thumb.webp",
+   "shotAt": "2026-12-12T04:23:20.964Z"
   },
   {
    "key": "woodland",
@@ -5023,7 +5023,7 @@
   "release": {
    "live": "dominion-v285",
    "main": "dominion-v286",
-   "commitsSinceLive": 80
+   "commitsSinceLive": 81
   },
   "branches": {
    "list": [
@@ -5087,8 +5087,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T04:30:42.000Z",
-    "nextRun": "2026-12-12T04:40:00.000Z",
+    "lastRun": "2026-12-12T04:40:01.000Z",
+    "nextRun": null,
     "lastNote": null
    },
    {
@@ -5098,8 +5098,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T04:05:12.000Z",
-    "nextRun": "2026-12-12T04:35:00.000Z",
+    "lastRun": "2026-12-12T04:35:42.000Z",
+    "nextRun": "2026-12-12T05:05:00.000Z",
     "lastNote": null
    },
    {
@@ -5203,10 +5203,15 @@
     },
     {
      "date": "2026-12-12",
-     "commits": 78
+     "commits": 79
     }
    ],
    "latest": [
+    {
+     "hash": "4d9e019",
+     "date": "2026-12-12",
+     "subject": "factory token log: fan-rules-1 arachnid"
+    },
     {
      "hash": "94fc967",
      "date": "2026-12-12",
@@ -5251,20 +5256,22 @@
      "hash": "60e9003",
      "date": "2026-12-12",
      "subject": "factory log: arachnid skin fix run"
-    },
-    {
-     "hash": "86e063f",
-     "date": "2026-12-12",
-     "subject": "factory skin fix run arachnid (fan-rules-1): accent off bare labels (state head, items rim), concept theme-judge PASS, handoff"
     }
    ],
    "last24": [
+    {
+     "hash": "4d9e019",
+     "time": "2026-12-12T05:34:25+01:00",
+     "subject": "factory token log: fan-rules-1 arachnid",
+     "agent": "factory",
+     "branch": "factory/fan-rules-1"
+    },
     {
      "hash": "94fc967",
      "time": "2026-12-12T05:33:40+01:00",
      "subject": "Merge factory/fan-rules-1 (Arachnid Circle, approved)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "factory/fan-rules-1"
     },
     {
      "hash": "6f8bf23",
@@ -5530,42 +5537,42 @@
      "time": "2026-12-12T03:30:20+01:00",
      "subject": "factory token log: fan-rules-4 bristling",
      "agent": "factory",
-     "branch": "factory/fan-rules-4"
+     "branch": "factory/fan-rules-1"
     },
     {
      "hash": "855b40d",
      "time": "2026-12-12T03:26:03+01:00",
      "subject": "Merge factory/fan-rules-4 (Bristling Brigade, approved)",
      "agent": "lead",
-     "branch": "factory/fan-rules-4"
+     "branch": "factory/fan-rules-1"
     },
     {
      "hash": "551059e",
      "time": "2026-12-12T03:23:50+01:00",
      "subject": "factory learner bristling: TRACK STRIKE + stale-wireframe checks, lessons merged",
      "agent": "factory",
-     "branch": "factory/fan-rules-4"
+     "branch": "factory/fan-rules-1"
     },
     {
      "hash": "66f3431",
      "time": "2026-12-12T03:19:52+01:00",
      "subject": "factory: final approver confirms bristling (fan-rules-4 pass 1)",
      "agent": "factory",
-     "branch": "factory/fan-rules-4"
+     "branch": "factory/fan-rules-1"
     },
     {
      "hash": "8ac8698",
      "time": "2026-12-12T03:18:30+01:00",
      "subject": "factory: approve bristling (fan-rules-4 pass 1)",
      "agent": "factory",
-     "branch": "factory/fan-rules-4"
+     "branch": "factory/fan-rules-1"
     },
     {
      "hash": "1b656bc",
      "time": "2026-12-12T03:16:08+01:00",
      "subject": "factory: CLEAN code bristling",
      "agent": "factory",
-     "branch": "factory/fan-rules-4"
+     "branch": "factory/fan-rules-1"
     },
     {
      "hash": "f4f4ee3",
@@ -5586,7 +5593,7 @@
      "time": "2026-12-12T03:12:01+01:00",
      "subject": "factory: judge p1.2 bristling",
      "agent": "factory",
-     "branch": "factory/fan-rules-4"
+     "branch": "factory/fan-rules-1"
     },
     {
      "hash": "9f4ffea",
@@ -5607,7 +5614,7 @@
      "time": "2026-12-12T03:08:27+01:00",
      "subject": "factory: bristling judge p1.1 leg 2: open edges closed (Pieces tab on its caps, action-card re-cut with its left rim, Turret cells 88 px), 4",
      "agent": "factory",
-     "branch": "factory/fan-rules-4"
+     "branch": "factory/fan-rules-1"
     },
     {
      "hash": "c2b6ae7",
@@ -5628,7 +5635,7 @@
      "time": "2026-12-12T02:58:06+01:00",
      "subject": "factory: bristling judge p1.1 leg 1: every COVERED text closed (suit labels on cut pills, FAN on its chip, hint-plain parchment, right heade",
      "agent": "factory",
-     "branch": "factory/fan-rules-4"
+     "branch": "factory/fan-rules-1"
     },
     {
      "hash": "424195f",
@@ -5671,16 +5678,9 @@
      "subject": "collegiumalfaromancy art fix: fill see-through holes in sentinel and defamer",
      "agent": "lead",
      "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "5b194bd",
-     "time": "2026-12-12T02:47:24+01:00",
-     "subject": "factory: CLEAN artCheck collegiumalfaromancy",
-     "agent": "factory",
-     "branch": "factory/fan-rules-1"
     }
    ],
-   "last24Count": 103
+   "last24Count": 104
   },
   "trust": {
    "tests": {
