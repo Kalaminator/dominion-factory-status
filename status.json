@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T05:50:00.124Z",
+ "generatedAt": "2026-12-12T06:00:15.937Z",
  "stages": [
   {
    "id": "reader",
@@ -4798,7 +4798,7 @@
    "list": [
     {
      "name": "factory/fan-rules-5",
-     "ahead": 10,
+     "ahead": 12,
      "date": "2026-12-12"
     },
     {
@@ -4856,7 +4856,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T05:50:00.000Z",
+    "lastRun": "2026-12-12T06:00:15.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5028,6 +5028,20 @@
     }
    ],
    "last24": [
+    {
+     "hash": "bdb4410",
+     "time": "2026-12-12T06:58:00+01:00",
+     "subject": "caninecommonwealth skin fix run 3 leg 2: overflow fixes (crafted box 14 px frame, six rows close), ghost rows full width, phase words 16 px,",
+     "agent": "lead",
+     "branch": "factory/fan-rules-5"
+    },
+    {
+     "hash": "3117222",
+     "time": "2026-12-12T06:54:08+01:00",
+     "subject": "caninecommonwealth skin fix run 3 leg 2: concept faces (hint paws, buckle pill, bone tiles, crafted box, painted top-button icons) with word",
+     "agent": "lead",
+     "branch": "factory/fan-rules-5"
+    },
     {
      "hash": "e5bea8c",
      "time": "2026-12-12T06:49:56+01:00",
@@ -5433,23 +5447,9 @@
      "subject": "factory: CLEAN code bristling",
      "agent": "factory",
      "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "f4f4ee3",
-     "time": "2026-12-12T03:15:29+01:00",
-     "subject": "lint: declare ambushRemoteAnswer and CS as page globals in test-online-play-live (d0fae50)",
-     "agent": "lead",
-     "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "33e6593",
-     "time": "2026-12-12T03:14:21+01:00",
-     "subject": "factory: CLEAN rulesCheck croakers",
-     "agent": "factory",
-     "branch": "factory/fan-rules-5"
     }
    ],
-   "last24Count": 117
+   "last24Count": 119
   },
   "trust": {
    "tests": {
@@ -11240,10 +11240,10 @@
     "total": 80675828
    },
    "caninecommonwealth": {
-    "input": 3486,
-    "output": 973522,
-    "cacheCreate": 17217350,
-    "cacheRead": 167496050,
+    "input": 3532,
+    "output": 996403,
+    "cacheCreate": 17250841,
+    "cacheRead": 171023439,
     "stages": {
      "reader": {
       "input": 74,
@@ -11342,12 +11342,12 @@
       "total": 562166
      },
      "skin": {
-      "input": 468,
-      "output": 153501,
-      "cacheCreate": 1508497,
-      "cacheRead": 23997254,
-      "fresh": 1662466,
-      "total": 25659720
+      "input": 514,
+      "output": 176382,
+      "cacheCreate": 1541988,
+      "cacheRead": 27524643,
+      "fresh": 1718884,
+      "total": 29243527
      },
      "judge": {
       "input": 100,
@@ -11456,8 +11456,8 @@
     "pictures": 8,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 18194358,
-    "total": 185690408
+    "fresh": 18250776,
+    "total": 189274215
    },
    "order_of_the_scale": {
     "input": 2022,
