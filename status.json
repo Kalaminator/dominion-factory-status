@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T05:00:43.020Z",
+ "generatedAt": "2026-12-12T05:10:43.015Z",
  "stages": [
   {
    "id": "reader",
@@ -4708,7 +4708,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T05:00:42.000Z",
+    "lastRun": "2026-12-12T05:10:42.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4719,9 +4719,9 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T04:35:42.000Z",
-    "nextRun": "2026-12-12T05:05:00.000Z",
-    "lastNote": null
+    "lastRun": "2026-12-12T05:05:42.000Z",
+    "nextRun": "2026-12-12T05:35:00.000Z",
+    "lastNote": "2026-12-12T06:06:09+01:00 end: exit 0"
    },
    {
     "key": "patrol",
@@ -4892,7 +4892,7 @@
      "time": "2026-12-12T05:48:50+01:00",
      "subject": "Arachnid Battle / Chameleander Quell: a cancelled clearing pick owes nothing",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "031dbc1",
@@ -6432,12 +6432,9 @@
     },
     {
      "name": "q:open"
-    },
-    {
-     "name": "q:raw"
     }
    ],
-   "body": "CC.2.3 Summon: \"move it to the matching clearing with the most pieces\" has no tie rule. Built as read, please confirm: on a tie the Mudman stays if its own clearing is among the tied ones, else it goes to the tied clearing with the lowest number (no one chooses).\n\nLedger rows: public/factions/croakers_coven.js mudmanRoll\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 97da1dee050c"
+   "body": "Plain: When the Mudman moves to the matching clearing with the most pieces and two clearings tie, where does it go?\nChoice A (built now): It stays if its own clearing is one of the tied ones; else it goes to the tied clearing with the lowest number.\nChoice B: The Croakers player picks one of the tied clearings.\n\n---\nCC.2.3 Summon: \"move it to the matching clearing with the most pieces\" has no tie rule. Built as read, please confirm: on a tie the Mudman stays if its own clearing is among the tied ones, else it goes to the tied clearing with the lowest number (no one chooses).\n\nLedger rows: public/factions/croakers_coven.js mudmanRoll\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 97da1dee050c\n"
   },
   {
    "number": 312,
@@ -11095,10 +11092,10 @@
     "total": 80675828
    },
    "caninecommonwealth": {
-    "input": 3152,
-    "output": 874965,
-    "cacheCreate": 16466647,
-    "cacheRead": 147870123,
+    "input": 3240,
+    "output": 903799,
+    "cacheCreate": 16635517,
+    "cacheRead": 153832685,
     "stages": {
      "reader": {
       "input": 74,
@@ -11133,12 +11130,12 @@
       "total": 15445883
      },
      "hud": {
-      "input": 376,
-      "output": 92932,
-      "cacheCreate": 3190294,
-      "cacheRead": 19783862,
-      "fresh": 3283602,
-      "total": 23067464
+      "input": 464,
+      "output": 121766,
+      "cacheCreate": 3359164,
+      "cacheRead": 25746424,
+      "fresh": 3481394,
+      "total": 29227818
      },
      "hudcheck": {
       "input": 92,
@@ -11311,8 +11308,8 @@
     "pictures": 4,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 17344764,
-    "total": 165214887
+    "fresh": 17542556,
+    "total": 171375241
    },
    "order_of_the_scale": {
     "input": 2022,
@@ -31416,6 +31413,16 @@
   "helpers": {
    "runs": [
     {
+     "time": "2026-12-12T05:06:09.713Z",
+     "agent": "feedback",
+     "issues": [],
+     "elements": [],
+     "fresh": 55720,
+     "total": 334282,
+     "costUsd": 0.5175244,
+     "durationMs": 19616
+    },
+    {
      "time": "2026-12-12T02:35:32.313Z",
      "agent": "feedback",
      "issues": [],
@@ -31929,39 +31936,6 @@
      "total": 3802525,
      "costUsd": 1.9187717999999996,
      "durationMs": 445229
-    },
-    {
-     "time": "2026-11-29T12:45:06.951Z",
-     "agent": "feedback",
-     "issues": [
-      100,
-      99,
-      98,
-      95,
-      94,
-      93,
-      92,
-      91,
-      90,
-      89,
-      88
-     ],
-     "elements": [
-      "collegiumalfaromancy",
-      "doomsayers",
-      "darkforest",
-      "chameleander",
-      "bonepatrol",
-      "boars",
-      "pirates2",
-      "blacktail",
-      "angry_riverfolk",
-      "cryptic_circle"
-     ],
-     "fresh": 118103,
-     "total": 4066403,
-     "costUsd": 1.9429359999999998,
-     "durationMs": 574797
     }
    ],
    "perDay": [
@@ -32047,8 +32021,8 @@
     },
     {
      "day": "2026-12-12",
-     "fresh": 57430,
-     "total": 337342
+     "fresh": 113150,
+     "total": 671624
     }
    ],
    "byElement": {
@@ -32137,8 +32111,8 @@
      "runs": 3
     }
    },
-   "fresh": 4065574,
-   "total": 77147383
+   "fresh": 4121294,
+   "total": 77481665
   },
   "check": {
    "wf_f80ad8f3-b88": {
