@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T11:10:43.034Z",
+ "generatedAt": "2026-12-12T11:15:15.301Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -4844,9 +4844,9 @@
  },
  "overview": {
   "release": {
-   "live": null,
+   "live": "dominion-v285",
    "main": "dominion-v286",
-   "commitsSinceLive": null
+   "commitsSinceLive": 154
   },
   "branches": {
    "list": [
@@ -4857,7 +4857,7 @@
     },
     {
      "name": "factory/official-2",
-     "ahead": 11,
+     "ahead": 12,
      "date": "2026-12-12"
     },
     {
@@ -4911,7 +4911,7 @@
     "ok": true,
     "exit": 0,
     "lastRun": "2026-12-12T11:10:42.000Z",
-    "nextRun": null,
+    "nextRun": "2026-12-12T11:20:00.000Z",
     "lastNote": null
    },
    {
@@ -5026,10 +5026,15 @@
     },
     {
      "date": "2026-12-12",
-     "commits": 145
+     "commits": 146
     }
    ],
    "latest": [
+    {
+     "hash": "529bc26",
+     "date": "2026-12-12",
+     "subject": "wiki: regenerate after nomads merge"
+    },
     {
      "hash": "13ff894",
      "date": "2026-12-12",
@@ -5074,14 +5079,23 @@
      "hash": "1cbfe86",
      "date": "2026-12-12",
      "subject": "Merge main into factory/nomads-parked (Gargantuan plan step 0)"
-    },
-    {
-     "hash": "06926ad",
-     "date": "2026-12-12",
-     "subject": "factory: official kind (fan: true, official: true) for official factions through the fan HUD pipeline"
     }
    ],
    "last24": [
+    {
+     "hash": "529bc26",
+     "time": "2026-12-12T12:12:46+01:00",
+     "subject": "wiki: regenerate after nomads merge",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "76cce96",
+     "time": "2026-12-12T12:12:21+01:00",
+     "subject": "corvid skin: still off tiles under the mouse, score name off the wax seal",
+     "agent": "lead",
+     "branch": "factory/official-2"
+    },
     {
      "hash": "6008a6a",
      "time": "2026-12-12T12:09:41+01:00",
@@ -5487,23 +5501,9 @@
      "subject": "factory token log: fan-rules-1 arachnid",
      "agent": "factory",
      "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "94fc967",
-     "time": "2026-12-12T05:33:40+01:00",
-     "subject": "Merge factory/fan-rules-1 (Arachnid Circle, approved)",
-     "agent": "lead",
-     "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "6f8bf23",
-     "time": "2026-12-12T05:28:42+01:00",
-     "subject": "factory learner croakers: highlight-skips check, croakers Evening ring fixed, lessons merged",
-     "agent": "factory",
-     "branch": "factory/fan-rules-5"
     }
    ],
-   "last24Count": 161
+   "last24Count": 163
   },
   "trust": {
    "tests": {
@@ -6625,6 +6625,159 @@
  },
  "feedbackAvailable": true,
  "questions": [
+  {
+   "number": 324,
+   "state": "open",
+   "title": "[nomads] Trailblazers (\"a Trail between two non-adjacent clearings\") with the moving shell.",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    },
+    {
+     "name": "q:raw"
+    }
+   ],
+   "body": "Trailblazers (\"a Trail between two non-adjacent clearings\") with the moving shell. Built as read, please confirm: the shell is never a Trail end, since it is entered only from the Tortoise clearing (Q5) and a Trail to it would have to ride along.\n\nLedger rows: decision-log nm-gargantuan-2026-12-12\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 861410e49f5e"
+  },
+  {
+   "number": 323,
+   "state": "open",
+   "title": "[nomads] Herd: the card says \"a Nomad warrior on the Tortoise clearing\" while Gargantuan calls t...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    },
+    {
+     "name": "q:raw"
+    }
+   ],
+   "body": "Herd: the card says \"a Nomad warrior on the Tortoise clearing\" while Gargantuan calls the pawn's space \"the clearing with the Tortoise pawn\". Built as read, please confirm: Herd counts warriors in the pawn's clearing only; warriors on the shell (the Tortoise's back) do not count.\n\nLedger rows: decision-log nm-gargantuan-2026-12-12\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 46f368e08e25"
+  },
+  {
+   "number": 322,
+   "state": "open",
+   "title": "[nomads] Gargantuan: what if the Nomads leave the game?",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    },
+    {
+     "name": "q:raw"
+    }
+   ],
+   "body": "Gargantuan: what if the Nomads leave the game? Built as read, please confirm: no rule covers it; the Tortoise is never removed, so the shell and the pieces on it stay for the whole game.\n\nLedger rows: docs/superpowers/plans/2026-12-12-nomads-gargantuan-plan.md Q7; decision-log nm-gargantuan-2026-12-12\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: f46a736e23c1"
+  },
+  {
+   "number": 321,
+   "state": "open",
+   "title": "[nomads] Gargantuan with a Herd double move.",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    },
+    {
+     "name": "q:raw"
+    }
+   ],
+   "body": "Gargantuan with a Herd double move. Built as read, please confirm: the shell is adjacent to each clearing the Tortoise passes only while the pawn is there; nothing can act between the two steps.\n\nLedger rows: docs/superpowers/plans/2026-12-12-nomads-gargantuan-plan.md Q6; decision-log nm-gargantuan-2026-12-12\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 6a8c90329557"
+  },
+  {
+   "number": 320,
+   "state": "open",
+   "title": "[nomads] Gargantuan: what does the shell touch?",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    },
+    {
+     "name": "q:raw"
+    }
+   ],
+   "body": "Gargantuan: what does the shell touch? Built as read, please confirm: it is adjacent to the pawn clearing ONLY, touches no forest and no river (a Vagabond cannot step shell to forest, Riverfolk cannot swim to it), and its link is not a printed path, so effects that close or mark a path cannot target it.\n\nLedger rows: docs/superpowers/plans/2026-12-12-nomads-gargantuan-plan.md Q5; decision-log nm-gargantuan-2026-12-12\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: ec25781eea38"
+  },
+  {
+   "number": 319,
+   "state": "open",
+   "title": "[nomads] Gargantuan: do pieces on the shell \"move\" when the Tortoise walks?",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    },
+    {
+     "name": "q:raw"
+    }
+   ],
+   "body": "Gargantuan: do pieces on the shell \"move\" when the Tortoise walks? Built as read, please confirm: riding is not moving; nothing triggers (no ambush, no Hostile boot, no enter-a-clearing effect).\n\nLedger rows: docs/superpowers/plans/2026-12-12-nomads-gargantuan-plan.md Q4; decision-log nm-gargantuan-2026-12-12\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 357cfc6ee0dd"
+  },
+  {
+   "number": 318,
+   "state": "open",
+   "title": "[nomads] Gargantuan: is the Tortoise pawn in the shell clearing too?",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    },
+    {
+     "name": "q:raw"
+    }
+   ],
+   "body": "Gargantuan: is the Tortoise pawn in the shell clearing too? Built as read, please confirm: the pawn stands in its clearing, not on its own back; it does not fight or count in battles on the shell, Check Mood reads the pawn clearing only, and a wipe of the pawn clearing does not touch pieces on the shell.\n\nLedger rows: docs/superpowers/plans/2026-12-12-nomads-gargantuan-plan.md Q3; decision-log nm-gargantuan-2026-12-12\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: ccdfc274f1c5"
+  },
+  {
+   "number": 317,
+   "state": "open",
+   "title": "[nomads] Gargantuan: may a faction set up on the shell?",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    },
+    {
+     "name": "q:raw"
+    }
+   ],
+   "body": "Gargantuan: may a faction set up on the shell? Built as read, please confirm: a faction that sets up after the Nomads may use the shell where its card says \"any clearing\"; the shell is never a corner or edge clearing and holds no ruin and no landmark.\n\nLedger rows: docs/superpowers/plans/2026-12-12-nomads-gargantuan-plan.md Q2; decision-log nm-gargantuan-2026-12-12\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 9a3ed3ad6ff9"
+  },
+  {
+   "number": 316,
+   "state": "open",
+   "title": "[nomads] Gargantuan: does a suited building on the shell (Woodland base, Lizard garden, Riverfol...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    },
+    {
+     "name": "q:raw"
+    }
+   ],
+   "body": "Gargantuan: does a suited building on the shell (Woodland base, Lizard garden, Riverfolk trade post) keep its suit when the shell changes suit? Built as read, please confirm: the piece keeps the suit it was built with; everything that asks the clearing's suit (crafting, sympathy cost, Decree, card effects) uses the shell's current suit.\n\nLedger rows: docs/superpowers/plans/2026-12-12-nomads-gargantuan-plan.md Q1; decision-log nm-gargantuan-2026-12-12\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 69be4eecc72f"
+  },
   {
    "number": 315,
    "state": "open",
@@ -10297,10 +10450,10 @@
  "tokens": {
   "factions": {
    "other": {
-    "input": 3162,
-    "output": 880111,
-    "cacheCreate": 23116921,
-    "cacheRead": 106643417,
+    "input": 3184,
+    "output": 885230,
+    "cacheCreate": 23211830,
+    "cacheRead": 107790386,
     "stages": {
      "setup": {
       "input": 692,
@@ -10415,20 +10568,20 @@
       "total": 1592434
      },
      "skin": {
-      "input": 66,
-      "output": 39865,
-      "cacheCreate": 146004,
-      "cacheRead": 3795773,
-      "fresh": 185935,
-      "total": 3981708
+      "input": 74,
+      "output": 43142,
+      "cacheCreate": 154185,
+      "cacheRead": 4444109,
+      "fresh": 197401,
+      "total": 4641510
      },
      "stepfix": {
-      "input": 58,
-      "output": 16480,
-      "cacheCreate": 82324,
-      "cacheRead": 2217580,
-      "fresh": 98862,
-      "total": 2316442
+      "input": 72,
+      "output": 18322,
+      "cacheCreate": 169052,
+      "cacheRead": 2716213,
+      "fresh": 187446,
+      "total": 2903659
      }
     },
     "runs": [
@@ -11411,8 +11564,8 @@
     "pictures": 0,
     "failedPictures": 0,
     "isFaction": false,
-    "fresh": 24000194,
-    "total": 130643611
+    "fresh": 24100244,
+    "total": 131890630
    },
    "caninecommonwealth": {
     "input": 4158,
