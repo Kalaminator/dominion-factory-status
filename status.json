@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T11:15:15.301Z",
+ "generatedAt": "2026-12-12T11:15:38.802Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -5087,7 +5087,7 @@
      "time": "2026-12-12T12:12:46+01:00",
      "subject": "wiki: regenerate after nomads merge",
      "agent": "lead",
-     "branch": "main"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "76cce96",
@@ -5122,21 +5122,21 @@
      "time": "2026-12-12T12:02:05+01:00",
      "subject": "progress: nomads PARKED -> TODO (rules incl. Gargantuan merged 12b1f52)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "12b1f52",
      "time": "2026-12-12T12:01:27+01:00",
      "subject": "Merge factory/nomads-parked (Nomads rules + Gargantuan moving clearing)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "bdc5464",
      "time": "2026-12-12T12:00:59+01:00",
      "subject": "nomads: final-review fixes, printed-map readers never see the shell",
      "agent": "lead",
-     "branch": "factory/nomads-parked"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "fd255c6",
@@ -5199,14 +5199,14 @@
      "time": "2026-12-12T11:42:43+01:00",
      "subject": "nomads: Gargantuan bot row, sweep, docs (Gargantuan plan step 5)",
      "agent": "lead",
-     "branch": "factory/nomads-parked"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "20962fb",
      "time": "2026-12-12T11:31:58+01:00",
      "subject": "nomads: Gargantuan render, the Tortoise bridges its clearing and the shell (Gargantuan plan step 4)",
      "agent": "lead",
-     "branch": "factory/nomads-parked"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "5099ae4",
@@ -5220,7 +5220,7 @@
      "time": "2026-12-12T11:20:55+01:00",
      "subject": "nomads: Gargantuan, the shell clearing rides the Tortoise (Gargantuan plan step 3)",
      "agent": "lead",
-     "branch": "factory/nomads-parked"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "09c5500",
@@ -5241,259 +5241,259 @@
      "time": "2026-12-12T11:09:55+01:00",
      "subject": "engine: undo, online, replay carry a moving clearing (Gargantuan plan step 2, E6)",
      "agent": "lead",
-     "branch": "factory/nomads-parked"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "f77a19f",
      "time": "2026-12-12T11:04:09+01:00",
      "subject": "engine: a clearing that moves (Gargantuan plan step 1, E1-E5, E7)",
      "agent": "lead",
-     "branch": "factory/nomads-parked"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "1cbfe86",
      "time": "2026-12-12T10:59:08+01:00",
      "subject": "Merge main into factory/nomads-parked (Gargantuan plan step 0)",
      "agent": "lead",
-     "branch": "factory/nomads-parked"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "06926ad",
      "time": "2026-12-12T10:56:17+01:00",
      "subject": "factory: official kind (fan: true, official: true) for official factions through the fan HUD pipeline",
      "agent": "factory",
-     "branch": "factory/nomads-parked"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "73c6536",
      "time": "2026-12-12T10:56:14+01:00",
      "subject": "plan: Nomads Gargantuan, the moving 13th clearing (user pick A)",
      "agent": "lead",
-     "branch": "factory/nomads-parked"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "df44dda",
      "time": "2026-12-12T08:34:15+01:00",
      "subject": "worries: Nomads moving-shell question on the status page",
      "agent": "lead",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "79d42d4",
      "time": "2026-12-12T08:32:16+01:00",
      "subject": "factory: token log caninecommonwealth (fan-rules-5)",
      "agent": "factory",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "79e7a97",
      "time": "2026-12-12T08:27:53+01:00",
      "subject": "Merge factory/fan-rules-5 (Canine Commonwealth, approved)",
      "agent": "lead",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "d4f448b",
      "time": "2026-12-12T08:27:17+01:00",
      "subject": "factory learner: caninecommonwealth (off medallion see-through, rule text on painted foot)",
      "agent": "factory",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "88e9bd9",
      "time": "2026-12-12T08:19:50+01:00",
      "subject": "factory: confirm caninecommonwealth approval pass 1",
      "agent": "factory",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "45b8030",
      "time": "2026-12-12T08:18:45+01:00",
      "subject": "factory: approve caninecommonwealth pass 1",
      "agent": "factory",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "04e5ac7",
      "time": "2026-12-12T08:16:31+01:00",
      "subject": "factory: CLEAN code caninecommonwealth",
      "agent": "factory",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "8eb2dc0",
      "time": "2026-12-12T08:12:31+01:00",
      "subject": "factory: judge p1.3 caninecommonwealth",
      "agent": "factory",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "26beead",
      "time": "2026-12-12T08:09:01+01:00",
      "subject": "caninecommonwealth handoff: theme step fix p1 done",
      "agent": "lead",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "ed3d138",
      "time": "2026-12-12T08:08:52+01:00",
      "subject": "caninecommonwealth theme fix p1: title tabs on the concept's dog-collar strap, round brass-rimmed icon medallions, bone tiles and locked foo",
      "agent": "lead",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "4c81c23",
      "time": "2026-12-12T08:03:21+01:00",
      "subject": "factory: judge p1.2 caninecommonwealth",
      "agent": "factory",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "4b609cf",
      "time": "2026-12-12T08:03:05+01:00",
      "subject": "Revert \"caninecommonwealth judge fix p1 leg 1: crafted box re-cut whole (right frame), header labels off the strap, row tags on the concept\"",
      "agent": "lead",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "e8e75af",
      "time": "2026-12-12T08:03:05+01:00",
      "subject": "Revert \"caninecommonwealth judge fix p1 leg 2: hint plate ticks cleaned, Birdsong guard hint says what to do (two lines at 1181), crafted he",
      "agent": "lead",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "99965e6",
      "time": "2026-12-12T07:59:44+01:00",
      "subject": "caninecommonwealth judge fix p1 leg 2: hint plate ticks cleaned, Birdsong guard hint says what to do (two lines at 1181), crafted head under",
      "agent": "lead",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "9c0d9d7",
      "time": "2026-12-12T07:20:23+01:00",
      "subject": "caninecommonwealth judge fix p1 leg 1: crafted box re-cut whole (right frame), header labels off the strap, row tags on the concept",
      "agent": "lead",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "30c823a",
      "time": "2026-12-12T07:05:32+01:00",
      "subject": "factory: judge p1.1 caninecommonwealth",
      "agent": "factory",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "d7c8d40",
      "time": "2026-12-12T07:02:10+01:00",
      "subject": "caninecommonwealth skin fix run 3 leg 2: crafted words inside the frame (overflow 20/20), handoff",
      "agent": "lead",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "bdb4410",
      "time": "2026-12-12T06:58:00+01:00",
      "subject": "caninecommonwealth skin fix run 3 leg 2: overflow fixes (crafted box 14 px frame, six rows close), ghost rows full width, phase words 16 px,",
      "agent": "lead",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "3117222",
      "time": "2026-12-12T06:54:08+01:00",
      "subject": "caninecommonwealth skin fix run 3 leg 2: concept faces (hint paws, buckle pill, bone tiles, crafted box, painted top-button icons) with word",
      "agent": "lead",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "e5bea8c",
      "time": "2026-12-12T06:49:56+01:00",
      "subject": "caninecommonwealth skin fix run 3 leg 2: every part re-cut from the repainted concept's clean plate at its painted box (leather, bone, buckl",
      "agent": "lead",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "cc70645",
      "time": "2026-12-12T06:45:47+01:00",
      "subject": "caninecommonwealth handoff: old skin-done line superseded by the repaint",
      "agent": "lead",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "ef6a4fe",
      "time": "2026-12-12T06:45:38+01:00",
      "subject": "caninecommonwealth skin fix run leg 1: handoff (concept repainted + clean plate; re-cut and CSS next)",
      "agent": "lead",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "4f5b626",
      "time": "2026-12-12T06:45:06+01:00",
      "subject": "caninecommonwealth skin fix run: clean plate of the repainted concept",
      "agent": "lead",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "beb488f",
      "time": "2026-12-12T06:43:10+01:00",
      "subject": "caninecommonwealth skin fix run: concept repainted for theme strength (dog-collar leather, brass buckle buttons, dog-tag tabs, dog-head corn",
      "agent": "lead",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "3e20338",
      "time": "2026-12-12T06:27:42+01:00",
      "subject": "factory: CLEAN hudCheck caninecommonwealth",
      "agent": "factory",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "a687105",
      "time": "2026-12-12T06:23:33+01:00",
      "subject": "caninecommonwealth HUD fix run 3: every HUD gate green (overflow 20/20, text-overlap, contrast, off tiles, tab rule), unused painted tab cut",
      "agent": "lead",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "9a5c561",
      "time": "2026-12-12T06:14:50+01:00",
      "subject": "caninecommonwealth HUD fix run 3: locked End/Undo off look, hint clear of the ornament, Department colours, one Crafted Items box, short nam",
      "agent": "lead",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "170d6d1",
      "time": "2026-12-12T05:51:15+01:00",
      "subject": "factory: CLEAN rulesCheck caninecommonwealth",
      "agent": "factory",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "9ded4c2",
      "time": "2026-12-12T05:48:50+01:00",
      "subject": "Arachnid Battle / Chameleander Quell: a cancelled clearing pick owes nothing",
      "agent": "lead",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "031dbc1",
      "time": "2026-12-12T05:48:07+01:00",
      "subject": "caninecommonwealth rules fix run: Budget and Build card paid on confirm, per-warrior Secure Funding Department, Coup marked at the end, shor",
      "agent": "lead",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "8110689",
      "time": "2026-12-12T05:43:53+01:00",
      "subject": "factory token log: fan-rules-5 croakers",
      "agent": "factory",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "5d75055",
      "time": "2026-12-12T05:43:45+01:00",
      "subject": "Merge factory/fan-rules-5 (Croakers Coven, approved)",
      "agent": "lead",
-     "branch": "factory/fan-rules-5"
+     "branch": "factory/fan-rules-3"
     },
     {
      "hash": "4d9e019",
