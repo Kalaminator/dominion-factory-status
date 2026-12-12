@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T11:20:30.783Z",
+ "generatedAt": "2026-12-12T11:30:02.129Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -213,48 +213,53 @@
   }
  ],
  "run": {
-  "id": "wf_c7d32f05-923",
-  "modified": "2026-12-12T11:20:18.916Z",
+  "id": "wf_e2242c71-446",
+  "modified": "2026-12-12T11:25:12.272Z",
   "running": 1,
-  "faction": "corvid",
+  "faction": "duchy",
   "stageDone": [
    "setup",
    "officialPrep",
    "hudCheck",
+   "stepfix",
    "wireframe",
    "quota",
-   "overlay",
-   "plate",
-   "cut",
-   "hud",
-   "skin"
+   "hud"
   ]
  },
  "now": {
-  "label": "skin:corvid:p1.2",
-  "stage": "skin",
-  "faction": "corvid",
-  "pass": 1,
-  "try": 2,
-  "phase": "Build",
+  "label": "overlay:duchy",
+  "stage": "overlay",
+  "faction": "",
+  "pass": null,
+  "try": null,
+  "phase": "Concept",
   "model": "opus",
   "running": true,
+  "start": "2026-12-12T11:25:12.269Z",
   "end": null
  },
  "scores": [
-  {
-   "stage": "hudCheck",
-   "label": "hudcheck:corvid:p1.1",
-   "pass": 1,
-   "try": 1,
-   "score": 10
-  },
   {
    "stage": "hudCheck",
    "label": "hudcheck:duchy:p1.1",
    "pass": 1,
    "try": 1,
    "score": 9
+  },
+  {
+   "stage": "hudCheck",
+   "label": "hudcheck:duchy:p1.2",
+   "pass": 1,
+   "try": 2,
+   "score": 10
+  },
+  {
+   "stage": "hudCheck",
+   "label": "hudcheck:corvid:p1.1",
+   "pass": 1,
+   "try": 1,
+   "score": 10
   }
  ],
  "factions": [
@@ -823,13 +828,13 @@
    "commit": "d83486c"
   },
   {
-   "key": "corvid",
+   "key": "duchy",
    "passes": 0,
    "commit": "",
    "state": "RUNNING"
   },
   {
-   "key": "duchy",
+   "key": "corvid",
    "passes": 0,
    "commit": "",
    "state": "RUNNING"
@@ -846,16 +851,16 @@
  "doneCount": 90,
  "recentRuns": [
   {
+   "id": "wf_e2242c71-446",
+   "modified": "2026-12-12T11:25:12.272Z",
+   "running": 1,
+   "agents": 10
+  },
+  {
    "id": "wf_c7d32f05-923",
    "modified": "2026-12-12T11:20:18.916Z",
    "running": 1,
    "agents": 12
-  },
-  {
-   "id": "wf_e2242c71-446",
-   "modified": "2026-12-12T11:00:43.778Z",
-   "running": 1,
-   "agents": 6
   },
   {
    "id": "wf_645659ed-aa5",
@@ -920,6 +925,33 @@
  ],
  "factories": [
   {
+   "id": "wf_e2242c71-446",
+   "batch": "official-1",
+   "faction": "duchy",
+   "modified": "2026-12-12T11:25:12.272Z",
+   "now": {
+    "label": "overlay:duchy",
+    "stage": "overlay",
+    "faction": "",
+    "pass": null,
+    "try": null,
+    "phase": "Concept",
+    "model": "opus",
+    "running": true,
+    "start": "2026-12-12T11:25:12.269Z",
+    "end": null
+   },
+   "stageDone": [
+    "setup",
+    "officialPrep",
+    "hudCheck",
+    "stepfix",
+    "wireframe",
+    "quota",
+    "hud"
+   ]
+  },
+  {
    "id": "wf_c7d32f05-923",
    "batch": "official-2",
    "faction": "corvid",
@@ -947,59 +979,9 @@
     "hud",
     "skin"
    ]
-  },
-  {
-   "id": "wf_e2242c71-446",
-   "batch": "official-1",
-   "faction": "duchy",
-   "modified": "2026-12-12T11:00:43.778Z",
-   "now": {
-    "label": "stepfix:duchy:p1.1",
-    "stage": "stepfix",
-    "faction": "duchy",
-    "pass": 1,
-    "try": 1,
-    "phase": "Build",
-    "model": "opus",
-    "running": true,
-    "start": "2026-12-12T11:00:43.774Z",
-    "end": null
-   },
-   "stageDone": [
-    "setup",
-    "officialPrep",
-    "hudCheck",
-    "hud"
-   ]
   }
  ],
  "agents": [
-  {
-   "label": "hud:duchy:p1.2",
-   "stage": "hud",
-   "faction": "duchy",
-   "pass": 1,
-   "try": 2,
-   "phase": "Build",
-   "model": "opus",
-   "running": false,
-   "end": "2026-12-12T10:57:28.799Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "hud:duchy:p1.1",
-   "stage": "hud",
-   "faction": "duchy",
-   "pass": 1,
-   "try": 1,
-   "phase": "Build",
-   "model": "opus",
-   "running": false,
-   "end": "2026-12-12T10:30:47.336Z",
-   "score": null,
-   "findings": 0
-  },
   {
    "label": "skin:corvid:p1.2",
    "stage": "skin",
@@ -1038,6 +1020,87 @@
    "findings": 0
   },
   {
+   "label": "hud:duchy:p1.2",
+   "stage": "hud",
+   "faction": "duchy",
+   "pass": 1,
+   "try": 2,
+   "phase": "Build",
+   "model": "opus",
+   "running": false,
+   "end": "2026-12-12T10:57:28.799Z",
+   "score": null,
+   "findings": 0
+  },
+  {
+   "label": "hud:duchy:p1.1",
+   "stage": "hud",
+   "faction": "duchy",
+   "pass": 1,
+   "try": 1,
+   "phase": "Build",
+   "model": "opus",
+   "running": false,
+   "end": "2026-12-12T10:30:47.336Z",
+   "score": null,
+   "findings": 0
+  },
+  {
+   "label": "overlay:duchy",
+   "stage": "overlay",
+   "faction": "",
+   "pass": null,
+   "try": null,
+   "phase": "Concept",
+   "model": "opus",
+   "running": true,
+   "start": "2026-12-12T11:25:12.269Z",
+   "end": null
+  },
+  {
+   "label": "quota:duchy:overlay",
+   "stage": "quota",
+   "faction": "duchy",
+   "pass": null,
+   "try": null,
+   "phase": "Review",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T11:25:03.751Z",
+   "end": "2026-12-12T11:25:12.256Z",
+   "score": null,
+   "findings": 0
+  },
+  {
+   "label": "wireframe:duchy",
+   "stage": "wireframe",
+   "faction": "",
+   "pass": null,
+   "try": null,
+   "phase": "Screenshot",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T11:24:41.654Z",
+   "end": "2026-12-12T11:25:03.747Z",
+   "score": null,
+   "findings": 0
+  },
+  {
+   "label": "hudcheck:duchy:p1.2",
+   "stage": "hudCheck",
+   "faction": "duchy",
+   "pass": 1,
+   "try": 2,
+   "phase": "Review",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T11:21:33.940Z",
+   "end": "2026-12-12T11:24:41.642Z",
+   "score": 10,
+   "pass_ok": true,
+   "findings": 0
+  },
+  {
    "label": "stepfix:duchy:p1.1",
    "stage": "stepfix",
    "faction": "duchy",
@@ -1045,9 +1108,11 @@
    "try": 1,
    "phase": "Build",
    "model": "opus",
-   "running": true,
+   "running": false,
    "start": "2026-12-12T11:00:43.774Z",
-   "end": null
+   "end": "2026-12-12T11:21:33.926Z",
+   "score": null,
+   "findings": 0
   },
   {
    "label": "cut:corvid",
@@ -4871,7 +4936,7 @@
    "list": [
     {
      "name": "factory/official-1",
-     "ahead": 3,
+     "ahead": 7,
      "date": "2026-12-12"
     },
     {
@@ -4929,7 +4994,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T11:20:30.000Z",
+    "lastRun": "2026-12-12T11:30:02.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5101,6 +5166,34 @@
     }
    ],
    "last24": [
+    {
+     "hash": "7f0a49a",
+     "time": "2026-12-12T12:25:41+01:00",
+     "subject": "duchy: theme brief",
+     "agent": "lead",
+     "branch": "factory/official-1"
+    },
+    {
+     "hash": "93545b6",
+     "time": "2026-12-12T12:25:01+01:00",
+     "subject": "duchy: wireframe shot",
+     "agent": "lead",
+     "branch": "factory/official-1"
+    },
+    {
+     "hash": "be41cb9",
+     "time": "2026-12-12T12:24:40+01:00",
+     "subject": "factory: CLEAN hudCheck duchy",
+     "agent": "factory",
+     "branch": "factory/official-1"
+    },
+    {
+     "hash": "47c6070",
+     "time": "2026-12-12T12:21:20+01:00",
+     "subject": "factory official-1 duchy: HUD step fix 1 — Price of Failure tie chosen online (Duchy seat queue) and by bot policy (Law 12.2.3)",
+     "agent": "factory",
+     "branch": "factory/official-1"
+    },
     {
      "hash": "456a728",
      "time": "2026-12-12T12:20:07+01:00",
@@ -5492,37 +5585,9 @@
      "subject": "factory: CLEAN rulesCheck caninecommonwealth",
      "agent": "factory",
      "branch": "factory/fan-rules-3"
-    },
-    {
-     "hash": "9ded4c2",
-     "time": "2026-12-12T05:48:50+01:00",
-     "subject": "Arachnid Battle / Chameleander Quell: a cancelled clearing pick owes nothing",
-     "agent": "lead",
-     "branch": "factory/fan-rules-3"
-    },
-    {
-     "hash": "031dbc1",
-     "time": "2026-12-12T05:48:07+01:00",
-     "subject": "caninecommonwealth rules fix run: Budget and Build card paid on confirm, per-warrior Secure Funding Department, Coup marked at the end, shor",
-     "agent": "lead",
-     "branch": "factory/fan-rules-3"
-    },
-    {
-     "hash": "8110689",
-     "time": "2026-12-12T05:43:53+01:00",
-     "subject": "factory token log: fan-rules-5 croakers",
-     "agent": "factory",
-     "branch": "factory/fan-rules-3"
-    },
-    {
-     "hash": "5d75055",
-     "time": "2026-12-12T05:43:45+01:00",
-     "subject": "Merge factory/fan-rules-5 (Croakers Coven, approved)",
-     "agent": "lead",
-     "branch": "factory/fan-rules-3"
     }
    ],
-   "last24Count": 164
+   "last24Count": 166
   },
   "trust": {
    "tests": {
@@ -6360,9 +6425,9 @@
   },
   "chatgpt": {
    "quota": {
-    "seen": "2026-12-12T10:57:19.970Z",
+    "seen": "2026-12-12T11:27:08.629Z",
     "primary": {
-     "usedPercent": 2,
+     "usedPercent": 3,
      "windowMinutes": 300,
      "resetsAt": "2026-12-12T15:47:16.000Z"
     },
@@ -6373,8 +6438,8 @@
     }
    },
    "calls": {
-    "today": 16,
-    "last7": 169,
+    "today": 17,
+    "last7": 170,
     "perFaction": {
      "lupine_pact": 24,
      "dragon_cult": 5,
@@ -6470,7 +6535,8 @@
      "revolution": 13,
      "workshopcat": 13,
      "spore_stratagem": 7,
-     "corvid": 3
+     "corvid": 3,
+     "duchy": 1
     },
     "failed": 15
    }
@@ -10469,10 +10535,10 @@
  "tokens": {
   "factions": {
    "other": {
-    "input": 3196,
-    "output": 889988,
-    "cacheCreate": 23445416,
-    "cacheRead": 108285526,
+    "input": 3326,
+    "output": 925317,
+    "cacheCreate": 23803995,
+    "cacheRead": 113939897,
     "stages": {
      "setup": {
       "input": 692,
@@ -10539,36 +10605,36 @@
       "total": 29192549
      },
      "hudcheck": {
-      "input": 16,
-      "output": 4590,
-      "cacheCreate": 127116,
-      "cacheRead": 353177,
-      "fresh": 131722,
-      "total": 484899
+      "input": 24,
+      "output": 6879,
+      "cacheCreate": 190812,
+      "cacheRead": 530370,
+      "fresh": 197715,
+      "total": 728085
      },
      "wireframe": {
-      "input": 12,
-      "output": 1597,
-      "cacheCreate": 45877,
-      "cacheRead": 290967,
-      "fresh": 47486,
-      "total": 338453
+      "input": 20,
+      "output": 2620,
+      "cacheCreate": 89980,
+      "cacheRead": 467303,
+      "fresh": 92620,
+      "total": 559923
      },
      "quota": {
-      "input": 8,
-      "output": 366,
-      "cacheCreate": 109270,
-      "cacheRead": 101698,
-      "fresh": 109644,
-      "total": 211342
+      "input": 12,
+      "output": 548,
+      "cacheCreate": 163886,
+      "cacheRead": 152529,
+      "fresh": 164446,
+      "total": 316975
      },
      "overlay": {
-      "input": 30,
-      "output": 6881,
-      "cacheCreate": 58302,
-      "cacheRead": 903220,
-      "fresh": 65213,
-      "total": 968433
+      "input": 48,
+      "output": 11137,
+      "cacheCreate": 111107,
+      "cacheRead": 1399792,
+      "fresh": 122292,
+      "total": 1522084
      },
      "plate": {
       "input": 14,
@@ -10587,20 +10653,20 @@
       "total": 1592434
      },
      "skin": {
-      "input": 86,
-      "output": 47900,
-      "cacheCreate": 387771,
-      "cacheRead": 4939249,
-      "fresh": 435757,
-      "total": 5375006
+      "input": 170,
+      "output": 73247,
+      "cacheCreate": 442497,
+      "cacheRead": 9379642,
+      "fresh": 515914,
+      "total": 9895556
      },
      "stepfix": {
-      "input": 72,
-      "output": 18322,
-      "cacheCreate": 169052,
-      "cacheRead": 2716213,
-      "fresh": 187446,
-      "total": 2903659
+      "input": 80,
+      "output": 20554,
+      "cacheCreate": 257685,
+      "cacheRead": 3029259,
+      "fresh": 278319,
+      "total": 3307578
      }
     },
     "runs": [
@@ -11574,17 +11640,17 @@
       "id": "wf_e2242c71-446",
       "first": "2026-12-12",
       "last": "2026-12-12",
-      "agents": 6
+      "agents": 10
      }
     ],
-    "agents": 380,
+    "agents": 384,
     "first": "2026-11-11",
     "last": "2026-12-12",
     "pictures": 0,
     "failedPictures": 0,
     "isFaction": false,
-    "fresh": 24338600,
-    "total": 132624126
+    "fresh": 24732638,
+    "total": 138672535
    },
    "caninecommonwealth": {
     "input": 4158,
@@ -31923,6 +31989,20 @@
     "first": "",
     "last": "",
     "pictures": 3,
+    "failedPictures": 0,
+    "isFaction": false
+   },
+   "duchy": {
+    "input": 0,
+    "output": 0,
+    "cacheCreate": 0,
+    "cacheRead": 0,
+    "stages": {},
+    "runs": {},
+    "agents": 0,
+    "first": "",
+    "last": "",
+    "pictures": 1,
     "failedPictures": 0,
     "isFaction": false
    }
