@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T12:40:01.033Z",
+ "generatedAt": "2026-12-12T12:50:03.125Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -214,7 +214,7 @@
  ],
  "run": {
   "id": "wf_c7d32f05-923",
-  "modified": "2026-12-12T12:22:39.690Z",
+  "modified": "2026-12-12T12:48:04.320Z",
   "running": 2,
   "faction": "corvid",
   "stageDone": [
@@ -228,20 +228,21 @@
    "cut",
    "judge",
    "stepfix",
+   "coverage",
    "hud",
    "skin"
   ]
  },
  "now": {
-  "label": "stepfix:corvid:p1.2",
-  "stage": "stepfix",
+  "label": "gates:corvid:p1",
+  "stage": "gates",
   "faction": "corvid",
-  "pass": 1,
-  "try": 1,
-  "phase": "Build",
+  "pass": null,
+  "try": null,
+  "phase": "Review",
   "model": "opus",
   "running": true,
-  "start": "2026-12-12T12:22:39.686Z",
+  "start": "2026-12-12T12:48:04.317Z",
   "end": null
  },
  "scores": [
@@ -260,6 +261,13 @@
    "score": 5.3
   },
   {
+   "stage": "judge",
+   "label": "judge:corvid:p1.2",
+   "pass": 1,
+   "try": 2,
+   "score": 7
+  },
+  {
    "stage": "hudCheck",
    "label": "hudcheck:duchy:p1.1",
    "pass": 1,
@@ -272,6 +280,13 @@
    "pass": 1,
    "try": 2,
    "score": 10
+  },
+  {
+   "stage": "judge",
+   "label": "judge:duchy:p1.1",
+   "pass": 1,
+   "try": 1,
+   "score": 6.4
   }
  ],
  "factions": [
@@ -864,15 +879,15 @@
  "recentRuns": [
   {
    "id": "wf_c7d32f05-923",
-   "modified": "2026-12-12T12:22:39.690Z",
+   "modified": "2026-12-12T12:48:04.320Z",
    "running": 2,
-   "agents": 16
+   "agents": 19
   },
   {
    "id": "wf_e2242c71-446",
-   "modified": "2026-12-12T12:22:38.695Z",
+   "modified": "2026-12-12T12:46:07.492Z",
    "running": 2,
-   "agents": 16
+   "agents": 18
   },
   {
    "id": "wf_645659ed-aa5",
@@ -940,17 +955,17 @@
    "id": "wf_c7d32f05-923",
    "batch": "official-2",
    "faction": "corvid",
-   "modified": "2026-12-12T12:22:39.690Z",
+   "modified": "2026-12-12T12:48:04.320Z",
    "now": {
-    "label": "stepfix:corvid:p1.2",
-    "stage": "stepfix",
+    "label": "gates:corvid:p1",
+    "stage": "gates",
     "faction": "corvid",
-    "pass": 1,
-    "try": 1,
-    "phase": "Build",
+    "pass": null,
+    "try": null,
+    "phase": "Review",
     "model": "opus",
     "running": true,
-    "start": "2026-12-12T12:22:39.686Z",
+    "start": "2026-12-12T12:48:04.317Z",
     "end": null
    },
    "stageDone": [
@@ -964,6 +979,7 @@
     "cut",
     "judge",
     "stepfix",
+    "coverage",
     "hud",
     "skin"
    ]
@@ -972,7 +988,7 @@
    "id": "wf_e2242c71-446",
    "batch": "official-1",
    "faction": "duchy",
-   "modified": "2026-12-12T12:22:38.695Z",
+   "modified": "2026-12-12T12:46:07.492Z",
    "now": {
     "label": "skin:duchy:p1.2",
     "stage": "skin",
@@ -994,8 +1010,9 @@
     "overlay",
     "plate",
     "cut",
-    "hud",
-    "skin"
+    "skin",
+    "judge",
+    "hud"
    ]
   }
  ],
@@ -1090,6 +1107,75 @@
    "findings": 0
   },
   {
+   "label": "gates:corvid:p1",
+   "stage": "gates",
+   "faction": "corvid",
+   "pass": null,
+   "try": null,
+   "phase": "Review",
+   "model": "opus",
+   "running": true,
+   "start": "2026-12-12T12:48:04.317Z",
+   "end": null
+  },
+  {
+   "label": "coverage:corvid:p1",
+   "stage": "coverage",
+   "faction": "corvid",
+   "pass": null,
+   "try": null,
+   "phase": "Review",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T12:47:46.884Z",
+   "end": "2026-12-12T12:48:04.305Z",
+   "score": null,
+   "pass_ok": true,
+   "findings": 0
+  },
+  {
+   "label": "stepfix:duchy:p1.1",
+   "stage": "stepfix",
+   "faction": "duchy",
+   "pass": 1,
+   "try": 2,
+   "phase": "Build",
+   "model": "opus",
+   "running": true,
+   "start": "2026-12-12T12:46:07.487Z",
+   "end": null
+  },
+  {
+   "label": "judge:corvid:p1.2",
+   "stage": "judge",
+   "faction": "corvid",
+   "pass": 1,
+   "try": 2,
+   "phase": "Review",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T12:44:49.848Z",
+   "end": "2026-12-12T12:47:46.862Z",
+   "score": 7,
+   "pass_ok": true,
+   "findings": 11
+  },
+  {
+   "label": "judge:duchy:p1.1",
+   "stage": "judge",
+   "faction": "duchy",
+   "pass": 1,
+   "try": 1,
+   "phase": "Review",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T12:43:10.220Z",
+   "end": "2026-12-12T12:46:07.475Z",
+   "score": 6.4,
+   "pass_ok": false,
+   "findings": 15
+  },
+  {
    "label": "stepfix:corvid:p1.2",
    "stage": "stepfix",
    "faction": "corvid",
@@ -1097,9 +1183,11 @@
    "try": 1,
    "phase": "Build",
    "model": "opus",
-   "running": true,
+   "running": false,
    "start": "2026-12-12T12:22:39.686Z",
-   "end": null
+   "end": "2026-12-12T12:44:49.828Z",
+   "score": null,
+   "findings": 0
   },
   {
    "label": "skin:duchy:p1.2",
@@ -1109,9 +1197,11 @@
    "try": 2,
    "phase": "Build",
    "model": "opus",
-   "running": true,
+   "running": false,
    "start": "2026-12-12T12:22:38.685Z",
-   "end": null
+   "end": "2026-12-12T12:43:10.198Z",
+   "score": null,
+   "findings": 0
   },
   {
    "label": "stepfix:corvid:p1.2",
@@ -1335,77 +1425,6 @@
    "running": false,
    "start": "2026-12-12T10:47:18.656Z",
    "end": "2026-12-12T10:56:09.215Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "quota:corvid:overlay",
-   "stage": "quota",
-   "faction": "corvid",
-   "pass": null,
-   "try": null,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T10:47:08.544Z",
-   "end": "2026-12-12T10:47:18.647Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "wireframe:corvid",
-   "stage": "wireframe",
-   "faction": "",
-   "pass": null,
-   "try": null,
-   "phase": "Screenshot",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T10:46:40.498Z",
-   "end": "2026-12-12T10:47:08.532Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "hudcheck:corvid:p1.1",
-   "stage": "hudCheck",
-   "faction": "corvid",
-   "pass": 1,
-   "try": 1,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T10:43:29.561Z",
-   "end": "2026-12-12T10:46:40.490Z",
-   "score": 10,
-   "pass_ok": true,
-   "findings": 0
-  },
-  {
-   "label": "officialPrep:corvid",
-   "stage": "officialPrep",
-   "faction": "",
-   "pass": null,
-   "try": null,
-   "phase": "Read",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T09:59:54.490Z",
-   "end": "2026-12-12T10:11:04.450Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "officialPrep:duchy",
-   "stage": "officialPrep",
-   "faction": "",
-   "pass": null,
-   "try": null,
-   "phase": "Read",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T09:59:53.616Z",
-   "end": "2026-12-12T10:11:19.461Z",
    "score": null,
    "findings": 0
   }
@@ -5065,12 +5084,12 @@
    "list": [
     {
      "name": "factory/official-1",
-     "ahead": 15,
+     "ahead": 17,
      "date": "2026-12-12"
     },
     {
      "name": "factory/official-2",
-     "ahead": 19,
+     "ahead": 21,
      "date": "2026-12-12"
     },
     {
@@ -5123,7 +5142,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T12:40:00.000Z",
+    "lastRun": "2026-12-12T12:50:03.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5295,6 +5314,34 @@
     }
    ],
    "last24": [
+    {
+     "hash": "f15caca",
+     "time": "2026-12-12T13:47:39+01:00",
+     "subject": "factory: judge p1.2 corvid",
+     "agent": "factory",
+     "branch": "factory/official-2"
+    },
+    {
+     "hash": "1e4d08d",
+     "time": "2026-12-12T13:45:58+01:00",
+     "subject": "factory: judge p1.1 duchy",
+     "agent": "factory",
+     "branch": "factory/official-1"
+    },
+    {
+     "hash": "b607ceb",
+     "time": "2026-12-12T13:44:38+01:00",
+     "subject": "corvid skin: judge p1.1 step fix leg 2: phase pill + hint banner re-cut at painted boxes, End/Undo on their painted boxes, tab/phase/offline",
+     "agent": "lead",
+     "branch": "factory/official-2"
+    },
+    {
+     "hash": "d765c21",
+     "time": "2026-12-12T13:42:58+01:00",
+     "subject": "duchy skin leg 3: handoff, SKIN BUILD: DONE (hint font-bound, tabs rule-bound: bottom edge)",
+     "agent": "lead",
+     "branch": "factory/official-1"
+    },
     {
      "hash": "638d925",
      "time": "2026-12-12T13:34:43+01:00",
@@ -5686,37 +5733,9 @@
      "subject": "caninecommonwealth theme fix p1: title tabs on the concept's dog-collar strap, round brass-rimmed icon medallions, bone tiles and locked foo",
      "agent": "lead",
      "branch": "factory/fan-rules-3"
-    },
-    {
-     "hash": "4c81c23",
-     "time": "2026-12-12T08:03:21+01:00",
-     "subject": "factory: judge p1.2 caninecommonwealth",
-     "agent": "factory",
-     "branch": "factory/fan-rules-3"
-    },
-    {
-     "hash": "4b609cf",
-     "time": "2026-12-12T08:03:05+01:00",
-     "subject": "Revert \"caninecommonwealth judge fix p1 leg 1: crafted box re-cut whole (right frame), header labels off the strap, row tags on the concept\"",
-     "agent": "lead",
-     "branch": "factory/fan-rules-3"
-    },
-    {
-     "hash": "e8e75af",
-     "time": "2026-12-12T08:03:05+01:00",
-     "subject": "Revert \"caninecommonwealth judge fix p1 leg 2: hint plate ticks cleaned, Birdsong guard hint says what to do (two lines at 1181), crafted he",
-     "agent": "lead",
-     "branch": "factory/fan-rules-3"
-    },
-    {
-     "hash": "99965e6",
-     "time": "2026-12-12T07:59:44+01:00",
-     "subject": "caninecommonwealth judge fix p1 leg 2: hint plate ticks cleaned, Birdsong guard hint says what to do (two lines at 1181), crafted head under",
-     "agent": "lead",
-     "branch": "factory/fan-rules-3"
     }
    ],
-   "last24Count": 180
+   "last24Count": 184
   },
   "trust": {
    "tests": {
@@ -10637,10 +10656,10 @@
  "tokens": {
   "factions": {
    "other": {
-    "input": 4092,
-    "output": 1201484,
-    "cacheCreate": 25355016,
-    "cacheRead": 154723630,
+    "input": 4194,
+    "output": 1235872,
+    "cacheCreate": 25965616,
+    "cacheRead": 158676419,
     "stages": {
      "setup": {
       "input": 692,
@@ -10755,28 +10774,44 @@
       "total": 4150289
      },
      "skin": {
-      "input": 564,
-      "output": 220687,
-      "cacheCreate": 1251734,
-      "cacheRead": 33521014,
-      "fresh": 1472985,
-      "total": 34993999
+      "input": 576,
+      "output": 224981,
+      "cacheCreate": 1418736,
+      "cacheRead": 34342512,
+      "fresh": 1644293,
+      "total": 35986805
      },
      "judge": {
-      "input": 12,
-      "output": 3646,
-      "cacheCreate": 66336,
-      "cacheRead": 305351,
-      "fresh": 69994,
-      "total": 375345
+      "input": 34,
+      "output": 11170,
+      "cacheCreate": 183895,
+      "cacheRead": 858343,
+      "fresh": 195099,
+      "total": 1053442
      },
      "stepfix": {
-      "input": 348,
-      "output": 126100,
-      "cacheCreate": 760473,
-      "cacheRead": 16414130,
-      "fresh": 886921,
-      "total": 17301051
+      "input": 410,
+      "output": 147736,
+      "cacheCreate": 991069,
+      "cacheRead": 18928564,
+      "fresh": 1139215,
+      "total": 20067779
+     },
+     "coverage": {
+      "input": 4,
+      "output": 334,
+      "cacheCreate": 55470,
+      "cacheRead": 51433,
+      "fresh": 55808,
+      "total": 107241
+     },
+     "gates": {
+      "input": 2,
+      "output": 600,
+      "cacheCreate": 39973,
+      "cacheRead": 12432,
+      "fresh": 40575,
+      "total": 53007
      }
     },
     "runs": [
@@ -11744,23 +11779,23 @@
       "id": "wf_c7d32f05-923",
       "first": "2026-12-12",
       "last": "2026-12-12",
-      "agents": 16
+      "agents": 19
      },
      {
       "id": "wf_e2242c71-446",
       "first": "2026-12-12",
       "last": "2026-12-12",
-      "agents": 16
+      "agents": 18
      }
     ],
-    "agents": 394,
+    "agents": 399,
     "first": "2026-11-11",
     "last": "2026-12-12",
     "pictures": 0,
     "failedPictures": 0,
     "isFaction": false,
-    "fresh": 26560592,
-    "total": 181284222
+    "fresh": 27205682,
+    "total": 185882101
    },
    "caninecommonwealth": {
     "input": 4158,
