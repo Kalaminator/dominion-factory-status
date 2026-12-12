@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T05:10:43.015Z",
+ "generatedAt": "2026-12-12T05:20:43.034Z",
  "stages": [
   {
    "id": "reader",
@@ -4650,7 +4650,7 @@
    "list": [
     {
      "name": "factory/fan-rules-5",
-     "ahead": 2,
+     "ahead": 3,
      "date": "2026-12-12"
     },
     {
@@ -4708,7 +4708,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T05:10:42.000Z",
+    "lastRun": "2026-12-12T05:20:42.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4880,6 +4880,13 @@
     }
    ],
    "last24": [
+    {
+     "hash": "9a5c561",
+     "time": "2026-12-12T06:14:50+01:00",
+     "subject": "caninecommonwealth HUD fix run 3: locked End/Undo off look, hint clear of the ornament, Department colours, one Crafted Items box, short nam",
+     "agent": "lead",
+     "branch": "factory/fan-rules-5"
+    },
     {
      "hash": "170d6d1",
      "time": "2026-12-12T05:51:15+01:00",
@@ -5292,16 +5299,9 @@
      "subject": "factory: bristling judge p1.1 leg 1: every COVERED text closed (suit labels on cut pills, FAN on its chip, hint-plain parchment, right heade",
      "agent": "factory",
      "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "424195f",
-     "time": "2026-12-12T02:56:12+01:00",
-     "subject": "factory: collegiumalfaromancy approval confirmed by final approver (fan-rules-3 pass 1)",
-     "agent": "factory",
-     "branch": "factory/fan-rules-1"
     }
    ],
-   "last24Count": 109
+   "last24Count": 110
   },
   "trust": {
    "tests": {
@@ -11092,10 +11092,10 @@
     "total": 80675828
    },
    "caninecommonwealth": {
-    "input": 3240,
-    "output": 903799,
-    "cacheCreate": 16635517,
-    "cacheRead": 153832685,
+    "input": 3258,
+    "output": 909340,
+    "cacheCreate": 16644239,
+    "cacheRead": 155389620,
     "stages": {
      "reader": {
       "input": 74,
@@ -11130,12 +11130,12 @@
       "total": 15445883
      },
      "hud": {
-      "input": 464,
-      "output": 121766,
-      "cacheCreate": 3359164,
-      "cacheRead": 25746424,
-      "fresh": 3481394,
-      "total": 29227818
+      "input": 482,
+      "output": 127307,
+      "cacheCreate": 3367886,
+      "cacheRead": 27303359,
+      "fresh": 3495675,
+      "total": 30799034
      },
      "hudcheck": {
       "input": 92,
@@ -11308,8 +11308,8 @@
     "pictures": 4,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 17542556,
-    "total": 171375241
+    "fresh": 17556837,
+    "total": 172946457
    },
    "order_of_the_scale": {
     "input": 2022,
