@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T13:27:02.516Z",
+ "generatedAt": "2026-12-12T13:30:17.968Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -213,42 +213,46 @@
   }
  ],
  "run": {
-  "id": "wf_e2242c71-446",
-  "modified": "2026-12-12T13:24:49.955Z",
+  "id": "wf_fd57416a-362",
+  "modified": "2026-12-12T13:29:35.872Z",
   "running": 1,
-  "faction": "duchy",
+  "faction": "nomads",
   "stageDone": [
    "setup",
-   "officialPrep",
-   "hudCheck",
-   "stepfix",
-   "wireframe",
-   "quota",
-   "overlay",
-   "plate",
-   "cut",
-   "skin",
-   "judge",
-   "coverage",
-   "gates",
-   "code",
-   "ux",
-   "hud"
+   "reader",
+   "theme",
+   "rules",
+   "rulesCheck",
+   "stepfix"
   ]
  },
  "now": {
-  "label": "rules:duchy:p1",
-  "stage": "rules",
-  "faction": "duchy",
-  "pass": null,
-  "try": null,
-  "phase": "Review",
+  "label": "stepfix:nomads:p1.1",
+  "stage": "stepfix",
+  "faction": "nomads",
+  "pass": 1,
+  "try": 2,
+  "phase": "Build",
   "model": "opus",
   "running": true,
-  "start": "2026-12-12T13:22:13.321Z",
+  "start": "2026-12-12T13:29:35.871Z",
   "end": null
  },
  "scores": [
+  {
+   "stage": "rulesCheck",
+   "label": "rulescheck:nomads:p1.1",
+   "pass": 1,
+   "try": 1,
+   "score": 7
+  },
+  {
+   "stage": "rulesCheck",
+   "label": "rulescheck:nomads:p1.2",
+   "pass": 1,
+   "try": 2,
+   "score": 7.8
+  },
   {
    "stage": "hudCheck",
    "label": "hudcheck:duchy:p1.1",
@@ -290,13 +294,6 @@
    "pass": null,
    "try": null,
    "score": 6
-  },
-  {
-   "stage": "rulesCheck",
-   "label": "rulescheck:nomads:p1.1",
-   "pass": 1,
-   "try": 1,
-   "score": 7
   }
  ],
  "factions": [
@@ -887,16 +884,22 @@
  "doneCount": 91,
  "recentRuns": [
   {
+   "id": "wf_fd57416a-362",
+   "modified": "2026-12-12T13:29:35.872Z",
+   "running": 1,
+   "agents": 8
+  },
+  {
+   "id": "wf_330f1487-88f",
+   "modified": "2026-12-12T13:27:39.829Z",
+   "running": 1,
+   "agents": 1
+  },
+  {
    "id": "wf_e2242c71-446",
    "modified": "2026-12-12T13:24:49.955Z",
    "running": 1,
    "agents": 24
-  },
-  {
-   "id": "wf_fd57416a-362",
-   "modified": "2026-12-12T13:21:27.516Z",
-   "running": 1,
-   "agents": 6
   },
   {
    "id": "wf_c7d32f05-923",
@@ -951,15 +954,54 @@
    "modified": "2026-12-08T16:39:50.831Z",
    "running": 0,
    "agents": 32
-  },
-  {
-   "id": "wf_1fe0f881-74b",
-   "modified": "2026-12-08T14:58:55.897Z",
-   "running": 0,
-   "agents": 15
   }
  ],
  "factories": [
+  {
+   "id": "wf_fd57416a-362",
+   "batch": "fan-rules-3",
+   "faction": "nomads",
+   "modified": "2026-12-12T13:29:35.872Z",
+   "now": {
+    "label": "stepfix:nomads:p1.1",
+    "stage": "stepfix",
+    "faction": "nomads",
+    "pass": 1,
+    "try": 2,
+    "phase": "Build",
+    "model": "opus",
+    "running": true,
+    "start": "2026-12-12T13:29:35.871Z",
+    "end": null
+   },
+   "stageDone": [
+    "setup",
+    "reader",
+    "theme",
+    "rules",
+    "rulesCheck",
+    "stepfix"
+   ]
+  },
+  {
+   "id": "wf_330f1487-88f",
+   "batch": "official-2",
+   "faction": "",
+   "modified": "2026-12-12T13:27:39.829Z",
+   "now": {
+    "label": "setup:official-2",
+    "stage": "setup",
+    "faction": "",
+    "pass": null,
+    "try": null,
+    "phase": "Setup",
+    "model": "opus",
+    "running": true,
+    "start": "2026-12-12T13:27:39.826Z",
+    "end": null
+   },
+   "stageDone": []
+  },
   {
    "id": "wf_e2242c71-446",
    "batch": "official-1",
@@ -994,31 +1036,6 @@
     "code",
     "ux",
     "hud"
-   ]
-  },
-  {
-   "id": "wf_fd57416a-362",
-   "batch": "fan-rules-3",
-   "faction": "nomads",
-   "modified": "2026-12-12T13:21:27.516Z",
-   "now": {
-    "label": "stepfix:nomads:p1.1",
-    "stage": "stepfix",
-    "faction": "nomads",
-    "pass": 1,
-    "try": 1,
-    "phase": "Build",
-    "model": "opus",
-    "running": true,
-    "start": "2026-12-12T13:21:27.512Z",
-    "end": null
-   },
-   "stageDone": [
-    "setup",
-    "reader",
-    "theme",
-    "rules",
-    "rulesCheck"
    ]
   }
  ],
@@ -1061,6 +1078,45 @@
    "end": "2026-12-12T10:30:47.336Z",
    "score": null,
    "findings": 0
+  },
+  {
+   "label": "stepfix:nomads:p1.1",
+   "stage": "stepfix",
+   "faction": "nomads",
+   "pass": 1,
+   "try": 2,
+   "phase": "Build",
+   "model": "opus",
+   "running": true,
+   "start": "2026-12-12T13:29:35.871Z",
+   "end": null
+  },
+  {
+   "label": "setup:official-2",
+   "stage": "setup",
+   "faction": "",
+   "pass": null,
+   "try": null,
+   "phase": "Setup",
+   "model": "opus",
+   "running": true,
+   "start": "2026-12-12T13:27:39.826Z",
+   "end": null
+  },
+  {
+   "label": "rulescheck:nomads:p1.2",
+   "stage": "rulesCheck",
+   "faction": "nomads",
+   "pass": 1,
+   "try": 2,
+   "phase": "Review",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T13:27:06.553Z",
+   "end": "2026-12-12T13:29:35.861Z",
+   "score": 7.8,
+   "pass_ok": false,
+   "findings": 5
   },
   {
    "label": "ux:duchy:p1",
@@ -1112,9 +1168,11 @@
    "try": 1,
    "phase": "Build",
    "model": "opus",
-   "running": true,
+   "running": false,
    "start": "2026-12-12T13:21:27.512Z",
-   "end": null
+   "end": "2026-12-12T13:27:06.538Z",
+   "score": null,
+   "findings": 0
   },
   {
    "label": "rulescheck:nomads:p1.1",
@@ -1400,32 +1458,6 @@
    "score": 9,
    "pass_ok": false,
    "findings": 1
-  },
-  {
-   "label": "officialPrep:duchy",
-   "stage": "officialPrep",
-   "faction": "",
-   "pass": null,
-   "try": null,
-   "phase": "Read",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T09:59:53.616Z",
-   "end": "2026-12-12T10:11:19.461Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "setup:official-1",
-   "stage": "setup",
-   "faction": "",
-   "pass": null,
-   "try": null,
-   "phase": "Setup",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T09:59:49.204Z",
-   "end": "2026-12-12T09:59:53.610Z"
   }
  ],
  "elements": [
@@ -5088,7 +5120,7 @@
     },
     {
      "name": "factory/official-1",
-     "ahead": 20,
+     "ahead": 21,
      "date": "2026-12-12"
     },
     {
@@ -5141,8 +5173,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T13:20:15.000Z",
-    "nextRun": "2026-12-12T13:30:00.000Z",
+    "lastRun": "2026-12-12T13:30:17.000Z",
+    "nextRun": null,
     "lastNote": null
    },
    {
@@ -5314,11 +5346,18 @@
    ],
    "last24": [
     {
+     "hash": "c4749e5",
+     "time": "2026-12-12T14:30:13+01:00",
+     "subject": "factory: CLEAN rulesReview duchy",
+     "agent": "factory",
+     "branch": "factory/official-1"
+    },
+    {
      "hash": "b70c428",
      "time": "2026-12-12T14:27:02+01:00",
      "subject": "factory: token log official-2 corvid",
      "agent": "factory",
-     "branch": "main"
+     "branch": "factory/official-2"
     },
     {
      "hash": "c97c0b1",
@@ -5339,7 +5378,7 @@
      "time": "2026-12-12T14:26:26+01:00",
      "subject": "corvid: test that Draw after Exert draws nothing (Law 13.6.1)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "factory/official-2"
     },
     {
      "hash": "085f583",
@@ -5360,7 +5399,7 @@
      "time": "2026-12-12T14:18:22+01:00",
      "subject": "Merge factory/official-2 (Corvid Conspiracy, approved)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "factory/official-2"
     },
     {
      "hash": "6541095",
@@ -5725,16 +5764,9 @@
      "subject": "factory official-2: corvid ability ledger + brief",
      "agent": "factory",
      "branch": "factory/official-2"
-    },
-    {
-     "hash": "19ce997",
-     "time": "2026-12-12T11:09:55+01:00",
-     "subject": "engine: undo, online, replay carry a moving clearing (Gargantuan plan step 2, E6)",
-     "agent": "lead",
-     "branch": "factory/fan-rules-3"
     }
    ],
-   "last24Count": 198
+   "last24Count": 199
   },
   "trust": {
    "tests": {
@@ -10655,10 +10687,10 @@
  "tokens": {
   "factions": {
    "other": {
-    "input": 3474,
-    "output": 975950,
-    "cacheCreate": 24111733,
-    "cacheRead": 119194154,
+    "input": 3502,
+    "output": 983084,
+    "cacheCreate": 24255874,
+    "cacheRead": 120302611,
     "stages": {
      "setup": {
       "input": 696,
@@ -10813,12 +10845,12 @@
       "total": 230913
      },
      "rules": {
-      "input": 8,
-      "output": 1773,
-      "cacheCreate": 63628,
-      "cacheRead": 188796,
-      "fresh": 65409,
-      "total": 254205
+      "input": 34,
+      "output": 8638,
+      "cacheCreate": 151961,
+      "cacheRead": 1297253,
+      "fresh": 160633,
+      "total": 1457886
      },
      "code": {
       "input": 12,
@@ -10835,9 +10867,23 @@
       "cacheRead": 2798611,
       "fresh": 98675,
       "total": 2897286
+     },
+     "approve": {
+      "input": 2,
+      "output": 269,
+      "cacheCreate": 55808,
+      "cacheRead": 0,
+      "fresh": 56079,
+      "total": 56079
      }
     },
     "runs": [
+     {
+      "id": "wf_330f1487-88f",
+      "first": "",
+      "last": "",
+      "agents": 1
+     },
      {
       "id": "wf_444a6e5e-7b0",
       "first": "2026-11-11",
@@ -11808,7 +11854,7 @@
       "id": "wf_e2242c71-446",
       "first": "2026-12-12",
       "last": "2026-12-12",
-      "agents": 24
+      "agents": 25
      },
      {
       "id": "wf_fd57416a-362",
@@ -11817,14 +11863,14 @@
       "agents": 1
      }
     ],
-    "agents": 389,
+    "agents": 391,
     "first": "2026-11-11",
     "last": "2026-12-12",
     "pictures": 0,
     "failedPictures": 0,
     "isFaction": false,
-    "fresh": 25091157,
-    "total": 144285311
+    "fresh": 25242460,
+    "total": 145545071
    },
    "caninecommonwealth": {
     "input": 4158,
@@ -13151,10 +13197,10 @@
     "total": 109623268
    },
    "nomads": {
-    "input": 406,
-    "output": 159851,
-    "cacheCreate": 871815,
-    "cacheRead": 20904358,
+    "input": 476,
+    "output": 179981,
+    "cacheCreate": 1022220,
+    "cacheRead": 23926610,
     "stages": {
      "reader": {
       "input": 64,
@@ -13189,20 +13235,20 @@
       "total": 265051
      },
      "rulescheck": {
-      "input": 66,
-      "output": 17543,
-      "cacheCreate": 161453,
-      "cacheRead": 2817021,
-      "fresh": 179062,
-      "total": 2996083
+      "input": 112,
+      "output": 32551,
+      "cacheCreate": 237197,
+      "cacheRead": 5054917,
+      "fresh": 269860,
+      "total": 5324777
      },
      "stepfix": {
-      "input": 90,
-      "output": 22474,
-      "cacheCreate": 103273,
-      "cacheRead": 4156736,
-      "fresh": 125837,
-      "total": 4282573
+      "input": 114,
+      "output": 27596,
+      "cacheCreate": 177934,
+      "cacheRead": 4941092,
+      "fresh": 205644,
+      "total": 5146736
      }
     },
     "runs": [
@@ -13216,17 +13262,17 @@
       "id": "wf_fd57416a-362",
       "first": "2026-12-12",
       "last": "2026-12-12",
-      "agents": 6
+      "agents": 7
      }
     ],
-    "agents": 11,
+    "agents": 12,
     "first": "2026-11-27",
     "last": "2026-12-12",
     "pictures": 0,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 1032072,
-    "total": 21936430
+    "fresh": 1202677,
+    "total": 25129287
    },
    "eyriesend": {
     "input": 2630,
