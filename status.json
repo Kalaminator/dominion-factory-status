@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T10:00:43.048Z",
+ "generatedAt": "2026-12-12T10:10:43.060Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -4631,7 +4631,7 @@
    "list": [
     {
      "name": "factory/nomads-parked",
-     "ahead": 7,
+     "ahead": 9,
      "date": "2026-12-12"
     },
     {
@@ -4684,7 +4684,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T10:00:42.000Z",
+    "lastRun": "2026-12-12T10:10:42.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4695,8 +4695,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T09:35:42.000Z",
-    "nextRun": "2026-12-12T10:05:00.000Z",
+    "lastRun": "2026-12-12T10:05:42.000Z",
+    "nextRun": "2026-12-12T10:35:00.000Z",
     "lastNote": null
    },
    {
@@ -4856,6 +4856,20 @@
     }
    ],
    "last24": [
+    {
+     "hash": "19ce997",
+     "time": "2026-12-12T11:09:55+01:00",
+     "subject": "engine: undo, online, replay carry a moving clearing (Gargantuan plan step 2, E6)",
+     "agent": "lead",
+     "branch": "factory/nomads-parked"
+    },
+    {
+     "hash": "f77a19f",
+     "time": "2026-12-12T11:04:09+01:00",
+     "subject": "engine: a clearing that moves (Gargantuan plan step 1, E1-E5, E7)",
+     "agent": "lead",
+     "branch": "factory/nomads-parked"
+    },
     {
      "hash": "1cbfe86",
      "time": "2026-12-12T10:59:08+01:00",
@@ -5261,23 +5275,9 @@
      "subject": "croakers skin leg 2: row tag + action tiles on the concept's painted boxes, narrower hint plate (panel-judge row-tag 40->82, action-card 66-",
      "agent": "lead",
      "branch": "factory/fan-rules-5"
-    },
-    {
-     "hash": "34ad1f2",
-     "time": "2026-12-12T04:38:34+01:00",
-     "subject": "factory: CLEAN hudCheck arachnid",
-     "agent": "factory",
-     "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "9e19799",
-     "time": "2026-12-12T04:37:33+01:00",
-     "subject": "croakers skin leg 1: hint plate rims, Items pill 1:1 ends, phone fits; overflow 20/20, accent 1.28%, theme-judge PASS 8; handoff",
-     "agent": "lead",
-     "branch": "factory/fan-rules-5"
     }
    ],
-   "last24Count": 139
+   "last24Count": 141
   },
   "trust": {
    "tests": {
@@ -10070,10 +10070,10 @@
  "tokens": {
   "factions": {
    "other": {
-    "input": 2378,
-    "output": 606195,
-    "cacheCreate": 20951854,
-    "cacheRead": 63069723,
+    "input": 2474,
+    "output": 644685,
+    "cacheCreate": 21251714,
+    "cacheRead": 68548332,
     "stages": {
      "setup": {
       "input": 692,
@@ -10124,12 +10124,12 @@
       "total": 19369656
      },
      "officialPrep": {
-      "input": 90,
-      "output": 11178,
-      "cacheCreate": 187479,
-      "cacheRead": 3370621,
-      "fresh": 198747,
-      "total": 3569368
+      "input": 186,
+      "output": 49668,
+      "cacheCreate": 487339,
+      "cacheRead": 8849230,
+      "fresh": 537193,
+      "total": 9386423
      }
     },
     "runs": [
@@ -11112,8 +11112,8 @@
     "pictures": 0,
     "failedPictures": 0,
     "isFaction": false,
-    "fresh": 21560427,
-    "total": 84630150
+    "fresh": 21898873,
+    "total": 90447205
    },
    "caninecommonwealth": {
     "input": 4158,
