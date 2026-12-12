@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T10:30:43.041Z",
+ "generatedAt": "2026-12-12T10:40:43.023Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -214,20 +214,21 @@
  ],
  "run": {
   "id": "wf_e2242c71-446",
-  "modified": "2026-12-12T10:11:19.482Z",
+  "modified": "2026-12-12T10:30:47.353Z",
   "running": 1,
   "faction": "duchy",
   "stageDone": [
    "setup",
-   "officialPrep"
+   "officialPrep",
+   "hud"
   ]
  },
  "now": {
-  "label": "hud:duchy:p1.1",
+  "label": "hud:duchy:p1.2",
   "stage": "hud",
   "faction": "duchy",
   "pass": 1,
-  "try": 1,
+  "try": 2,
   "phase": "Build",
   "model": "opus",
   "running": true,
@@ -824,9 +825,9 @@
  "recentRuns": [
   {
    "id": "wf_e2242c71-446",
-   "modified": "2026-12-12T10:11:19.482Z",
+   "modified": "2026-12-12T10:30:47.353Z",
    "running": 1,
-   "agents": 3
+   "agents": 4
   },
   {
    "id": "wf_c7d32f05-923",
@@ -900,13 +901,13 @@
    "id": "wf_e2242c71-446",
    "batch": "official-1",
    "faction": "duchy",
-   "modified": "2026-12-12T10:11:19.482Z",
+   "modified": "2026-12-12T10:30:47.353Z",
    "now": {
-    "label": "hud:duchy:p1.1",
+    "label": "hud:duchy:p1.2",
     "stage": "hud",
     "faction": "duchy",
     "pass": 1,
-    "try": 1,
+    "try": 2,
     "phase": "Build",
     "model": "opus",
     "running": true,
@@ -914,7 +915,8 @@
    },
    "stageDone": [
     "setup",
-    "officialPrep"
+    "officialPrep",
+    "hud"
    ]
   },
   {
@@ -952,6 +954,17 @@
    "end": null
   },
   {
+   "label": "hud:duchy:p1.2",
+   "stage": "hud",
+   "faction": "duchy",
+   "pass": 1,
+   "try": 2,
+   "phase": "Build",
+   "model": "opus",
+   "running": true,
+   "end": null
+  },
+  {
    "label": "hud:duchy:p1.1",
    "stage": "hud",
    "faction": "duchy",
@@ -959,8 +972,10 @@
    "try": 1,
    "phase": "Build",
    "model": "opus",
-   "running": true,
-   "end": null
+   "running": false,
+   "end": "2026-12-12T10:30:47.336Z",
+   "score": null,
+   "findings": 0
   },
   {
    "label": "officialPrep:corvid",
@@ -4670,7 +4685,7 @@
    "list": [
     {
      "name": "factory/nomads-parked",
-     "ahead": 10,
+     "ahead": 11,
      "date": "2026-12-12"
     },
     {
@@ -4733,7 +4748,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T10:30:42.000Z",
+    "lastRun": "2026-12-12T10:40:42.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4744,8 +4759,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T10:05:42.000Z",
-    "nextRun": "2026-12-12T10:35:00.000Z",
+    "lastRun": "2026-12-12T10:35:02.000Z",
+    "nextRun": "2026-12-12T11:05:00.000Z",
     "lastNote": null
    },
    {
@@ -4905,6 +4920,13 @@
     }
    ],
    "last24": [
+    {
+     "hash": "20962fb",
+     "time": "2026-12-12T11:31:58+01:00",
+     "subject": "nomads: Gargantuan render, the Tortoise bridges its clearing and the shell (Gargantuan plan step 4)",
+     "agent": "lead",
+     "branch": "factory/nomads-parked"
+    },
     {
      "hash": "5099ae4",
      "time": "2026-12-12T11:30:36+01:00",
@@ -5317,16 +5339,9 @@
      "subject": "factory skin fix run arachnid (fan-rules-1): accent off bare labels (state head, items rim), concept theme-judge PASS, handoff",
      "agent": "factory",
      "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "4ef9c68",
-     "time": "2026-12-12T04:59:56+01:00",
-     "subject": "factory: judge croakers p1.1",
-     "agent": "factory",
-     "branch": "factory/fan-rules-5"
     }
    ],
-   "last24Count": 145
+   "last24Count": 146
   },
   "trust": {
    "tests": {
@@ -10119,10 +10134,10 @@
  "tokens": {
   "factions": {
    "other": {
-    "input": 2718,
-    "output": 733675,
-    "cacheCreate": 21900780,
-    "cacheRead": 83075448,
+    "input": 2868,
+    "output": 776249,
+    "cacheCreate": 22025986,
+    "cacheRead": 93528614,
     "stages": {
      "setup": {
       "input": 692,
@@ -10181,12 +10196,12 @@
       "total": 10095707
      },
      "hud": {
-      "input": 234,
-      "output": 83066,
-      "cacheCreate": 641841,
-      "cacheRead": 13830991,
-      "fresh": 725141,
-      "total": 14556132
+      "input": 384,
+      "output": 125640,
+      "cacheCreate": 767047,
+      "cacheRead": 24284157,
+      "fresh": 893071,
+      "total": 25177228
      }
     },
     "runs": [
@@ -11169,8 +11184,8 @@
     "pictures": 0,
     "failedPictures": 0,
     "isFaction": false,
-    "fresh": 22637173,
-    "total": 105712621
+    "fresh": 22805103,
+    "total": 116333717
    },
    "caninecommonwealth": {
     "input": 4158,
