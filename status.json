@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T05:40:43.023Z",
+ "generatedAt": "2026-12-12T05:50:00.124Z",
  "stages": [
   {
    "id": "reader",
@@ -207,7 +207,7 @@
  ],
  "run": {
   "id": "wf_645659ed-aa5",
-  "modified": "2026-12-12T05:28:17.740Z",
+  "modified": "2026-12-12T05:45:56.002Z",
   "running": 1,
   "faction": "caninecommonwealth",
   "stageDone": [
@@ -222,15 +222,16 @@
    "overlay",
    "plate",
    "cut",
-   "hud"
+   "hud",
+   "skin"
   ]
  },
  "now": {
-  "label": "skin:caninecommonwealth:p1.1",
+  "label": "skin:caninecommonwealth:p1.2",
   "stage": "skin",
   "faction": "caninecommonwealth",
   "pass": 1,
-  "try": 1,
+  "try": 2,
   "phase": "Build",
   "model": "opus",
   "running": true,
@@ -830,9 +831,9 @@
  "recentRuns": [
   {
    "id": "wf_645659ed-aa5",
-   "modified": "2026-12-12T05:28:17.740Z",
+   "modified": "2026-12-12T05:45:56.002Z",
    "running": 1,
-   "agents": 14
+   "agents": 15
   },
   {
    "id": "wf_51776594-92b",
@@ -906,13 +907,13 @@
    "id": "wf_645659ed-aa5",
    "batch": "fan-rules-5",
    "faction": "caninecommonwealth",
-   "modified": "2026-12-12T05:28:17.740Z",
+   "modified": "2026-12-12T05:45:56.002Z",
    "now": {
-    "label": "skin:caninecommonwealth:p1.1",
+    "label": "skin:caninecommonwealth:p1.2",
     "stage": "skin",
     "faction": "caninecommonwealth",
     "pass": 1,
-    "try": 1,
+    "try": 2,
     "phase": "Build",
     "model": "opus",
     "running": true,
@@ -930,11 +931,23 @@
     "overlay",
     "plate",
     "cut",
-    "hud"
+    "hud",
+    "skin"
    ]
   }
  ],
  "agents": [
+  {
+   "label": "skin:caninecommonwealth:p1.2",
+   "stage": "skin",
+   "faction": "caninecommonwealth",
+   "pass": 1,
+   "try": 2,
+   "phase": "Build",
+   "model": "opus",
+   "running": true,
+   "end": null
+  },
   {
    "label": "skin:caninecommonwealth:p1.1",
    "stage": "skin",
@@ -943,8 +956,10 @@
    "try": 1,
    "phase": "Build",
    "model": "opus",
-   "running": true,
-   "end": null
+   "running": false,
+   "end": "2026-12-12T05:45:55.990Z",
+   "score": null,
+   "findings": 0
   },
   {
    "label": "hud:caninecommonwealth:p1.1",
@@ -4783,7 +4798,7 @@
    "list": [
     {
      "name": "factory/fan-rules-5",
-     "ahead": 5,
+     "ahead": 10,
      "date": "2026-12-12"
     },
     {
@@ -4841,7 +4856,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T05:40:42.000Z",
+    "lastRun": "2026-12-12T05:50:00.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5013,6 +5028,41 @@
     }
    ],
    "last24": [
+    {
+     "hash": "e5bea8c",
+     "time": "2026-12-12T06:49:56+01:00",
+     "subject": "caninecommonwealth skin fix run 3 leg 2: every part re-cut from the repainted concept's clean plate at its painted box (leather, bone, buckl",
+     "agent": "lead",
+     "branch": "factory/fan-rules-5"
+    },
+    {
+     "hash": "cc70645",
+     "time": "2026-12-12T06:45:47+01:00",
+     "subject": "caninecommonwealth handoff: old skin-done line superseded by the repaint",
+     "agent": "lead",
+     "branch": "factory/fan-rules-5"
+    },
+    {
+     "hash": "ef6a4fe",
+     "time": "2026-12-12T06:45:38+01:00",
+     "subject": "caninecommonwealth skin fix run leg 1: handoff (concept repainted + clean plate; re-cut and CSS next)",
+     "agent": "lead",
+     "branch": "factory/fan-rules-5"
+    },
+    {
+     "hash": "4f5b626",
+     "time": "2026-12-12T06:45:06+01:00",
+     "subject": "caninecommonwealth skin fix run: clean plate of the repainted concept",
+     "agent": "lead",
+     "branch": "factory/fan-rules-5"
+    },
+    {
+     "hash": "beb488f",
+     "time": "2026-12-12T06:43:10+01:00",
+     "subject": "caninecommonwealth skin fix run: concept repainted for theme strength (dog-collar leather, brass buckle buttons, dog-tag tabs, dog-head corn",
+     "agent": "lead",
+     "branch": "factory/fan-rules-5"
+    },
     {
      "hash": "3e20338",
      "time": "2026-12-12T06:27:42+01:00",
@@ -5397,44 +5447,9 @@
      "subject": "factory: CLEAN rulesCheck croakers",
      "agent": "factory",
      "branch": "factory/fan-rules-5"
-    },
-    {
-     "hash": "201610c",
-     "time": "2026-12-12T03:12:01+01:00",
-     "subject": "factory: judge p1.2 bristling",
-     "agent": "factory",
-     "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "9f4ffea",
-     "time": "2026-12-12T03:11:54+01:00",
-     "subject": "croakers rules fix run 3: owner picks building/token on Mudman + backlash hits (Law 4.3.3), same-faction battle losses summed, fanDrawPawns ",
-     "agent": "lead",
-     "branch": "factory/fan-rules-5"
-    },
-    {
-     "hash": "3e50fcf",
-     "time": "2026-12-12T03:10:27+01:00",
-     "subject": "factory token log: fan-rules-3 collegiumalfaromancy",
-     "agent": "factory",
-     "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "a4070c3",
-     "time": "2026-12-12T03:08:27+01:00",
-     "subject": "factory: bristling judge p1.1 leg 2: open edges closed (Pieces tab on its caps, action-card re-cut with its left rim, Turret cells 88 px), 4",
-     "agent": "factory",
-     "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "c2b6ae7",
-     "time": "2026-12-12T03:05:47+01:00",
-     "subject": "Merge factory/fan-rules-3 (Collegium of Alfaromancy, approved)",
-     "agent": "lead",
-     "branch": "factory/fan-rules-1"
     }
    ],
-   "last24Count": 112
+   "last24Count": 117
   },
   "trust": {
    "tests": {
@@ -6272,21 +6287,21 @@
   },
   "chatgpt": {
    "quota": {
-    "seen": "2026-12-12T05:36:06.073Z",
+    "seen": "2026-12-12T05:44:16.498Z",
     "primary": {
-     "usedPercent": 2,
+     "usedPercent": 4,
      "windowMinutes": 300,
      "resetsAt": "2026-12-12T09:13:09.000Z"
     },
     "secondary": {
-     "usedPercent": 0,
+     "usedPercent": 1,
      "windowMinutes": 10080,
      "resetsAt": "2026-12-19T04:13:09.000Z"
     }
    },
    "calls": {
-    "today": 11,
-    "last7": 164,
+    "today": 13,
+    "last7": 166,
     "perFaction": {
      "lupine_pact": 24,
      "dragon_cult": 5,
@@ -6307,7 +6322,7 @@
      "bristling": 14,
      "bumblebee": 12,
      "camarilla": 7,
-     "caninecommonwealth": 6,
+     "caninecommonwealth": 8,
      "caninerepublic": 9,
      "chameleander": 7,
      "cirque": 5,
@@ -11225,10 +11240,10 @@
     "total": 80675828
    },
    "caninecommonwealth": {
-    "input": 3384,
-    "output": 940629,
-    "cacheCreate": 17069047,
-    "cacheRead": 161532939,
+    "input": 3486,
+    "output": 973522,
+    "cacheCreate": 17217350,
+    "cacheRead": 167496050,
     "stages": {
      "reader": {
       "input": 74,
@@ -11327,12 +11342,12 @@
       "total": 562166
      },
      "skin": {
-      "input": 366,
-      "output": 120608,
-      "cacheCreate": 1360194,
-      "cacheRead": 18034143,
-      "fresh": 1481168,
-      "total": 19515311
+      "input": 468,
+      "output": 153501,
+      "cacheCreate": 1508497,
+      "cacheRead": 23997254,
+      "fresh": 1662466,
+      "total": 25659720
      },
      "judge": {
       "input": 100,
@@ -11432,17 +11447,17 @@
       "id": "wf_645659ed-aa5",
       "first": "2026-12-12",
       "last": "2026-12-12",
-      "agents": 13
+      "agents": 14
      }
     ],
-    "agents": 78,
+    "agents": 79,
     "first": "2026-11-24",
     "last": "2026-12-12",
-    "pictures": 6,
+    "pictures": 8,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 18013060,
-    "total": 179545999
+    "fresh": 18194358,
+    "total": 185690408
    },
    "order_of_the_scale": {
     "input": 2022,
