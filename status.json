@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T07:30:43.023Z",
+ "generatedAt": "2026-12-12T07:36:26.925Z",
  "stages": [
   {
    "id": "reader",
@@ -1797,7 +1797,7 @@
    },
    "img": "img/factions/caninecommonwealth.webp",
    "thumb": "img/factions/caninecommonwealth-thumb.webp",
-   "shotAt": "2026-12-12T07:19:48.106Z"
+   "shotAt": "2026-12-12T07:36:26.841Z"
   },
   {
    "key": "caninerepublic",
@@ -2980,7 +2980,7 @@
    },
    "img": "img/factions/croakers.webp",
    "thumb": "img/factions/croakers-thumb.webp",
-   "shotAt": "2026-12-12T04:23:20.964Z"
+   "shotAt": "2026-12-12T07:34:25.783Z"
   },
   {
    "key": "woodland",
@@ -5018,7 +5018,7 @@
   "release": {
    "live": "dominion-v285",
    "main": "dominion-v286",
-   "commitsSinceLive": 134
+   "commitsSinceLive": 136
   },
   "branches": {
    "list": [
@@ -5078,7 +5078,7 @@
     "ok": true,
     "exit": 0,
     "lastRun": "2026-12-12T07:30:42.000Z",
-    "nextRun": null,
+    "nextRun": "2026-12-12T07:40:00.000Z",
     "lastNote": null
    },
    {
@@ -5088,9 +5088,9 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T07:05:42.000Z",
-    "nextRun": "2026-12-12T07:35:00.000Z",
-    "lastNote": null
+    "lastRun": "2026-12-12T07:35:42.000Z",
+    "nextRun": "2026-12-12T08:05:00.000Z",
+    "lastNote": "2026-12-12T08:36:11+01:00 end: exit 0"
    },
    {
     "key": "patrol",
@@ -5193,10 +5193,20 @@
     },
     {
      "date": "2026-12-12",
-     "commits": 132
+     "commits": 134
     }
    ],
    "latest": [
+    {
+     "hash": "df44dda",
+     "date": "2026-12-12",
+     "subject": "worries: Nomads moving-shell question on the status page"
+    },
+    {
+     "hash": "79d42d4",
+     "date": "2026-12-12",
+     "subject": "factory: token log caninecommonwealth (fan-rules-5)"
+    },
     {
      "hash": "79e7a97",
      "date": "2026-12-12",
@@ -5236,25 +5246,29 @@
      "hash": "ed3d138",
      "date": "2026-12-12",
      "subject": "caninecommonwealth theme fix p1: title tabs on the concept's dog-collar strap, round brass-rimmed icon medallions, bone tiles and locked foo"
-    },
-    {
-     "hash": "4c81c23",
-     "date": "2026-12-12",
-     "subject": "factory: judge p1.2 caninecommonwealth"
-    },
-    {
-     "hash": "4b609cf",
-     "date": "2026-12-12",
-     "subject": "Revert \"caninecommonwealth judge fix p1 leg 1: crafted box re-cut whole (right frame), header labels off the strap, row tags on the concept\""
     }
    ],
    "last24": [
+    {
+     "hash": "df44dda",
+     "time": "2026-12-12T08:34:15+01:00",
+     "subject": "worries: Nomads moving-shell question on the status page",
+     "agent": "lead",
+     "branch": "factory/fan-rules-5"
+    },
+    {
+     "hash": "79d42d4",
+     "time": "2026-12-12T08:32:16+01:00",
+     "subject": "factory: token log caninecommonwealth (fan-rules-5)",
+     "agent": "factory",
+     "branch": "factory/fan-rules-5"
+    },
     {
      "hash": "79e7a97",
      "time": "2026-12-12T08:27:53+01:00",
      "subject": "Merge factory/fan-rules-5 (Canine Commonwealth, approved)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "factory/fan-rules-5"
     },
     {
      "hash": "d4f448b",
@@ -5436,7 +5450,7 @@
      "time": "2026-12-12T05:48:50+01:00",
      "subject": "Arachnid Battle / Chameleander Quell: a cancelled clearing pick owes nothing",
      "agent": "lead",
-     "branch": "feedback"
+     "branch": "factory/fan-rules-5"
     },
     {
      "hash": "031dbc1",
@@ -5654,23 +5668,9 @@
      "subject": "croakers skin (bold concept): every part cut from the concept with words lifted (no flat clean-plate boxes), mud grounds, per-button painted",
      "agent": "lead",
      "branch": "factory/fan-rules-5"
-    },
-    {
-     "hash": "d26f7de",
-     "time": "2026-12-12T04:23:16+01:00",
-     "subject": "factory: CLEAN hudCheck arachnid",
-     "agent": "factory",
-     "branch": "factory/fan-rules-1"
-    },
-    {
-     "hash": "e80508f",
-     "time": "2026-12-12T04:19:33+01:00",
-     "subject": "croakers: cut plate from bold concept (6 fixed, 10 repeated, 8 9-slice)",
-     "agent": "lead",
-     "branch": "factory/fan-rules-5"
     }
    ],
-   "last24Count": 134
+   "last24Count": 136
   },
   "trust": {
    "tests": {
@@ -6791,6 +6791,20 @@
  },
  "feedbackAvailable": true,
  "questions": [
+  {
+   "number": 314,
+   "state": "open",
+   "title": "[caninecommonwealth] Secure Funding \"If you have no buildings, place a building and two warriors in any clea...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    }
+   ],
+   "body": "Plain: When Secure Funding places a building and two warriors, which Department do the two warriors come from?\nChoice A (built now): You pick each warrior's Department; both from one, or one from each of two.\nChoice B: Both warriors come from the same Department as the building you placed.\n\n---\nSecure Funding \"If you have no buildings, place a building and two warriors in any clearing.\" (board, Birdsong 1st) names no Department for the two warriors. Built as read, please confirm: each warrior is the player's pick (both from one Department or one each from two); a bot takes the placed building's Department for both.\n\nLedger rows: cc_fund_empty\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 5c891bb857c3\n"
+  },
   {
    "number": 313,
    "state": "open",
@@ -31790,6 +31804,16 @@
   "helpers": {
    "runs": [
     {
+     "time": "2026-12-12T07:36:11.133Z",
+     "agent": "feedback",
+     "issues": [],
+     "elements": [],
+     "fresh": 56096,
+     "total": 334703,
+     "costUsd": 0.5216334,
+     "durationMs": 20956
+    },
+    {
      "time": "2026-12-12T05:06:09.713Z",
      "agent": "feedback",
      "issues": [],
@@ -32282,37 +32306,6 @@
      "total": 3641748,
      "costUsd": 1.9499776,
      "durationMs": 535031
-    },
-    {
-     "time": "2026-11-29T12:52:40.654Z",
-     "agent": "feedback",
-     "issues": [
-      100,
-      99,
-      98,
-      95,
-      94,
-      93,
-      92,
-      91,
-      90,
-      89
-     ],
-     "elements": [
-      "collegiumalfaromancy",
-      "doomsayers",
-      "darkforest",
-      "chameleander",
-      "bonepatrol",
-      "boars",
-      "pirates2",
-      "blacktail",
-      "angry_riverfolk"
-     ],
-     "fresh": 115766,
-     "total": 3802525,
-     "costUsd": 1.9187717999999996,
-     "durationMs": 445229
     }
    ],
    "perDay": [
@@ -32398,8 +32391,8 @@
     },
     {
      "day": "2026-12-12",
-     "fresh": 113150,
-     "total": 671624
+     "fresh": 169246,
+     "total": 1006327
     }
    ],
    "byElement": {
@@ -32488,8 +32481,8 @@
      "runs": 3
     }
    },
-   "fresh": 4121294,
-   "total": 77481665
+   "fresh": 4177390,
+   "total": 77816368
   },
   "check": {
    "wf_f80ad8f3-b88": {
