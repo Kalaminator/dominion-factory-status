@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T07:10:43.017Z",
+ "generatedAt": "2026-12-12T07:20:43.015Z",
  "stages": [
   {
    "id": "reader",
@@ -207,7 +207,7 @@
  ],
  "run": {
   "id": "wf_645659ed-aa5",
-  "modified": "2026-12-12T07:09:09.171Z",
+  "modified": "2026-12-12T07:20:02.237Z",
   "running": 1,
   "faction": "caninecommonwealth",
   "stageDone": [
@@ -224,20 +224,28 @@
    "cut",
    "judge",
    "stepfix",
+   "coverage",
+   "art",
+   "artCheck",
+   "gates",
+   "code",
+   "ux",
+   "approve",
+   "confirm",
    "hud",
    "skin"
   ]
  },
  "now": {
-  "label": "judge:caninecommonwealth:p1.3",
-  "stage": "judge",
-  "faction": "caninecommonwealth",
-  "pass": 1,
-  "try": 3,
-  "phase": "Review",
+  "label": "learn:caninecommonwealth",
+  "stage": "learn",
+  "faction": "",
+  "pass": null,
+  "try": null,
+  "phase": "Approve",
   "model": "opus",
   "running": true,
-  "start": "2026-12-12T07:09:09.167Z",
+  "start": "2026-12-12T07:20:02.237Z",
   "end": null
  },
  "scores": [
@@ -268,6 +276,27 @@
    "pass": 1,
    "try": 2,
    "score": 2.6
+  },
+  {
+   "stage": "judge",
+   "label": "judge:caninecommonwealth:p1.3",
+   "pass": 1,
+   "try": 3,
+   "score": 2.6
+  },
+  {
+   "stage": "code",
+   "label": "code:caninecommonwealth:p1",
+   "pass": null,
+   "try": null,
+   "score": 8
+  },
+  {
+   "stage": "ux",
+   "label": "ux:caninecommonwealth:p1",
+   "pass": null,
+   "try": null,
+   "score": 6
   }
  ],
  "factions": [
@@ -388,7 +417,7 @@
   {
    "key": "caninecommonwealth",
    "passes": 1,
-   "commit": "2f54c4d",
+   "commit": "04e5ac7",
    "state": "RUNNING"
   },
   {
@@ -848,9 +877,9 @@
  "recentRuns": [
   {
    "id": "wf_645659ed-aa5",
-   "modified": "2026-12-12T07:09:09.171Z",
+   "modified": "2026-12-12T07:20:02.237Z",
    "running": 1,
-   "agents": 21
+   "agents": 31
   },
   {
    "id": "wf_51776594-92b",
@@ -924,17 +953,17 @@
    "id": "wf_645659ed-aa5",
    "batch": "fan-rules-5",
    "faction": "caninecommonwealth",
-   "modified": "2026-12-12T07:09:09.171Z",
+   "modified": "2026-12-12T07:20:02.237Z",
    "now": {
-    "label": "judge:caninecommonwealth:p1.3",
-    "stage": "judge",
-    "faction": "caninecommonwealth",
-    "pass": 1,
-    "try": 3,
-    "phase": "Review",
+    "label": "learn:caninecommonwealth",
+    "stage": "learn",
+    "faction": "",
+    "pass": null,
+    "try": null,
+    "phase": "Approve",
     "model": "opus",
     "running": true,
-    "start": "2026-12-12T07:09:09.167Z",
+    "start": "2026-12-12T07:20:02.237Z",
     "end": null
    },
    "stageDone": [
@@ -951,6 +980,14 @@
     "cut",
     "judge",
     "stepfix",
+    "coverage",
+    "art",
+    "artCheck",
+    "gates",
+    "code",
+    "ux",
+    "approve",
+    "confirm",
     "hud",
     "skin"
    ]
@@ -997,6 +1034,152 @@
    "findings": 0
   },
   {
+   "label": "learn:caninecommonwealth",
+   "stage": "learn",
+   "faction": "",
+   "pass": null,
+   "try": null,
+   "phase": "Approve",
+   "model": "opus",
+   "running": true,
+   "start": "2026-12-12T07:20:02.237Z",
+   "end": null
+  },
+  {
+   "label": "confirm:caninecommonwealth:p1",
+   "stage": "confirm",
+   "faction": "caninecommonwealth",
+   "pass": null,
+   "try": null,
+   "phase": "Approve",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T07:19:03.452Z",
+   "end": "2026-12-12T07:20:02.216Z",
+   "score": null,
+   "approve": true,
+   "findings": 9
+  },
+  {
+   "label": "approve:caninecommonwealth:p1",
+   "stage": "approve",
+   "faction": "caninecommonwealth",
+   "pass": null,
+   "try": null,
+   "phase": "Approve",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T07:18:26.116Z",
+   "end": "2026-12-12T07:19:03.444Z",
+   "score": null,
+   "approve": true,
+   "findings": 9
+  },
+  {
+   "label": "ux:caninecommonwealth:p1",
+   "stage": "ux",
+   "faction": "caninecommonwealth",
+   "pass": null,
+   "try": null,
+   "phase": "Review",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T07:16:07.991Z",
+   "end": "2026-12-12T07:18:26.095Z",
+   "score": 6,
+   "pass_ok": false,
+   "findings": 6
+  },
+  {
+   "label": "code:caninecommonwealth:p1",
+   "stage": "code",
+   "faction": "caninecommonwealth",
+   "pass": null,
+   "try": null,
+   "phase": "Review",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T07:16:07.991Z",
+   "end": "2026-12-12T07:16:34.699Z",
+   "score": 8,
+   "pass_ok": true,
+   "findings": 1
+  },
+  {
+   "label": "gates:caninecommonwealth:p1",
+   "stage": "gates",
+   "faction": "caninecommonwealth",
+   "pass": null,
+   "try": null,
+   "phase": "Review",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T07:13:14.196Z",
+   "end": "2026-12-12T07:16:07.974Z",
+   "score": null,
+   "pass_ok": true,
+   "findings": 0
+  },
+  {
+   "label": "artcheck:caninecommonwealth:p1.1",
+   "stage": "artCheck",
+   "faction": "caninecommonwealth",
+   "pass": 1,
+   "try": 1,
+   "phase": "Review",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T07:13:08.643Z",
+   "end": "2026-12-12T07:13:14.183Z",
+   "score": null,
+   "pass_ok": true,
+   "findings": 0,
+   "unchanged": "9a5d298"
+  },
+  {
+   "label": "quota:caninecommonwealth:art-p1",
+   "stage": "quota",
+   "faction": "caninecommonwealth",
+   "pass": null,
+   "try": null,
+   "phase": "Review",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T07:13:00.396Z",
+   "end": "2026-12-12T07:13:08.634Z",
+   "score": null,
+   "findings": 0
+  },
+  {
+   "label": "art:caninecommonwealth",
+   "stage": "art",
+   "faction": "",
+   "pass": null,
+   "try": null,
+   "phase": "Art",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T07:12:56.810Z",
+   "end": "2026-12-12T07:13:00.384Z",
+   "score": null,
+   "findings": 0
+  },
+  {
+   "label": "coverage:caninecommonwealth:p1",
+   "stage": "coverage",
+   "faction": "caninecommonwealth",
+   "pass": null,
+   "try": null,
+   "phase": "Review",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-12T07:12:39.502Z",
+   "end": "2026-12-12T07:12:56.804Z",
+   "score": null,
+   "pass_ok": true,
+   "findings": 0
+  },
+  {
    "label": "judge:caninecommonwealth:p1.3",
    "stage": "judge",
    "faction": "caninecommonwealth",
@@ -1004,9 +1187,12 @@
    "try": 3,
    "phase": "Review",
    "model": "opus",
-   "running": true,
+   "running": false,
    "start": "2026-12-12T07:09:09.167Z",
-   "end": null
+   "end": "2026-12-12T07:12:39.488Z",
+   "score": 2.6,
+   "pass_ok": false,
+   "findings": 13
   },
   {
    "label": "stepfix:caninecommonwealth:p1.1",
@@ -1235,18 +1421,6 @@
    "end": "2026-12-12T04:44:31.096Z",
    "score": null,
    "findings": 0
-  },
-  {
-   "label": "setup:fan-rules-5",
-   "stage": "setup",
-   "faction": "",
-   "pass": null,
-   "try": null,
-   "phase": "Setup",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-12T04:44:21.442Z",
-   "end": "2026-12-12T04:44:25.658Z"
   }
  ],
  "elements": [
@@ -2860,7 +3034,7 @@
    },
    "img": "img/factions/caninecommonwealth.webp",
    "thumb": "img/factions/caninecommonwealth-thumb.webp",
-   "shotAt": "2026-11-25T16:39:42.786Z"
+   "shotAt": "2026-12-12T07:19:48.106Z"
   },
   {
    "key": "woodland",
@@ -4904,7 +5078,7 @@
    "list": [
     {
      "name": "factory/fan-rules-5",
-     "ahead": 21,
+     "ahead": 25,
      "date": "2026-12-12"
     },
     {
@@ -4962,7 +5136,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T07:10:42.000Z",
+    "lastRun": "2026-12-12T07:20:42.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -4984,9 +5158,9 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-12T03:17:01.000Z",
-    "nextRun": "2026-12-12T07:17:00.000Z",
-    "lastNote": "2026-12-12T04:17:01+01:00 skip: lock dominion-chromium held"
+    "lastRun": "2026-12-12T07:17:37.000Z",
+    "nextRun": "2026-12-12T11:17:00.000Z",
+    "lastNote": "2026-12-12T08:17:38+01:00 skip: lock dominion-chromium held"
    },
    {
     "key": "hardener",
@@ -5134,6 +5308,34 @@
     }
    ],
    "last24": [
+    {
+     "hash": "88e9bd9",
+     "time": "2026-12-12T08:19:50+01:00",
+     "subject": "factory: confirm caninecommonwealth approval pass 1",
+     "agent": "factory",
+     "branch": "factory/fan-rules-5"
+    },
+    {
+     "hash": "45b8030",
+     "time": "2026-12-12T08:18:45+01:00",
+     "subject": "factory: approve caninecommonwealth pass 1",
+     "agent": "factory",
+     "branch": "factory/fan-rules-5"
+    },
+    {
+     "hash": "04e5ac7",
+     "time": "2026-12-12T08:16:31+01:00",
+     "subject": "factory: CLEAN code caninecommonwealth",
+     "agent": "factory",
+     "branch": "factory/fan-rules-5"
+    },
+    {
+     "hash": "8eb2dc0",
+     "time": "2026-12-12T08:12:31+01:00",
+     "subject": "factory: judge p1.3 caninecommonwealth",
+     "agent": "factory",
+     "branch": "factory/fan-rules-5"
+    },
     {
      "hash": "26beead",
      "time": "2026-12-12T08:09:01+01:00",
@@ -5525,37 +5727,9 @@
      "subject": "croakers: clean plate from bold concept redo",
      "agent": "lead",
      "branch": "factory/fan-rules-5"
-    },
-    {
-     "hash": "83b1388",
-     "time": "2026-12-12T04:15:53+01:00",
-     "subject": "factory croakers: bolder swamp-coven concept redo (theme PASS 7-8)",
-     "agent": "factory",
-     "branch": "factory/fan-rules-5"
-    },
-    {
-     "hash": "2f292b4",
-     "time": "2026-12-12T04:00:52+01:00",
-     "subject": "factory: CLEAN hudCheck croakers",
-     "agent": "factory",
-     "branch": "factory/fan-rules-5"
-    },
-    {
-     "hash": "945105c",
-     "time": "2026-12-12T03:56:47+01:00",
-     "subject": "croakers HUD step fix: 20 px tabs on a stretched green band, crest out, hint fits/plate, hand chip",
-     "agent": "lead",
-     "branch": "factory/fan-rules-5"
-    },
-    {
-     "hash": "8c8afb8",
-     "time": "2026-12-12T03:51:25+01:00",
-     "subject": "factory: CLEAN rulesCheck arachnid",
-     "agent": "factory",
-     "branch": "factory/fan-rules-1"
     }
    ],
-   "last24Count": 128
+   "last24Count": 132
   },
   "trust": {
    "tests": {
@@ -11346,10 +11520,10 @@
     "total": 80675828
    },
    "caninecommonwealth": {
-    "input": 3926,
-    "output": 1129372,
-    "cacheCreate": 18142980,
-    "cacheRead": 191357735,
+    "input": 4074,
+    "output": 1163573,
+    "cacheCreate": 18753584,
+    "cacheRead": 195841623,
     "stages": {
      "reader": {
       "input": 74,
@@ -11416,12 +11590,12 @@
       "total": 607046
      },
      "quota": {
-      "input": 32,
-      "output": 1232,
-      "cacheCreate": 358318,
-      "cacheRead": 565990,
-      "fresh": 359582,
-      "total": 925572
+      "input": 36,
+      "output": 1386,
+      "cacheCreate": 412918,
+      "cacheRead": 616833,
+      "fresh": 414340,
+      "total": 1031173
      },
      "overlay": {
       "input": 32,
@@ -11456,44 +11630,44 @@
       "total": 29779208
      },
      "judge": {
-      "input": 130,
-      "output": 27212,
-      "cacheCreate": 1449930,
-      "cacheRead": 2966572,
-      "fresh": 1477272,
-      "total": 4443844
+      "input": 138,
+      "output": 30397,
+      "cacheCreate": 1459382,
+      "cacheRead": 3220271,
+      "fresh": 1489917,
+      "total": 4710188
      },
      "coverage": {
-      "input": 20,
-      "output": 1996,
-      "cacheCreate": 310246,
-      "cacheRead": 309773,
-      "fresh": 312262,
-      "total": 622035
+      "input": 24,
+      "output": 2339,
+      "cacheCreate": 365566,
+      "cacheRead": 361038,
+      "fresh": 367929,
+      "total": 728967
      },
      "art": {
-      "input": 8,
-      "output": 582,
-      "cacheCreate": 124982,
-      "cacheRead": 119760,
-      "fresh": 125572,
-      "total": 245332
+      "input": 12,
+      "output": 891,
+      "cacheCreate": 169841,
+      "cacheRead": 185698,
+      "fresh": 170744,
+      "total": 356442
      },
      "artcheck": {
-      "input": 34,
-      "output": 5829,
-      "cacheCreate": 138972,
-      "cacheRead": 1029692,
-      "fresh": 144835,
-      "total": 1174527
+      "input": 40,
+      "output": 6360,
+      "cacheCreate": 182661,
+      "cacheRead": 1150363,
+      "fresh": 189061,
+      "total": 1339424
      },
      "gates": {
-      "input": 18,
-      "output": 2584,
-      "cacheCreate": 87259,
-      "cacheRead": 472661,
-      "fresh": 89861,
-      "total": 562522
+      "input": 26,
+      "output": 4009,
+      "cacheCreate": 133762,
+      "cacheRead": 652048,
+      "fresh": 137797,
+      "total": 789845
      },
      "shots": {
       "input": 20,
@@ -11504,36 +11678,44 @@
       "total": 641158
      },
      "code": {
-      "input": 38,
-      "output": 5501,
-      "cacheCreate": 132881,
-      "cacheRead": 1198329,
-      "fresh": 138420,
-      "total": 1336749
+      "input": 56,
+      "output": 8070,
+      "cacheCreate": 194724,
+      "cacheRead": 1735491,
+      "fresh": 202850,
+      "total": 1938341
      },
      "ux": {
-      "input": 118,
-      "output": 30478,
-      "cacheCreate": 482836,
-      "cacheRead": 5238638,
-      "fresh": 513432,
-      "total": 5752070
+      "input": 170,
+      "output": 43274,
+      "cacheCreate": 565938,
+      "cacheRead": 7200705,
+      "fresh": 609382,
+      "total": 7810087
      },
      "approve": {
-      "input": 34,
-      "output": 13142,
-      "cacheCreate": 301973,
-      "cacheRead": 911744,
-      "fresh": 315149,
-      "total": 1226893
+      "input": 40,
+      "output": 16166,
+      "cacheCreate": 365145,
+      "cacheRead": 1028715,
+      "fresh": 381351,
+      "total": 1410066
      },
      "learn": {
-      "input": 194,
-      "output": 65471,
-      "cacheCreate": 1260972,
-      "cacheRead": 10282465,
-      "fresh": 1326637,
-      "total": 11609102
+      "input": 214,
+      "output": 69537,
+      "cacheCreate": 1348188,
+      "cacheRead": 10885390,
+      "fresh": 1417939,
+      "total": 12303329
+     },
+     "confirm": {
+      "input": 18,
+      "output": 5799,
+      "cacheCreate": 60848,
+      "cacheRead": 542960,
+      "fresh": 66665,
+      "total": 609625
      }
     },
     "runs": [
@@ -11553,17 +11735,17 @@
       "id": "wf_645659ed-aa5",
       "first": "2026-12-12",
       "last": "2026-12-12",
-      "agents": 20
+      "agents": 30
      }
     ],
-    "agents": 85,
+    "agents": 95,
     "first": "2026-11-24",
     "last": "2026-12-12",
     "pictures": 8,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 19276278,
-    "total": 210634013
+    "fresh": 19921231,
+    "total": 215762854
    },
    "order_of_the_scale": {
     "input": 2022,
