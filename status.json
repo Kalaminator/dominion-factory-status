@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T21:50:24.392Z",
+ "generatedAt": "2026-12-19T21:53:49.163Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -248,10 +248,10 @@
   }
  ],
  "run": {
-  "id": "wf_501ade16-bc2",
-  "modified": "2026-12-19T21:49:51.130Z",
+  "id": "wf_41c3915d-aee",
+  "modified": "2026-12-19T21:52:40.133Z",
   "running": 1,
-  "faction": "pirates2",
+  "faction": "pirates",
   "stageDone": [
    "setup",
    "quota",
@@ -260,15 +260,15 @@
   ]
  },
  "now": {
-  "label": "relayoutFix:pirates2:layout:1",
+  "label": "relayoutFix:pirates:layout:1",
   "stage": "relayoutFix",
-  "faction": "pirates2",
+  "faction": "pirates",
   "pass": null,
   "try": null,
   "phase": "Build",
   "model": "opus",
   "running": true,
-  "start": "2026-12-19T21:49:51.125Z",
+  "start": "2026-12-19T21:52:40.128Z",
   "end": null
  },
  "scores": [],
@@ -925,22 +925,22 @@
  "doneCount": 104,
  "recentRuns": [
   {
-   "id": "wf_501ade16-bc2",
-   "modified": "2026-12-19T21:49:51.130Z",
+   "id": "wf_41c3915d-aee",
+   "modified": "2026-12-19T21:52:40.133Z",
    "running": 1,
    "agents": 5
   },
   {
    "id": "wf_734f0f1c-31b",
-   "modified": "2026-12-19T21:49:40.670Z",
+   "modified": "2026-12-19T21:52:19.040Z",
    "running": 1,
-   "agents": 16
+   "agents": 17
   },
   {
-   "id": "wf_41c3915d-aee",
-   "modified": "2026-12-19T21:38:10.841Z",
+   "id": "wf_501ade16-bc2",
+   "modified": "2026-12-19T21:49:51.130Z",
    "running": 1,
-   "agents": 4
+   "agents": 5
   },
   {
    "id": "wf_5c243280-72f",
@@ -999,6 +999,56 @@
  ],
  "factories": [
   {
+   "id": "wf_41c3915d-aee",
+   "batch": "relayout-pirates",
+   "faction": "pirates",
+   "modified": "2026-12-19T21:52:40.133Z",
+   "now": {
+    "label": "relayoutFix:pirates:layout:1",
+    "stage": "relayoutFix",
+    "faction": "pirates",
+    "pass": null,
+    "try": null,
+    "phase": "Build",
+    "model": "opus",
+    "running": true,
+    "start": "2026-12-19T21:52:40.128Z",
+    "end": null
+   },
+   "stageDone": [
+    "setup",
+    "quota",
+    "relayoutLayout",
+    "relayoutCheck"
+   ]
+  },
+  {
+   "id": "wf_734f0f1c-31b",
+   "batch": "relayout-skunkpany",
+   "faction": "skunkpany",
+   "modified": "2026-12-19T21:52:19.040Z",
+   "now": {
+    "label": "relayoutFix:skunkpany:warrior:2",
+    "stage": "relayoutFix",
+    "faction": "skunkpany",
+    "pass": null,
+    "try": null,
+    "phase": "Build",
+    "model": "opus",
+    "running": true,
+    "start": "2026-12-19T21:52:19.038Z",
+    "end": null
+   },
+   "stageDone": [
+    "setup",
+    "quota",
+    "relayoutLayout",
+    "relayoutCheck",
+    "relayoutFix",
+    "relayoutWarrior"
+   ]
+  },
+  {
    "id": "wf_501ade16-bc2",
    "batch": "relayout-pirates2",
    "faction": "pirates2",
@@ -1021,58 +1071,33 @@
     "relayoutLayout",
     "relayoutCheck"
    ]
-  },
-  {
-   "id": "wf_734f0f1c-31b",
-   "batch": "relayout-skunkpany",
-   "faction": "skunkpany",
-   "modified": "2026-12-19T21:49:40.670Z",
-   "now": {
-    "label": "relayoutCheck:skunkpany:warrior:2",
-    "stage": "relayoutCheck",
-    "faction": "skunkpany",
-    "pass": null,
-    "try": null,
-    "phase": "Review",
-    "model": "opus",
-    "running": true,
-    "start": "2026-12-19T21:49:40.666Z",
-    "end": null
-   },
-   "stageDone": [
-    "setup",
-    "quota",
-    "relayoutLayout",
-    "relayoutCheck",
-    "relayoutFix",
-    "relayoutWarrior"
-   ]
-  },
-  {
-   "id": "wf_41c3915d-aee",
-   "batch": "relayout-pirates",
-   "faction": "pirates",
-   "modified": "2026-12-19T21:38:10.841Z",
-   "now": {
-    "label": "relayoutCheck:pirates:layout:1",
-    "stage": "relayoutCheck",
-    "faction": "pirates",
-    "pass": null,
-    "try": null,
-    "phase": "Review",
-    "model": "opus",
-    "running": true,
-    "start": "2026-12-19T21:38:10.837Z",
-    "end": null
-   },
-   "stageDone": [
-    "setup",
-    "quota",
-    "relayoutLayout"
-   ]
   }
  ],
  "agents": [
+  {
+   "label": "relayoutFix:pirates:layout:1",
+   "stage": "relayoutFix",
+   "faction": "pirates",
+   "pass": null,
+   "try": null,
+   "phase": "Build",
+   "model": "opus",
+   "running": true,
+   "start": "2026-12-19T21:52:40.128Z",
+   "end": null
+  },
+  {
+   "label": "relayoutFix:skunkpany:warrior:2",
+   "stage": "relayoutFix",
+   "faction": "skunkpany",
+   "pass": null,
+   "try": null,
+   "phase": "Build",
+   "model": "opus",
+   "running": true,
+   "start": "2026-12-19T21:52:19.038Z",
+   "end": null
+  },
   {
    "label": "relayoutFix:pirates2:layout:1",
    "stage": "relayoutFix",
@@ -1093,9 +1118,12 @@
    "try": null,
    "phase": "Review",
    "model": "opus",
-   "running": true,
+   "running": false,
    "start": "2026-12-19T21:49:40.666Z",
-   "end": null
+   "end": "2026-12-19T21:52:19.030Z",
+   "score": null,
+   "pass_ok": false,
+   "findings": 0
   },
   {
    "label": "relayoutFix:skunkpany:warrior:1",
@@ -1134,9 +1162,12 @@
    "try": null,
    "phase": "Review",
    "model": "opus",
-   "running": true,
+   "running": false,
    "start": "2026-12-19T21:38:10.837Z",
-   "end": null
+   "end": "2026-12-19T21:52:40.116Z",
+   "score": null,
+   "pass_ok": false,
+   "findings": 0
   },
   {
    "label": "relayoutCheck:pirates2:layout:1",
@@ -1454,7 +1485,7 @@
    },
    "img": "img/factions/eyrie.webp",
    "thumb": "img/factions/eyrie-thumb.webp",
-   "shotAt": "2026-12-19T21:02:34.260Z"
+   "shotAt": "2026-12-19T21:53:49.026Z"
   },
   {
    "key": "vagabond",
@@ -5068,18 +5099,13 @@
   "release": {
    "live": "dominion-v289",
    "main": "dominion-v289",
-   "commitsSinceLive": 304
+   "commitsSinceLive": 324
   },
   "branches": {
    "list": [
     {
      "name": "factory/relayout-augury",
      "ahead": 11,
-     "date": "2026-12-19"
-    },
-    {
-     "name": "factory/relayout-eyrie",
-     "ahead": 18,
      "date": "2026-12-19"
     },
     {
@@ -5094,17 +5120,12 @@
     },
     {
      "name": "factory/relayout-skunkpany",
-     "ahead": 7,
-     "date": "2026-12-19"
-    },
-    {
-     "name": "feat/eyrie-astra",
-     "ahead": 3,
+     "ahead": 8,
      "date": "2026-12-19"
     },
     {
      "name": "feat/pieces-b",
-     "ahead": 2,
+     "ahead": 3,
      "date": "2026-12-19"
     },
     {
@@ -5158,7 +5179,7 @@
     "ok": true,
     "exit": 0,
     "lastRun": "2026-12-19T21:50:24.000Z",
-    "nextRun": null,
+    "nextRun": "2026-12-19T22:00:00.000Z",
     "lastNote": null
    },
    {
@@ -5273,14 +5294,34 @@
     },
     {
      "date": "2026-12-19",
-     "commits": 291
+     "commits": 311
     }
    ],
    "latest": [
     {
+     "hash": "4317612",
+     "date": "2026-12-19",
+     "subject": "factory: token log for relayout-eyrie"
+    },
+    {
+     "hash": "ad37b6d",
+     "date": "2026-12-19",
+     "subject": "Merge factory/relayout-eyrie: Eyrie HUD from the Astra skin, relayout and fixes; Birdsong waits for Emergency Orders / A New Roost (human se"
+    },
+    {
+     "hash": "b5ad9fe",
+     "date": "2026-12-19",
+     "subject": "Merge main into relayout-eyrie"
+    },
+    {
      "hash": "01d9e78",
      "date": "2026-12-19",
      "subject": "Merge feat/pieces-c: Arachnid (purple mutation), Angry Riverfolk, Arachnid Assoc, Pirates x2, Black Paw, Black Tail pieces redrawn (keep v2 "
+    },
+    {
+     "hash": "b2526c4",
+     "date": "2026-12-19",
+     "subject": "relayout eyrie: approver list (title fits, grove crop fills the short right panel, auto chip, card icon on +1 badges, EMPTY tag, crafted tex"
     },
     {
      "hash": "3beead2",
@@ -5306,29 +5347,30 @@
      "hash": "5082496",
      "date": "2026-12-19",
      "subject": "pieces: buildings and tokens keep the faction colour tile; the suit shows in the symbol only (user 2026-12-19)"
-    },
-    {
-     "hash": "35de674",
-     "date": "2026-12-19",
-     "subject": "pieces C: Arachnid, Angry Riverfolk, Arachnid Association, both Pirates, Black Paw and Blacktail pieces redrawn as SVG stamps"
-    },
-    {
-     "hash": "0a56157",
-     "date": "2026-12-19",
-     "subject": "pieces D: Blossom Empire, Boars, Bone Patrol, Borough Kings, Bristling and Bumblebee pieces redrawn as SVG stamps"
-    },
-    {
-     "hash": "7749c65",
-     "date": "2026-12-19",
-     "subject": "Merge feat/pieces-a: Woodland, Riverfolk and Corvid pieces redrawn at the keep v2 detail level, suit tiles on the map"
-    },
-    {
-     "hash": "dbd49cd",
-     "date": "2026-12-19",
-     "subject": "pieces A: Woodland bases + sympathy, Riverfolk trade posts, Corvid plots redrawn as SVG stamps"
     }
    ],
    "last24": [
+    {
+     "hash": "0eada00",
+     "time": "2026-12-19T22:53:53+01:00",
+     "subject": "relayout skunkpany: warrior fix 2",
+     "agent": "lead",
+     "branch": "factory/relayout-skunkpany"
+    },
+    {
+     "hash": "4317612",
+     "time": "2026-12-19T22:53:42+01:00",
+     "subject": "factory: token log for relayout-eyrie",
+     "agent": "factory",
+     "branch": "main"
+    },
+    {
+     "hash": "ad37b6d",
+     "time": "2026-12-19T22:52:03+01:00",
+     "subject": "Merge factory/relayout-eyrie: Eyrie HUD from the Astra skin, relayout and fixes; Birdsong waits for Emergency Orders / A New Roost (human se",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "3eda31e",
      "time": "2026-12-19T22:49:34+01:00",
@@ -5727,30 +5769,9 @@
      "subject": "relayout eyrie: layout fix 2",
      "agent": "lead",
      "branch": "factory/relayout-eyrie"
-    },
-    {
-     "hash": "0d704cc",
-     "time": "2026-12-19T19:21:00+01:00",
-     "subject": "relayout skunkpany: layout by Astra (Marquise house layout)",
-     "agent": "lead",
-     "branch": "factory/relayout-skunkpany"
-    },
-    {
-     "hash": "4a40a53",
-     "time": "2026-12-19T19:13:54+01:00",
-     "subject": "arachnid relayout: approver fixes (mutation piece through the resolver, piece stats, new warrior)",
-     "agent": "lead",
-     "branch": "factory/relayout-arachnid"
-    },
-    {
-     "hash": "5b586df",
-     "time": "2026-12-19T19:05:01+01:00",
-     "subject": "test-board3d-fill: name the dry-riverbed points; board3d-tall handoff",
-     "agent": "lead",
-     "branch": "factory/relayout-arachnid"
     }
    ],
-   "last24Count": 340
+   "last24Count": 343
   },
   "trust": {
    "tests": {
@@ -6635,17 +6656,17 @@
   },
   "chatgpt": {
    "quota": {
-    "seen": "2026-12-19T21:49:21.647Z",
+    "seen": "2026-12-19T21:53:40.525Z",
     "primary": {
-     "usedPercent": 65,
+     "usedPercent": 66,
      "windowMinutes": 10080,
-     "resetsAt": "2026-12-22T20:58:03.000Z"
+     "resetsAt": "2026-12-22T20:58:04.000Z"
     },
     "secondary": null
    },
    "calls": {
-    "today": 519,
-    "last7": 574,
+    "today": 520,
+    "last7": 575,
     "perFaction": {
      "lupine_pact": 24,
      "dragon_cult": 5,
@@ -6653,7 +6674,7 @@
      "angry_riverfolk": 9,
      "arachnid": 61,
      "arachnidassoc": 8,
-     "skunkpany": 43,
+     "skunkpany": 44,
      "augury": 20,
      "pirates": 17,
      "pirates2": 18,
@@ -28624,10 +28645,10 @@
     "total": 79656586
    },
    "pirates": {
-    "input": 2238,
-    "output": 633453,
-    "cacheCreate": 12932243,
-    "cacheRead": 102645847,
+    "input": 2264,
+    "output": 646731,
+    "cacheCreate": 13003780,
+    "cacheRead": 103509990,
     "stages": {
      "quota": {
       "input": 16,
@@ -28646,12 +28667,20 @@
       "total": 643716
      },
      "relayoutCheck": {
-      "input": 8,
-      "output": 2120,
-      "cacheCreate": 91399,
-      "cacheRead": 147534,
-      "fresh": 93527,
-      "total": 241061
+      "input": 28,
+      "output": 10348,
+      "cacheCreate": 112086,
+      "cacheRead": 877264,
+      "fresh": 122462,
+      "total": 999726
+     },
+     "relayoutFix": {
+      "input": 6,
+      "output": 5050,
+      "cacheCreate": 50850,
+      "cacheRead": 134413,
+      "fresh": 55906,
+      "total": 190319
      },
      "reader": {
       "input": 68,
@@ -28863,17 +28892,17 @@
       "id": "wf_41c3915d-aee",
       "first": "2026-12-19",
       "last": "2026-12-19",
-      "agents": 3
+      "agents": 4
      }
     ],
-    "agents": 46,
+    "agents": 47,
     "first": "2026-11-19",
     "last": "2026-12-19",
     "pictures": 17,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 13567934,
-    "total": 116213781
+    "fresh": 13652775,
+    "total": 117162765
    },
    "vagabond": {
     "input": 794,
@@ -30660,10 +30689,10 @@
     "total": 81961040
    },
    "skunkpany": {
-    "input": 2418,
-    "output": 752816,
-    "cacheCreate": 13225667,
-    "cacheRead": 103319141,
+    "input": 2448,
+    "output": 760247,
+    "cacheCreate": 13325186,
+    "cacheRead": 104133177,
     "stages": {
      "quota": {
       "input": 16,
@@ -30682,20 +30711,20 @@
       "total": 789120
      },
      "relayoutCheck": {
-      "input": 210,
-      "output": 72241,
-      "cacheCreate": 1032721,
-      "cacheRead": 6632407,
-      "fresh": 1105172,
-      "total": 7737579
+      "input": 224,
+      "output": 76548,
+      "cacheCreate": 1081007,
+      "cacheRead": 7009727,
+      "fresh": 1157779,
+      "total": 8167506
      },
      "relayoutFix": {
-      "input": 160,
-      "output": 45945,
-      "cacheCreate": 814144,
-      "cacheRead": 5386494,
-      "fresh": 860249,
-      "total": 6246743
+      "input": 176,
+      "output": 49069,
+      "cacheCreate": 865377,
+      "cacheRead": 5823210,
+      "fresh": 914622,
+      "total": 6737832
      },
      "relayoutWarrior": {
       "input": 30,
@@ -30907,17 +30936,17 @@
       "id": "wf_734f0f1c-31b",
       "first": "2026-12-19",
       "last": "2026-12-19",
-      "agents": 15
+      "agents": 17
      }
     ],
-    "agents": 57,
+    "agents": 59,
     "first": "2026-11-19",
     "last": "2026-12-19",
-    "pictures": 43,
+    "pictures": 44,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 13980901,
-    "total": 117300042
+    "fresh": 14087881,
+    "total": 118221058
    },
    "vagabond2": {
     "input": 612,
