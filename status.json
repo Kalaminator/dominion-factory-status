@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T20:30:12.962Z",
+ "generatedAt": "2026-12-19T20:40:00.466Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -248,28 +248,29 @@
   }
  ],
  "run": {
-  "id": "wf_5c243280-72f",
-  "modified": "2026-12-19T20:28:01.048Z",
+  "id": "wf_6b3a8ac2-ac1",
+  "modified": "2026-12-19T20:39:49.017Z",
   "running": 1,
-  "faction": "augury",
+  "faction": "eyrie",
   "stageDone": [
    "setup",
    "quota",
    "relayoutLayout",
    "relayoutCheck",
-   "relayoutFix"
+   "relayoutFix",
+   "relayoutWarrior"
   ]
  },
  "now": {
-  "label": "relayoutCheck:augury:layout:5",
+  "label": "relayoutCheck:eyrie:warrior:2",
   "stage": "relayoutCheck",
-  "faction": "augury",
+  "faction": "eyrie",
   "pass": null,
   "try": null,
   "phase": "Review",
   "model": "opus",
   "running": true,
-  "start": "2026-12-19T20:28:01.046Z",
+  "start": "2026-12-19T20:39:49.014Z",
   "end": null
  },
  "scores": [],
@@ -926,22 +927,22 @@
  "doneCount": 104,
  "recentRuns": [
   {
-   "id": "wf_5c243280-72f",
-   "modified": "2026-12-19T20:28:01.048Z",
+   "id": "wf_6b3a8ac2-ac1",
+   "modified": "2026-12-19T20:39:49.017Z",
    "running": 1,
-   "agents": 12
+   "agents": 16
+  },
+  {
+   "id": "wf_5c243280-72f",
+   "modified": "2026-12-19T20:38:45.784Z",
+   "running": 1,
+   "agents": 13
   },
   {
    "id": "wf_734f0f1c-31b",
-   "modified": "2026-12-19T20:23:36.621Z",
+   "modified": "2026-12-19T20:33:20.558Z",
    "running": 1,
-   "agents": 8
-  },
-  {
-   "id": "wf_6b3a8ac2-ac1",
-   "modified": "2026-12-19T20:16:39.164Z",
-   "running": 1,
-   "agents": 12
+   "agents": 9
   },
   {
    "id": "wf_1e73262e-d18",
@@ -1000,20 +1001,46 @@
  ],
  "factories": [
   {
-   "id": "wf_5c243280-72f",
-   "batch": "relayout-augury",
-   "faction": "augury",
-   "modified": "2026-12-19T20:28:01.048Z",
+   "id": "wf_6b3a8ac2-ac1",
+   "batch": "relayout-eyrie",
+   "faction": "eyrie",
+   "modified": "2026-12-19T20:39:49.017Z",
    "now": {
-    "label": "relayoutCheck:augury:layout:5",
+    "label": "relayoutCheck:eyrie:warrior:2",
     "stage": "relayoutCheck",
-    "faction": "augury",
+    "faction": "eyrie",
     "pass": null,
     "try": null,
     "phase": "Review",
     "model": "opus",
     "running": true,
-    "start": "2026-12-19T20:28:01.046Z",
+    "start": "2026-12-19T20:39:49.014Z",
+    "end": null
+   },
+   "stageDone": [
+    "setup",
+    "quota",
+    "relayoutLayout",
+    "relayoutCheck",
+    "relayoutFix",
+    "relayoutWarrior"
+   ]
+  },
+  {
+   "id": "wf_5c243280-72f",
+   "batch": "relayout-augury",
+   "faction": "augury",
+   "modified": "2026-12-19T20:38:45.784Z",
+   "now": {
+    "label": "relayoutWarrior:augury",
+    "stage": "relayoutWarrior",
+    "faction": "",
+    "pass": null,
+    "try": null,
+    "phase": "Art",
+    "model": "opus",
+    "running": true,
+    "start": "2026-12-19T20:38:45.778Z",
     "end": null
    },
    "stageDone": [
@@ -1028,42 +1055,17 @@
    "id": "wf_734f0f1c-31b",
    "batch": "relayout-skunkpany",
    "faction": "skunkpany",
-   "modified": "2026-12-19T20:23:36.621Z",
+   "modified": "2026-12-19T20:33:20.558Z",
    "now": {
-    "label": "relayoutCheck:skunkpany:layout:3",
-    "stage": "relayoutCheck",
+    "label": "relayoutFix:skunkpany:layout:3",
+    "stage": "relayoutFix",
     "faction": "skunkpany",
     "pass": null,
     "try": null,
-    "phase": "Review",
+    "phase": "Build",
     "model": "opus",
     "running": true,
-    "start": "2026-12-19T20:23:36.619Z",
-    "end": null
-   },
-   "stageDone": [
-    "setup",
-    "quota",
-    "relayoutLayout",
-    "relayoutCheck",
-    "relayoutFix"
-   ]
-  },
-  {
-   "id": "wf_6b3a8ac2-ac1",
-   "batch": "relayout-eyrie",
-   "faction": "eyrie",
-   "modified": "2026-12-19T20:16:39.164Z",
-   "now": {
-    "label": "relayoutCheck:eyrie:layout:5",
-    "stage": "relayoutCheck",
-    "faction": "eyrie",
-    "pass": null,
-    "try": null,
-    "phase": "Review",
-    "model": "opus",
-    "running": true,
-    "start": "2026-12-19T20:16:39.160Z",
+    "start": "2026-12-19T20:33:20.556Z",
     "end": null
    },
    "stageDone": [
@@ -1077,6 +1079,85 @@
  ],
  "agents": [
   {
+   "label": "relayoutCheck:eyrie:warrior:2",
+   "stage": "relayoutCheck",
+   "faction": "eyrie",
+   "pass": null,
+   "try": null,
+   "phase": "Review",
+   "model": "opus",
+   "running": true,
+   "start": "2026-12-19T20:39:49.014Z",
+   "end": null
+  },
+  {
+   "label": "relayoutFix:eyrie:warrior:1",
+   "stage": "relayoutFix",
+   "faction": "eyrie",
+   "pass": null,
+   "try": null,
+   "phase": "Build",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-19T20:39:35.279Z",
+   "end": "2026-12-19T20:39:49.009Z",
+   "score": null,
+   "findings": 0
+  },
+  {
+   "label": "relayoutCheck:eyrie:warrior:1",
+   "stage": "relayoutCheck",
+   "faction": "eyrie",
+   "pass": null,
+   "try": null,
+   "phase": "Review",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-19T20:38:58.421Z",
+   "end": "2026-12-19T20:39:35.266Z",
+   "score": null,
+   "pass_ok": false,
+   "findings": 0
+  },
+  {
+   "label": "relayoutWarrior:augury",
+   "stage": "relayoutWarrior",
+   "faction": "",
+   "pass": null,
+   "try": null,
+   "phase": "Art",
+   "model": "opus",
+   "running": true,
+   "start": "2026-12-19T20:38:45.778Z",
+   "end": null
+  },
+  {
+   "label": "relayoutWarrior:eyrie",
+   "stage": "relayoutWarrior",
+   "faction": "",
+   "pass": null,
+   "try": null,
+   "phase": "Art",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-19T20:36:53.579Z",
+   "end": "2026-12-19T20:38:58.416Z",
+   "score": null,
+   "findings": 0
+  },
+  {
+   "label": "relayoutFix:skunkpany:layout:3",
+   "stage": "relayoutFix",
+   "faction": "skunkpany",
+   "pass": null,
+   "try": null,
+   "phase": "Build",
+   "model": "opus",
+   "running": true,
+   "start": "2026-12-19T20:33:20.556Z",
+   "end": null
+  },
+  {
    "label": "relayoutCheck:augury:layout:5",
    "stage": "relayoutCheck",
    "faction": "augury",
@@ -1084,9 +1165,12 @@
    "try": null,
    "phase": "Review",
    "model": "opus",
-   "running": true,
+   "running": false,
    "start": "2026-12-19T20:28:01.046Z",
-   "end": null
+   "end": "2026-12-19T20:38:45.766Z",
+   "score": null,
+   "pass_ok": false,
+   "findings": 0
   },
   {
    "label": "relayoutCheck:skunkpany:layout:3",
@@ -1096,9 +1180,12 @@
    "try": null,
    "phase": "Review",
    "model": "opus",
-   "running": true,
+   "running": false,
    "start": "2026-12-19T20:23:36.619Z",
-   "end": null
+   "end": "2026-12-19T20:33:20.535Z",
+   "score": null,
+   "pass_ok": false,
+   "findings": 0
   },
   {
    "label": "relayoutCheck:eyrie:layout:5",
@@ -1108,9 +1195,12 @@
    "try": null,
    "phase": "Review",
    "model": "opus",
-   "running": true,
+   "running": false,
    "start": "2026-12-19T20:16:39.160Z",
-   "end": null
+   "end": "2026-12-19T20:36:53.567Z",
+   "score": null,
+   "pass_ok": false,
+   "findings": 0
   },
   {
    "label": "relayoutFix:augury:layout:4",
@@ -1411,89 +1501,6 @@
    "end": "2026-12-19T17:37:44.024Z",
    "score": null,
    "pass_ok": false,
-   "findings": 0
-  },
-  {
-   "label": "relayoutLayout:augury",
-   "stage": "relayoutLayout",
-   "faction": "",
-   "pass": null,
-   "try": null,
-   "phase": "Build",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-19T16:18:44.802Z",
-   "end": "2026-12-19T16:47:16.577Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "quota:augury:relayout",
-   "stage": "quota",
-   "faction": "augury",
-   "pass": null,
-   "try": null,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-19T16:18:35.471Z",
-   "end": "2026-12-19T16:18:44.796Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "setup:relayout-augury",
-   "stage": "setup",
-   "faction": "",
-   "pass": null,
-   "try": null,
-   "phase": "Setup",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-19T16:18:18.723Z",
-   "end": "2026-12-19T16:18:35.462Z"
-  },
-  {
-   "label": "relayoutFix:eyrie:layout:1",
-   "stage": "relayoutFix",
-   "faction": "eyrie",
-   "pass": null,
-   "try": null,
-   "phase": "Build",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-19T16:14:03.149Z",
-   "end": "2026-12-19T17:25:30.114Z",
-   "score": null,
-   "findings": 0
-  },
-  {
-   "label": "relayoutCheck:eyrie:layout:1",
-   "stage": "relayoutCheck",
-   "faction": "eyrie",
-   "pass": null,
-   "try": null,
-   "phase": "Review",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-19T16:04:04.844Z",
-   "end": "2026-12-19T16:14:03.119Z",
-   "score": null,
-   "pass_ok": false,
-   "findings": 0
-  },
-  {
-   "label": "relayoutLayout:eyrie",
-   "stage": "relayoutLayout",
-   "faction": "",
-   "pass": null,
-   "try": null,
-   "phase": "Build",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-19T15:29:58.555Z",
-   "end": "2026-12-19T16:04:04.831Z",
-   "score": null,
    "findings": 0
   }
  ],
@@ -5157,7 +5164,7 @@
     },
     {
      "name": "factory/relayout-eyrie",
-     "ahead": 10,
+     "ahead": 12,
      "date": "2026-12-19"
     },
     {
@@ -5171,8 +5178,13 @@
      "date": "2026-12-19"
     },
     {
-     "name": "feat/pieces-b",
+     "name": "feat/pieces-a",
      "ahead": 1,
+     "date": "2026-12-19"
+    },
+    {
+     "name": "feat/pieces-b",
+     "ahead": 2,
      "date": "2026-12-19"
     },
     {
@@ -5225,7 +5237,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-19T20:30:12.000Z",
+    "lastRun": "2026-12-19T20:40:00.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5236,8 +5248,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-19T20:05:29.000Z",
-    "nextRun": "2026-12-19T20:35:00.000Z",
+    "lastRun": "2026-12-19T20:35:15.000Z",
+    "nextRun": "2026-12-19T21:05:00.000Z",
     "lastNote": null
    },
    {
@@ -5397,6 +5409,20 @@
     }
    ],
    "last24": [
+    {
+     "hash": "15cbc03",
+     "time": "2026-12-19T21:39:44+01:00",
+     "subject": "relayout eyrie: warrior fix 1",
+     "agent": "lead",
+     "branch": "factory/relayout-eyrie"
+    },
+    {
+     "hash": "34d5189",
+     "time": "2026-12-19T21:38:53+01:00",
+     "subject": "relayout eyrie: warrior by Astra",
+     "agent": "lead",
+     "branch": "factory/relayout-eyrie"
+    },
     {
      "hash": "cb4742c",
      "time": "2026-12-19T21:27:53+01:00",
@@ -5802,23 +5828,9 @@
      "subject": "relayout arachnid: layout fix 3",
      "agent": "lead",
      "branch": "factory/relayout-arachnid"
-    },
-    {
-     "hash": "8c85a9d",
-     "time": "2026-12-19T17:02:56+01:00",
-     "subject": "relayout twilight: warrior fix 2",
-     "agent": "lead",
-     "branch": "factory/relayout-arachnid"
-    },
-    {
-     "hash": "2406073",
-     "time": "2026-12-19T17:00:26+01:00",
-     "subject": "relayout twilight: warrior fix 1",
-     "agent": "lead",
-     "branch": "factory/relayout-arachnid"
     }
    ],
-   "last24Count": 311
+   "last24Count": 313
   },
   "trust": {
    "tests": {
@@ -6703,7 +6715,7 @@
   },
   "chatgpt": {
    "quota": {
-    "seen": "2026-12-19T20:19:12.938Z",
+    "seen": "2026-12-19T20:38:48.546Z",
     "primary": {
      "usedPercent": 63,
      "windowMinutes": 10080,
@@ -6712,8 +6724,8 @@
     "secondary": null
    },
    "calls": {
-    "today": 486,
-    "last7": 544,
+    "today": 487,
+    "last7": 545,
     "perFaction": {
      "lupine_pact": 24,
      "dragon_cult": 5,
@@ -6817,7 +6829,7 @@
      "diaspora": 38,
      "knaves": 37,
      "twilight": 39,
-     "eyrie": 16,
+     "eyrie": 17,
      "lizard": 34,
      "woodland": 17,
      "vagabond": 88,
@@ -29484,10 +29496,10 @@
     "total": 77139868
    },
    "augury": {
-    "input": 2450,
-    "output": 704302,
-    "cacheCreate": 16606917,
-    "cacheRead": 107317681,
+    "input": 2500,
+    "output": 716826,
+    "cacheCreate": 16735712,
+    "cacheRead": 109017334,
     "stages": {
      "quota": {
       "input": 16,
@@ -29506,12 +29518,12 @@
       "total": 583767
      },
      "relayoutCheck": {
-      "input": 148,
-      "output": 45597,
-      "cacheCreate": 746998,
-      "cacheRead": 4773288,
-      "fresh": 792743,
-      "total": 5566031
+      "input": 186,
+      "output": 56542,
+      "cacheCreate": 825428,
+      "cacheRead": 6162031,
+      "fresh": 882156,
+      "total": 7044187
      },
      "relayoutFix": {
       "input": 178,
@@ -29520,6 +29532,14 @@
       "cacheRead": 5667744,
       "fresh": 1112837,
       "total": 6780581
+     },
+     "relayoutWarrior": {
+      "input": 12,
+      "output": 1579,
+      "cacheCreate": 50365,
+      "cacheRead": 310910,
+      "fresh": 51956,
+      "total": 362866
      },
      "reader": {
       "input": 62,
@@ -29723,17 +29743,17 @@
       "id": "wf_5c243280-72f",
       "first": "2026-12-19",
       "last": "2026-12-19",
-      "agents": 11
+      "agents": 12
      }
     ],
-    "agents": 52,
+    "agents": 53,
     "first": "2026-11-19",
     "last": "2026-12-19",
     "pictures": 18,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 17313669,
-    "total": 124631350
+    "fresh": 17455038,
+    "total": 126472372
    },
    "lizard": {
     "input": 2914,
@@ -29966,10 +29986,10 @@
     "total": 149245618
    },
    "eyrie": {
-    "input": 1514,
-    "output": 464342,
-    "cacheCreate": 6177721,
-    "cacheRead": 67965495,
+    "input": 1586,
+    "output": 478368,
+    "cacheCreate": 6500992,
+    "cacheRead": 69890169,
     "stages": {
      "quota": {
       "input": 12,
@@ -29988,20 +30008,36 @@
       "total": 721400
      },
      "relayoutCheck": {
-      "input": 168,
-      "output": 52489,
-      "cacheCreate": 768601,
-      "cacheRead": 5551857,
-      "fresh": 821258,
-      "total": 6373115
+      "input": 202,
+      "output": 60250,
+      "cacheCreate": 949405,
+      "cacheRead": 6454490,
+      "fresh": 1009857,
+      "total": 7464347
      },
      "relayoutFix": {
-      "input": 164,
-      "output": 40785,
-      "cacheCreate": 1381832,
-      "cacheRead": 4659894,
-      "fresh": 1422781,
-      "total": 6082675
+      "input": 172,
+      "output": 42345,
+      "cacheCreate": 1429743,
+      "cacheRead": 4845159,
+      "fresh": 1472260,
+      "total": 6317419
+     },
+     "relayoutWarrior": {
+      "input": 28,
+      "output": 4505,
+      "cacheCreate": 53659,
+      "cacheRead": 824292,
+      "fresh": 58192,
+      "total": 882484
+     },
+     "relayoutGate": {
+      "input": 2,
+      "output": 200,
+      "cacheCreate": 40897,
+      "cacheRead": 12484,
+      "fresh": 41099,
+      "total": 53583
      },
      "officialPrep": {
       "input": 120,
@@ -30159,23 +30195,23 @@
       "id": "wf_6b3a8ac2-ac1",
       "first": "2026-12-19",
       "last": "2026-12-19",
-      "agents": 11
+      "agents": 16
      }
     ],
-    "agents": 36,
+    "agents": 41,
     "first": "2026-12-13",
     "last": "2026-12-19",
-    "pictures": 16,
+    "pictures": 17,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 6643577,
-    "total": 74609072
+    "fresh": 6980946,
+    "total": 76871115
    },
    "skunkpany": {
-    "input": 2220,
-    "output": 686870,
-    "cacheCreate": 12313609,
-    "cacheRead": 97476783,
+    "input": 2254,
+    "output": 700911,
+    "cacheCreate": 12508862,
+    "cacheRead": 98495066,
     "stages": {
      "quota": {
       "input": 16,
@@ -30194,20 +30230,20 @@
       "total": 789120
      },
      "relayoutCheck": {
-      "input": 90,
-      "output": 28952,
-      "cacheCreate": 596332,
-      "cacheRead": 2864408,
-      "fresh": 625374,
-      "total": 3489782
+      "input": 112,
+      "output": 39493,
+      "cacheCreate": 671591,
+      "cacheRead": 3621276,
+      "fresh": 711196,
+      "total": 4332472
      },
      "relayoutFix": {
-      "input": 112,
-      "output": 31347,
-      "cacheCreate": 460233,
-      "cacheRead": 4205208,
-      "fresh": 491692,
-      "total": 4696900
+      "input": 124,
+      "output": 34847,
+      "cacheCreate": 580227,
+      "cacheRead": 4466623,
+      "fresh": 615198,
+      "total": 5081821
      },
      "reader": {
       "input": 68,
@@ -30411,17 +30447,17 @@
       "id": "wf_734f0f1c-31b",
       "first": "2026-12-19",
       "last": "2026-12-19",
-      "agents": 7
+      "agents": 8
      }
     ],
-    "agents": 49,
+    "agents": 50,
     "first": "2026-11-19",
     "last": "2026-12-19",
     "pictures": 30,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 13002699,
-    "total": 110479482
+    "fresh": 13212027,
+    "total": 111707093
    },
    "vagabond2": {
     "input": 612,
