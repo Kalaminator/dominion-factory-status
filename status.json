@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T21:20:00.616Z",
+ "generatedAt": "2026-12-19T21:30:29.751Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -249,7 +249,7 @@
  ],
  "run": {
   "id": "wf_734f0f1c-31b",
-  "modified": "2026-12-19T21:17:11.559Z",
+  "modified": "2026-12-19T21:27:06.250Z",
   "running": 1,
   "faction": "skunkpany",
   "stageDone": [
@@ -261,15 +261,15 @@
   ]
  },
  "now": {
-  "label": "relayoutCheck:skunkpany:layout:5",
-  "stage": "relayoutCheck",
-  "faction": "skunkpany",
+  "label": "relayoutWarrior:skunkpany",
+  "stage": "relayoutWarrior",
+  "faction": "",
   "pass": null,
   "try": null,
-  "phase": "Review",
+  "phase": "Art",
   "model": "opus",
   "running": true,
-  "start": "2026-12-19T21:17:11.556Z",
+  "start": "2026-12-19T21:27:06.246Z",
   "end": null
  },
  "scores": [],
@@ -927,9 +927,9 @@
  "recentRuns": [
   {
    "id": "wf_734f0f1c-31b",
-   "modified": "2026-12-19T21:17:11.559Z",
+   "modified": "2026-12-19T21:27:06.250Z",
    "running": 1,
-   "agents": 12
+   "agents": 13
   },
   {
    "id": "wf_41c3915d-aee",
@@ -1003,17 +1003,17 @@
    "id": "wf_734f0f1c-31b",
    "batch": "relayout-skunkpany",
    "faction": "skunkpany",
-   "modified": "2026-12-19T21:17:11.559Z",
+   "modified": "2026-12-19T21:27:06.250Z",
    "now": {
-    "label": "relayoutCheck:skunkpany:layout:5",
-    "stage": "relayoutCheck",
-    "faction": "skunkpany",
+    "label": "relayoutWarrior:skunkpany",
+    "stage": "relayoutWarrior",
+    "faction": "",
     "pass": null,
     "try": null,
-    "phase": "Review",
+    "phase": "Art",
     "model": "opus",
     "running": true,
-    "start": "2026-12-19T21:17:11.556Z",
+    "start": "2026-12-19T21:27:06.246Z",
     "end": null
    },
    "stageDone": [
@@ -1071,6 +1071,18 @@
  ],
  "agents": [
   {
+   "label": "relayoutWarrior:skunkpany",
+   "stage": "relayoutWarrior",
+   "faction": "",
+   "pass": null,
+   "try": null,
+   "phase": "Art",
+   "model": "opus",
+   "running": true,
+   "start": "2026-12-19T21:27:06.246Z",
+   "end": null
+  },
+  {
    "label": "relayoutCheck:skunkpany:layout:5",
    "stage": "relayoutCheck",
    "faction": "skunkpany",
@@ -1078,9 +1090,12 @@
    "try": null,
    "phase": "Review",
    "model": "opus",
-   "running": true,
+   "running": false,
    "start": "2026-12-19T21:17:11.556Z",
-   "end": null
+   "end": "2026-12-19T21:27:06.233Z",
+   "score": null,
+   "pass_ok": false,
+   "findings": 0
   },
   {
    "label": "relayoutLayout:pirates",
@@ -4964,7 +4979,7 @@
   "release": {
    "live": "dominion-v289",
    "main": "dominion-v289",
-   "commitsSinceLive": 296
+   "commitsSinceLive": 298
   },
   "branches": {
    "list": [
@@ -5000,7 +5015,7 @@
     },
     {
      "name": "feat/pieces-d",
-     "ahead": 1,
+     "ahead": 2,
      "date": "2026-12-19"
     },
     {
@@ -5053,7 +5068,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-19T21:20:00.000Z",
+    "lastRun": "2026-12-19T21:30:29.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5169,10 +5184,20 @@
     },
     {
      "date": "2026-12-19",
-     "commits": 283
+     "commits": 285
     }
    ],
    "latest": [
+    {
+     "hash": "3902d0a",
+     "date": "2026-12-19",
+     "subject": "Merge fix/pieces-faction-tile: pieces on the faction colour tile (user 2026-12-19)"
+    },
+    {
+     "hash": "5082496",
+     "date": "2026-12-19",
+     "subject": "pieces: buildings and tokens keep the faction colour tile; the suit shows in the symbol only (user 2026-12-19)"
+    },
     {
      "hash": "7749c65",
      "date": "2026-12-19",
@@ -5212,19 +5237,23 @@
      "hash": "6ba0648",
      "date": "2026-12-19",
      "subject": "factory: token log for relayout-arachnid"
-    },
-    {
-     "hash": "8a35b10",
-     "date": "2026-12-19",
-     "subject": "Merge factory/relayout-arachnid: Arachnid HUD relayout by Astra, pieces through the resolver, new spider warrior, mutation tracks split"
-    },
-    {
-     "hash": "0e9b11f",
-     "date": "2026-12-19",
-     "subject": "Merge main into relayout-arachnid"
     }
    ],
    "last24": [
+    {
+     "hash": "3902d0a",
+     "time": "2026-12-19T22:20:13+01:00",
+     "subject": "Merge fix/pieces-faction-tile: pieces on the faction colour tile (user 2026-12-19)",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "5082496",
+     "time": "2026-12-19T22:20:13+01:00",
+     "subject": "pieces: buildings and tokens keep the faction colour tile; the suit shows in the symbol only (user 2026-12-19)",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "68ece7a",
      "time": "2026-12-19T22:18:09+01:00",
@@ -5630,23 +5659,9 @@
      "subject": "relayout eyrie: handoff after layout fix 1",
      "agent": "lead",
      "branch": "factory/relayout-eyrie"
-    },
-    {
-     "hash": "6ccdb94",
-     "time": "2026-12-19T18:24:09+01:00",
-     "subject": "relayout arachnid: warrior fix 3",
-     "agent": "lead",
-     "branch": "factory/relayout-arachnid"
-    },
-    {
-     "hash": "345aa51",
-     "time": "2026-12-19T18:19:04+01:00",
-     "subject": "relayout arachnid: warrior fix 2",
-     "agent": "lead",
-     "branch": "factory/relayout-arachnid"
     }
    ],
-   "last24Count": 325
+   "last24Count": 327
   },
   "trust": {
    "tests": {
@@ -6531,17 +6546,17 @@
   },
   "chatgpt": {
    "quota": {
-    "seen": "2026-12-19T21:16:34.808Z",
+    "seen": "2026-12-19T21:29:40.576Z",
     "primary": {
-     "usedPercent": 64,
+     "usedPercent": 65,
      "windowMinutes": 10080,
-     "resetsAt": "2026-12-22T20:58:04.000Z"
+     "resetsAt": "2026-12-22T20:58:03.000Z"
     },
     "secondary": null
    },
    "calls": {
-    "today": 494,
-    "last7": 549,
+    "today": 501,
+    "last7": 556,
     "perFaction": {
      "lupine_pact": 24,
      "dragon_cult": 5,
@@ -6549,10 +6564,10 @@
      "angry_riverfolk": 9,
      "arachnid": 61,
      "arachnidassoc": 8,
-     "skunkpany": 35,
+     "skunkpany": 36,
      "augury": 20,
-     "pirates": 8,
-     "pirates2": 10,
+     "pirates": 11,
+     "pirates2": 13,
      "blackpaw": 6,
      "blacktail": 7,
      "blossom_empire": 10,
@@ -28520,10 +28535,10 @@
     "total": 79656586
    },
    "pirates": {
-    "input": 2218,
-    "output": 628747,
-    "cacheCreate": 12719075,
-    "cacheRead": 102222399,
+    "input": 2224,
+    "output": 629683,
+    "cacheCreate": 12785072,
+    "cacheRead": 102351820,
     "stages": {
      "quota": {
       "input": 16,
@@ -28534,12 +28549,12 @@
       "total": 456553
      },
      "relayoutLayout": {
-      "input": 8,
-      "output": 3282,
-      "cacheCreate": 98311,
-      "cacheRead": 141834,
-      "fresh": 101601,
-      "total": 243435
+      "input": 14,
+      "output": 4218,
+      "cacheCreate": 164308,
+      "cacheRead": 271255,
+      "fresh": 168540,
+      "total": 439795
      },
      "reader": {
       "input": 68,
@@ -28757,11 +28772,11 @@
     "agents": 45,
     "first": "2026-11-19",
     "last": "2026-12-19",
-    "pictures": 8,
+    "pictures": 11,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 13350040,
-    "total": 115572439
+    "fresh": 13416979,
+    "total": 115768799
    },
    "vagabond": {
     "input": 794,
@@ -28872,10 +28887,10 @@
     "total": 28467994
    },
    "pirates2": {
-    "input": 2232,
-    "output": 620496,
-    "cacheCreate": 14350017,
-    "cacheRead": 105587148,
+    "input": 2240,
+    "output": 621871,
+    "cacheCreate": 14407959,
+    "cacheRead": 105802927,
     "stages": {
      "quota": {
       "input": 16,
@@ -28886,12 +28901,12 @@
       "total": 457095
      },
      "relayoutLayout": {
-      "input": 12,
-      "output": 3852,
-      "cacheCreate": 100301,
-      "cacheRead": 269740,
-      "fresh": 104165,
-      "total": 373905
+      "input": 20,
+      "output": 5227,
+      "cacheCreate": 158243,
+      "cacheRead": 485519,
+      "fresh": 163490,
+      "total": 649009
      },
      "reader": {
       "input": 60,
@@ -29109,11 +29124,11 @@
     "agents": 43,
     "first": "2026-11-19",
     "last": "2026-12-19",
-    "pictures": 10,
+    "pictures": 13,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 14972745,
-    "total": 120559893
+    "fresh": 15032070,
+    "total": 120834997
    },
    "duchy": {
     "input": 1898,
@@ -30532,10 +30547,10 @@
     "total": 81961040
    },
    "skunkpany": {
-    "input": 2308,
-    "output": 721274,
-    "cacheCreate": 12863153,
-    "cacheRead": 100019091,
+    "input": 2350,
+    "output": 737114,
+    "cacheCreate": 13002406,
+    "cacheRead": 101394326,
     "stages": {
      "quota": {
       "input": 16,
@@ -30554,12 +30569,12 @@
       "total": 789120
      },
      "relayoutCheck": {
-      "input": 142,
-      "output": 51466,
-      "cacheCreate": 840884,
-      "cacheRead": 4532208,
-      "fresh": 892492,
-      "total": 5424700
+      "input": 174,
+      "output": 65136,
+      "cacheCreate": 928147,
+      "cacheRead": 5652109,
+      "fresh": 993457,
+      "total": 6645566
      },
      "relayoutFix": {
       "input": 148,
@@ -30568,6 +30583,14 @@
       "cacheRead": 5079716,
       "fresh": 808610,
       "total": 5888326
+     },
+     "relayoutWarrior": {
+      "input": 10,
+      "output": 2170,
+      "cacheCreate": 51990,
+      "cacheRead": 255334,
+      "fresh": 54170,
+      "total": 309504
      },
      "reader": {
       "input": 68,
@@ -30771,17 +30794,17 @@
       "id": "wf_734f0f1c-31b",
       "first": "2026-12-19",
       "last": "2026-12-19",
-      "agents": 11
+      "agents": 12
      }
     ],
-    "agents": 53,
+    "agents": 54,
     "first": "2026-11-19",
     "last": "2026-12-19",
-    "pictures": 35,
+    "pictures": 36,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 13586735,
-    "total": 113605826
+    "fresh": 13741870,
+    "total": 115136196
    },
    "vagabond2": {
     "input": 612,
