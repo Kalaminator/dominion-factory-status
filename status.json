@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T21:53:49.163Z",
+ "generatedAt": "2026-12-19T22:00:01.561Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -248,27 +248,29 @@
   }
  ],
  "run": {
-  "id": "wf_41c3915d-aee",
-  "modified": "2026-12-19T21:52:40.133Z",
+  "id": "wf_734f0f1c-31b",
+  "modified": "2026-12-19T21:59:04.522Z",
   "running": 1,
-  "faction": "pirates",
+  "faction": "skunkpany",
   "stageDone": [
    "setup",
    "quota",
    "relayoutLayout",
-   "relayoutCheck"
+   "relayoutCheck",
+   "relayoutFix",
+   "relayoutWarrior"
   ]
  },
  "now": {
-  "label": "relayoutFix:pirates:layout:1",
+  "label": "relayoutFix:skunkpany:warrior:4",
   "stage": "relayoutFix",
-  "faction": "pirates",
+  "faction": "skunkpany",
   "pass": null,
   "try": null,
   "phase": "Build",
   "model": "opus",
   "running": true,
-  "start": "2026-12-19T21:52:40.128Z",
+  "start": "2026-12-19T21:59:04.521Z",
   "end": null
  },
  "scores": [],
@@ -925,16 +927,16 @@
  "doneCount": 104,
  "recentRuns": [
   {
+   "id": "wf_734f0f1c-31b",
+   "modified": "2026-12-19T21:59:04.522Z",
+   "running": 1,
+   "agents": 21
+  },
+  {
    "id": "wf_41c3915d-aee",
    "modified": "2026-12-19T21:52:40.133Z",
    "running": 1,
    "agents": 5
-  },
-  {
-   "id": "wf_734f0f1c-31b",
-   "modified": "2026-12-19T21:52:19.040Z",
-   "running": 1,
-   "agents": 17
   },
   {
    "id": "wf_501ade16-bc2",
@@ -999,6 +1001,32 @@
  ],
  "factories": [
   {
+   "id": "wf_734f0f1c-31b",
+   "batch": "relayout-skunkpany",
+   "faction": "skunkpany",
+   "modified": "2026-12-19T21:59:04.522Z",
+   "now": {
+    "label": "relayoutFix:skunkpany:warrior:4",
+    "stage": "relayoutFix",
+    "faction": "skunkpany",
+    "pass": null,
+    "try": null,
+    "phase": "Build",
+    "model": "opus",
+    "running": true,
+    "start": "2026-12-19T21:59:04.521Z",
+    "end": null
+   },
+   "stageDone": [
+    "setup",
+    "quota",
+    "relayoutLayout",
+    "relayoutCheck",
+    "relayoutFix",
+    "relayoutWarrior"
+   ]
+  },
+  {
    "id": "wf_41c3915d-aee",
    "batch": "relayout-pirates",
    "faction": "pirates",
@@ -1020,32 +1048,6 @@
     "quota",
     "relayoutLayout",
     "relayoutCheck"
-   ]
-  },
-  {
-   "id": "wf_734f0f1c-31b",
-   "batch": "relayout-skunkpany",
-   "faction": "skunkpany",
-   "modified": "2026-12-19T21:52:19.040Z",
-   "now": {
-    "label": "relayoutFix:skunkpany:warrior:2",
-    "stage": "relayoutFix",
-    "faction": "skunkpany",
-    "pass": null,
-    "try": null,
-    "phase": "Build",
-    "model": "opus",
-    "running": true,
-    "start": "2026-12-19T21:52:19.038Z",
-    "end": null
-   },
-   "stageDone": [
-    "setup",
-    "quota",
-    "relayoutLayout",
-    "relayoutCheck",
-    "relayoutFix",
-    "relayoutWarrior"
    ]
   },
   {
@@ -1075,6 +1077,62 @@
  ],
  "agents": [
   {
+   "label": "relayoutFix:skunkpany:warrior:4",
+   "stage": "relayoutFix",
+   "faction": "skunkpany",
+   "pass": null,
+   "try": null,
+   "phase": "Build",
+   "model": "opus",
+   "running": true,
+   "start": "2026-12-19T21:59:04.521Z",
+   "end": null
+  },
+  {
+   "label": "relayoutCheck:skunkpany:warrior:4",
+   "stage": "relayoutCheck",
+   "faction": "skunkpany",
+   "pass": null,
+   "try": null,
+   "phase": "Review",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-19T21:56:42.246Z",
+   "end": "2026-12-19T21:59:04.511Z",
+   "score": null,
+   "pass_ok": false,
+   "findings": 0
+  },
+  {
+   "label": "relayoutFix:skunkpany:warrior:3",
+   "stage": "relayoutFix",
+   "faction": "skunkpany",
+   "pass": null,
+   "try": null,
+   "phase": "Build",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-19T21:55:08.293Z",
+   "end": "2026-12-19T21:56:42.234Z",
+   "score": null,
+   "findings": 0
+  },
+  {
+   "label": "relayoutCheck:skunkpany:warrior:3",
+   "stage": "relayoutCheck",
+   "faction": "skunkpany",
+   "pass": null,
+   "try": null,
+   "phase": "Review",
+   "model": "opus",
+   "running": false,
+   "start": "2026-12-19T21:53:59.339Z",
+   "end": "2026-12-19T21:55:08.280Z",
+   "score": null,
+   "pass_ok": false,
+   "findings": 0
+  },
+  {
    "label": "relayoutFix:pirates:layout:1",
    "stage": "relayoutFix",
    "faction": "pirates",
@@ -1094,9 +1152,11 @@
    "try": null,
    "phase": "Build",
    "model": "opus",
-   "running": true,
+   "running": false,
    "start": "2026-12-19T21:52:19.038Z",
-   "end": null
+   "end": "2026-12-19T21:53:59.327Z",
+   "score": null,
+   "findings": 0
   },
   {
    "label": "relayoutFix:pirates2:layout:1",
@@ -1436,18 +1496,6 @@
    "end": "2026-12-19T17:46:24.891Z",
    "score": null,
    "findings": 0
-  },
-  {
-   "label": "setup:relayout-skunkpany",
-   "stage": "setup",
-   "faction": "",
-   "pass": null,
-   "try": null,
-   "phase": "Setup",
-   "model": "opus",
-   "running": false,
-   "start": "2026-12-19T17:45:58.383Z",
-   "end": "2026-12-19T17:46:15.657Z"
   }
  ],
  "elements": [
@@ -5120,7 +5168,7 @@
     },
     {
      "name": "factory/relayout-skunkpany",
-     "ahead": 8,
+     "ahead": 9,
      "date": "2026-12-19"
     },
     {
@@ -5178,8 +5226,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-19T21:50:24.000Z",
-    "nextRun": "2026-12-19T22:00:00.000Z",
+    "lastRun": "2026-12-19T22:00:01.000Z",
+    "nextRun": null,
     "lastNote": null
    },
    {
@@ -5350,6 +5398,13 @@
     }
    ],
    "last24": [
+    {
+     "hash": "87fc931",
+     "time": "2026-12-19T22:56:37+01:00",
+     "subject": "relayout skunkpany: warrior fix 3",
+     "agent": "lead",
+     "branch": "factory/relayout-skunkpany"
+    },
     {
      "hash": "0eada00",
      "time": "2026-12-19T22:53:53+01:00",
@@ -5762,16 +5817,9 @@
      "subject": "relayout augury: layout fix 1",
      "agent": "lead",
      "branch": "factory/relayout-augury"
-    },
-    {
-     "hash": "f4c4083",
-     "time": "2026-12-19T19:31:57+01:00",
-     "subject": "relayout eyrie: layout fix 2",
-     "agent": "lead",
-     "branch": "factory/relayout-eyrie"
     }
    ],
-   "last24Count": 343
+   "last24Count": 344
   },
   "trust": {
    "tests": {
@@ -6656,16 +6704,16 @@
   },
   "chatgpt": {
    "quota": {
-    "seen": "2026-12-19T21:53:40.525Z",
+    "seen": "2026-12-19T21:58:21.929Z",
     "primary": {
-     "usedPercent": 66,
+     "usedPercent": 0,
      "windowMinutes": 10080,
-     "resetsAt": "2026-12-22T20:58:04.000Z"
+     "resetsAt": "2026-12-26T21:53:20.000Z"
     },
     "secondary": null
    },
    "calls": {
-    "today": 520,
+    "today": 521,
     "last7": 575,
     "perFaction": {
      "lupine_pact": 24,
@@ -6674,7 +6722,7 @@
      "angry_riverfolk": 9,
      "arachnid": 61,
      "arachnidassoc": 8,
-     "skunkpany": 44,
+     "skunkpany": 45,
      "augury": 20,
      "pirates": 17,
      "pirates2": 18,
@@ -29013,10 +29061,10 @@
     "total": 28467994
    },
    "pirates2": {
-    "input": 2284,
-    "output": 637256,
-    "cacheCreate": 14697364,
-    "cacheRead": 107048728,
+    "input": 2294,
+    "output": 639448,
+    "cacheCreate": 14759970,
+    "cacheRead": 107347602,
     "stages": {
      "quota": {
       "input": 16,
@@ -29043,12 +29091,12 @@
       "total": 879245
      },
      "relayoutFix": {
-      "input": 14,
-      "output": 3611,
-      "cacheCreate": 53980,
-      "cacheRead": 394181,
-      "fresh": 57605,
-      "total": 451786
+      "input": 24,
+      "output": 5803,
+      "cacheCreate": 116586,
+      "cacheRead": 693055,
+      "fresh": 122413,
+      "total": 815468
      },
      "reader": {
       "input": 60,
@@ -29269,8 +29317,8 @@
     "pictures": 18,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 15336904,
-    "total": 122385632
+    "fresh": 15401712,
+    "total": 122749314
    },
    "duchy": {
     "input": 1898,
@@ -30689,10 +30737,10 @@
     "total": 81961040
    },
    "skunkpany": {
-    "input": 2448,
-    "output": 760247,
-    "cacheCreate": 13325186,
-    "cacheRead": 104133177,
+    "input": 2518,
+    "output": 776736,
+    "cacheCreate": 13496559,
+    "cacheRead": 106136050,
     "stages": {
      "quota": {
       "input": 16,
@@ -30711,20 +30759,20 @@
       "total": 789120
      },
      "relayoutCheck": {
-      "input": 224,
-      "output": 76548,
-      "cacheCreate": 1081007,
-      "cacheRead": 7009727,
-      "fresh": 1157779,
-      "total": 8167506
+      "input": 274,
+      "output": 89150,
+      "cacheCreate": 1153417,
+      "cacheRead": 8514111,
+      "fresh": 1242841,
+      "total": 9756952
      },
      "relayoutFix": {
-      "input": 176,
-      "output": 49069,
-      "cacheCreate": 865377,
-      "cacheRead": 5823210,
-      "fresh": 914622,
-      "total": 6737832
+      "input": 196,
+      "output": 52956,
+      "cacheCreate": 964340,
+      "cacheRead": 6321699,
+      "fresh": 1017492,
+      "total": 7339191
      },
      "relayoutWarrior": {
       "input": 30,
@@ -30936,17 +30984,17 @@
       "id": "wf_734f0f1c-31b",
       "first": "2026-12-19",
       "last": "2026-12-19",
-      "agents": 17
+      "agents": 20
      }
     ],
-    "agents": 59,
+    "agents": 62,
     "first": "2026-11-19",
     "last": "2026-12-19",
-    "pictures": 44,
+    "pictures": 45,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 14087881,
-    "total": 118221058
+    "fresh": 14275813,
+    "total": 120411863
    },
    "vagabond2": {
     "input": 612,
