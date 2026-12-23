@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T22:30:29.764Z",
+ "generatedAt": "2026-12-23T22:40:29.761Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -5085,7 +5085,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-23T22:30:29.000Z",
+    "lastRun": "2026-12-23T22:40:29.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5096,9 +5096,9 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-23T22:05:05.000Z",
-    "nextRun": "2026-12-23T22:35:00.000Z",
-    "lastNote": null
+    "lastRun": "2026-12-23T22:35:29.000Z",
+    "nextRun": "2026-12-23T23:05:00.000Z",
+    "lastNote": "2026-12-23T23:36:33+01:00 end: exit 0"
    },
    {
     "key": "patrol",
@@ -5262,35 +5262,35 @@
      "time": "2026-12-23T23:09:14+01:00",
      "subject": "worries: the 2 x 2 map still differs a little from the one-piece still",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "0cadbd1",
      "time": "2026-12-23T23:00:58+01:00",
      "subject": "sw: bump to v290 (quality pass on the factions)",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "db32644",
      "time": "2026-12-23T22:23:47+01:00",
      "subject": "tests: fan rig clears an open card pick; the generic-tiles check uses its stand-in faction",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "7b16a7a",
      "time": "2026-12-23T22:16:02+01:00",
      "subject": "wiki: rebuild for the v290 release",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "e41b2e6",
      "time": "2026-12-23T21:55:14+01:00",
      "subject": "factories: add the OpenAI and Google factory tool files",
      "agent": "lead",
-     "branch": "main"
+     "branch": "feedback"
     },
     {
      "hash": "987acda",
@@ -5678,7 +5678,7 @@
      "branch": "factory/relayout-pigtroupe"
     }
    ],
-   "last24Count": 251
+   "last24Count": 250
   },
   "trust": {
    "tests": {
@@ -6867,12 +6867,9 @@
     },
     {
      "name": "q:open"
-    },
-    {
-     "name": "q:raw"
     }
    ],
-   "body": "tools/test-still.js fails since the 3D board fix of 2026-12-22 (0db52cf): the Autumn map picture baked in 2 x 2 pieces differs from the one-piece picture by 1.84 of 255 on average (limit 1.5), only on the trees; nobody can see it. The live game does not use this tool. Fix it before the 2D maps are baked with it.\n\nLedger rows: release v290, 2026-12-23\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 7856be41097a"
+   "body": "Plain: One check of our map picture tool fails. The trees on the Autumn map come out a tiny bit different, and no player can see it. When do we fix it?\nChoice A (built now): Leave it for now. The live game does not use this tool.\nChoice B: Fix it before we make the new 2D map pictures with this tool.\n\n---\ntools/test-still.js fails since the 3D board fix of 2026-12-22 (0db52cf): the Autumn map picture baked in 2 x 2 pieces differs from the one-piece picture by 1.84 of 255 on average (limit 1.5), only on the trees; nobody can see it. The live game does not use this tool. Fix it before the 2D maps are baked with it.\n\nLedger rows: release v290, 2026-12-23\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 7856be41097a\n"
   },
   {
    "number": 326,
@@ -38107,6 +38104,26 @@
   "helpers": {
    "runs": [
     {
+     "time": "2026-12-23T22:36:33.137Z",
+     "agent": "feedback",
+     "issues": [],
+     "elements": [],
+     "fresh": 19023,
+     "total": 312347,
+     "costUsd": 0.23234480000000002,
+     "durationMs": 24512
+    },
+    {
+     "time": "2026-12-23T22:36:04.046Z",
+     "agent": "feedback",
+     "issues": [],
+     "elements": [],
+     "fresh": 76548,
+     "total": 289336,
+     "costUsd": 0.6759456,
+     "durationMs": 24592
+    },
+    {
      "time": "2026-12-22T23:35:51.590Z",
      "agent": "feedback",
      "issues": [],
@@ -38519,47 +38536,6 @@
      "total": 2868563,
      "costUsd": 1.5138980000000002,
      "durationMs": 184996
-    },
-    {
-     "time": "2026-11-29T13:55:11.638Z",
-     "agent": "feedback",
-     "issues": [
-      100,
-      99,
-      98
-     ],
-     "elements": [
-      "collegiumalfaromancy",
-      "doomsayers",
-      "darkforest"
-     ],
-     "fresh": 96158,
-     "total": 2581283,
-     "costUsd": 1.4425489999999999,
-     "durationMs": 257507
-    },
-    {
-     "time": "2026-11-29T13:50:48.986Z",
-     "agent": "feedback",
-     "issues": [
-      100,
-      99,
-      98,
-      95,
-      94,
-      89
-     ],
-     "elements": [
-      "collegiumalfaromancy",
-      "doomsayers",
-      "darkforest",
-      "chameleander",
-      "angry_riverfolk"
-     ],
-     "fresh": 113542,
-     "total": 4742592,
-     "costUsd": 2.0952539999999997,
-     "durationMs": 696297
     }
    ],
    "perDay": [
@@ -38652,6 +38628,11 @@
      "day": "2026-12-22",
      "fresh": 63441,
      "total": 427653
+    },
+    {
+     "day": "2026-12-23",
+     "fresh": 95571,
+     "total": 601683
     }
    ],
    "byElement": {
@@ -38740,8 +38721,8 @@
      "runs": 3
     }
    },
-   "fresh": 4360149,
-   "total": 79139368
+   "fresh": 4455720,
+   "total": 79741051
   },
   "check": {
    "wf_f80ad8f3-b88": {
