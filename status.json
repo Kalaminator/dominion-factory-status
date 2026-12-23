@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T22:00:02.771Z",
+ "generatedAt": "2026-12-23T22:10:29.988Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -5015,8 +5015,8 @@
  "overview": {
   "release": {
    "live": "dominion-v289",
-   "main": "dominion-v289",
-   "commitsSinceLive": 1610
+   "main": "dominion-v290",
+   "commitsSinceLive": 1612
   },
   "branches": {
    "list": [
@@ -5085,7 +5085,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-23T22:00:02.000Z",
+    "lastRun": "2026-12-23T22:10:29.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5096,8 +5096,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-23T21:35:01.000Z",
-    "nextRun": "2026-12-23T22:05:00.000Z",
+    "lastRun": "2026-12-23T22:05:05.000Z",
+    "nextRun": "2026-12-23T22:35:00.000Z",
     "lastNote": null
    },
    {
@@ -5201,10 +5201,20 @@
     },
     {
      "date": "2026-12-23",
-     "commits": 222
+     "commits": 224
     }
    ],
    "latest": [
+    {
+     "hash": "dd4696a",
+     "date": "2026-12-23",
+     "subject": "worries: the 2 x 2 map still differs a little from the one-piece still"
+    },
+    {
+     "hash": "0cadbd1",
+     "date": "2026-12-23",
+     "subject": "sw: bump to v290 (quality pass on the factions)"
+    },
     {
      "hash": "db32644",
      "date": "2026-12-23",
@@ -5244,19 +5254,23 @@
      "hash": "d13b491",
      "date": "2026-12-23",
      "subject": "Merge factory/relayout-pigtroupe: Pig Troupe quality pass"
-    },
-    {
-     "hash": "fd67c59",
-     "date": "2026-12-23",
-     "subject": "plaguedoctors: Wander mini, clean satchel in every shelf, 1181 rules in one list, Spanish crafted title"
-    },
-    {
-     "hash": "f1f9ce4",
-     "date": "2026-12-23",
-     "subject": "Merge branch 'main' into factory/relayout-pigtroupe"
     }
    ],
    "last24": [
+    {
+     "hash": "dd4696a",
+     "time": "2026-12-23T23:09:14+01:00",
+     "subject": "worries: the 2 x 2 map still differs a little from the one-piece still",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "0cadbd1",
+     "time": "2026-12-23T23:00:58+01:00",
+     "subject": "sw: bump to v290 (quality pass on the factions)",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "db32644",
      "time": "2026-12-23T22:23:47+01:00",
@@ -5662,20 +5676,6 @@
      "subject": "relayout pigtroupe: layout fix 4",
      "agent": "lead",
      "branch": "factory/relayout-pigtroupe"
-    },
-    {
-     "hash": "791296b",
-     "time": "2026-12-23T11:47:38+01:00",
-     "subject": "relayout pond: layout by Astra (Marquise house layout)",
-     "agent": "lead",
-     "branch": "factory/relayout-pond"
-    },
-    {
-     "hash": "61df601",
-     "time": "2026-12-23T11:44:38+01:00",
-     "subject": "relayout owls DONE: blocking and majors fixed after the run; log, handoff, progress row",
-     "agent": "lead",
-     "branch": "factory/relayout-owls"
     }
    ],
    "last24Count": 258
