@@ -1,0 +1,145 @@
+{
+ "base": {
+  "name": "Base Game",
+  "kind": "official",
+  "order": 1
+ },
+ "riverfolk": {
+  "name": "Riverfolk Expansion",
+  "kind": "official",
+  "order": 2
+ },
+ "underworld": {
+  "name": "Underworld Expansion",
+  "kind": "official",
+  "order": 3
+ },
+ "marauders": {
+  "name": "Marauder Expansion",
+  "kind": "official",
+  "order": 4
+ },
+ "homeland": {
+  "name": "Homeland Expansion",
+  "kind": "official",
+  "order": 5
+ },
+ "vagabond-pack": {
+  "name": "Vagabond Pack",
+  "kind": "official",
+  "order": 6
+ },
+ "landmarks-pack": {
+  "name": "Landmarks Pack",
+  "kind": "official",
+  "order": 7
+ },
+ "exiles-partisans": {
+  "name": "Exiles & Partisans Deck",
+  "kind": "official",
+  "order": 8
+ },
+ "outsiders": {
+  "name": "Outsiders Expansion",
+  "kind": "fan",
+  "order": 21
+ },
+ "doomed": {
+  "name": "Doomed Expansion",
+  "kind": "fan",
+  "order": 22
+ },
+ "crusader": {
+  "name": "Crusader Expansion",
+  "kind": "fan",
+  "order": 23
+ },
+ "mountain-king": {
+  "name": "The Mountain King Expansion",
+  "kind": "fan",
+  "order": 24
+ },
+ "nemesis": {
+  "name": "Nemesis Expansion",
+  "kind": "fan",
+  "order": 25
+ },
+ "hinterlands": {
+  "name": "Hinterlands Expansion",
+  "kind": "fan",
+  "order": 26
+ },
+ "revelry": {
+  "name": "Revelry Expansion",
+  "kind": "fan",
+  "order": 27
+ },
+ "underbrush": {
+  "name": "Underbrush Expansion",
+  "kind": "fan",
+  "order": 28
+ },
+ "harvest": {
+  "name": "Dominion Harvest Expansion",
+  "kind": "fan",
+  "order": 29
+ },
+ "peasants-plunderers": {
+  "name": "Peasants & Plunderers",
+  "kind": "fan",
+  "order": 30
+ },
+ "saison-1": {
+  "name": "Saison 1 Fan Factions",
+  "kind": "fan",
+  "order": 31
+ },
+ "saison-2": {
+  "name": "Saison 2 Fan Factions",
+  "kind": "fan",
+  "order": 32
+ },
+ "rootjam-2021": {
+  "name": "RootJam 2021",
+  "kind": "fan",
+  "order": 33
+ },
+ "rootjam-2022": {
+  "name": "RootJam 2022",
+  "kind": "fan",
+  "order": 34
+ },
+ "rootjam-2024": {
+  "name": "RootJam 2024",
+  "kind": "fan",
+  "order": 35
+ },
+ "rootjam-2025": {
+  "name": "RootJam 2025",
+  "kind": "fan",
+  "order": 36
+ },
+ "fandmarks": {
+  "name": "Fandmarks",
+  "kind": "fan",
+  "order": 37
+ },
+ "fan-standalone": {
+  "name": "Standalone fan content",
+  "kind": "fan",
+  "order": 90,
+  "loose": true
+ },
+ "custom": {
+  "name": "Custom (this project)",
+  "kind": "fan",
+  "order": 91,
+  "loose": true
+ },
+ "workshop": {
+  "name": "Workshop (player-made)",
+  "kind": "fan",
+  "order": 92,
+  "loose": true
+ }
+}
