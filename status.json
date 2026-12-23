@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T21:20:00.480Z",
+ "generatedAt": "2026-12-23T21:30:02.483Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -5016,7 +5016,7 @@
   "release": {
    "live": "dominion-v289",
    "main": "dominion-v289",
-   "commitsSinceLive": 1609
+   "commitsSinceLive": 1610
   },
   "branches": {
    "list": [
@@ -5085,7 +5085,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-23T21:20:00.000Z",
+    "lastRun": "2026-12-23T21:30:02.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5201,10 +5201,15 @@
     },
     {
      "date": "2026-12-23",
-     "commits": 221
+     "commits": 222
     }
    ],
    "latest": [
+    {
+     "hash": "db32644",
+     "date": "2026-12-23",
+     "subject": "tests: fan rig clears an open card pick; the generic-tiles check uses its stand-in faction"
+    },
     {
      "hash": "7b16a7a",
      "date": "2026-12-23",
@@ -5249,14 +5254,16 @@
      "hash": "f1f9ce4",
      "date": "2026-12-23",
      "subject": "Merge branch 'main' into factory/relayout-pigtroupe"
-    },
-    {
-     "hash": "25b9d42",
-     "date": "2026-12-23",
-     "subject": "pigtroupe: rail scenes with whole vine sprays; log, handoff, progress row"
     }
    ],
    "last24": [
+    {
+     "hash": "db32644",
+     "time": "2026-12-23T22:23:47+01:00",
+     "subject": "tests: fan rig clears an open card pick; the generic-tiles check uses its stand-in faction",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "7b16a7a",
      "time": "2026-12-23T22:16:02+01:00",
@@ -5669,16 +5676,9 @@
      "subject": "relayout owls DONE: blocking and majors fixed after the run; log, handoff, progress row",
      "agent": "lead",
      "branch": "factory/relayout-owls"
-    },
-    {
-     "hash": "d460468",
-     "time": "2026-12-23T11:31:26+01:00",
-     "subject": "owls HUD: Auto chip, Spanish titles and Undo inside their plates, tooltips, test docs",
-     "agent": "lead",
-     "branch": "factory/relayout-owls"
     }
    ],
-   "last24Count": 266
+   "last24Count": 265
   },
   "trust": {
    "tests": {
