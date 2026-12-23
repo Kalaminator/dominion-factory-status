@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T22:10:29.988Z",
+ "generatedAt": "2026-12-23T22:11:54.563Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -5014,9 +5014,9 @@
  },
  "overview": {
   "release": {
-   "live": "dominion-v289",
+   "live": "dominion-v290",
    "main": "dominion-v290",
-   "commitsSinceLive": 1612
+   "commitsSinceLive": 1
   },
   "branches": {
    "list": [
@@ -5086,7 +5086,7 @@
     "ok": true,
     "exit": 0,
     "lastRun": "2026-12-23T22:10:29.000Z",
-    "nextRun": null,
+    "nextRun": "2026-12-23T22:20:00.000Z",
     "lastNote": null
    },
    {
@@ -6857,6 +6857,23 @@
  },
  "feedbackAvailable": true,
  "questions": [
+  {
+   "number": 327,
+   "state": "open",
+   "title": "[board-3d] tools/test-still.js fails since the 3D board fix of 2026-12-22 (0db52cf): the Autumn ma...",
+   "labels": [
+    {
+     "name": "q:rules"
+    },
+    {
+     "name": "q:open"
+    },
+    {
+     "name": "q:raw"
+    }
+   ],
+   "body": "tools/test-still.js fails since the 3D board fix of 2026-12-22 (0db52cf): the Autumn map picture baked in 2 x 2 pieces differs from the one-piece picture by 1.84 of 255 on average (limit 1.5), only on the trees; nobody can see it. The live game does not use this tool. Fix it before the 2D maps are baked with it.\n\nLedger rows: release v290, 2026-12-23\n\nAnswer on the status page (Questions tab), or as a comment starting with \"Answer:\".\nqid: 7856be41097a"
+  },
   {
    "number": 326,
    "state": "closed",
