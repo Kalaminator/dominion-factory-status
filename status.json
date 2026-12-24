@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T16:10:07.843Z",
+ "generatedAt": "2026-12-24T16:20:40.670Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -5085,7 +5085,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-24T16:10:07.000Z",
+    "lastRun": "2026-12-24T16:20:40.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5312,37 +5312,9 @@
      "subject": "factories: add the OpenAI and Google factory tool files",
      "agent": "lead",
      "branch": "feedback"
-    },
-    {
-     "hash": "987acda",
-     "time": "2026-12-23T17:19:42+01:00",
-     "subject": "Merge main into relayout-queenless",
-     "agent": "lead",
-     "branch": "factory/relayout-queenless"
-    },
-    {
-     "hash": "a227d58",
-     "time": "2026-12-23T17:19:40+01:00",
-     "subject": "Merge main into relayout-pond",
-     "agent": "lead",
-     "branch": "factory/relayout-pond"
-    },
-    {
-     "hash": "6453240",
-     "time": "2026-12-23T17:19:18+01:00",
-     "subject": "relayout queenless: warrior check pictures",
-     "agent": "lead",
-     "branch": "factory/relayout-queenless"
-    },
-    {
-     "hash": "a0263cd",
-     "time": "2026-12-23T17:19:17+01:00",
-     "subject": "relayout pond: warrior check pictures",
-     "agent": "lead",
-     "branch": "factory/relayout-pond"
     }
    ],
-   "last24Count": 12
+   "last24Count": 8
   },
   "trust": {
    "tests": {
