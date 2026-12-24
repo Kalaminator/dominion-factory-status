@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T12:50:07.839Z",
+ "generatedAt": "2026-12-24T13:00:07.867Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -5085,7 +5085,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-24T12:50:07.000Z",
+    "lastRun": "2026-12-24T13:00:07.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5319,16 +5319,9 @@
      "subject": "relayout pond: warrior check pictures",
      "agent": "lead",
      "branch": "factory/relayout-pond"
-    },
-    {
-     "hash": "5ec6246",
-     "time": "2026-12-23T13:51:00+01:00",
-     "subject": "Merge factory/relayout-plaguedoctors: Plague Doctors quality pass",
-     "agent": "lead",
-     "branch": "factory/relayout-pond"
     }
    ],
-   "last24Count": 10
+   "last24Count": 9
   },
   "trust": {
    "tests": {
