@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T12:10:07.842Z",
+ "generatedAt": "2026-12-24T12:20:07.839Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -5085,7 +5085,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-24T12:10:07.000Z",
+    "lastRun": "2026-12-24T12:20:07.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5438,58 +5438,9 @@
      "subject": "relayout pond: layout fix 3 brief, waiting for ChatGPT",
      "agent": "lead",
      "branch": "factory/relayout-pond"
-    },
-    {
-     "hash": "73f25b0",
-     "time": "2026-12-23T13:20:11+01:00",
-     "subject": "pigtroupe: waiting Move or Battle ends with the next action, Hand (n) title, plates, Flip Revel icon, warrior retouch",
-     "agent": "lead",
-     "branch": "factory/relayout-pigtroupe"
-    },
-    {
-     "hash": "fcfe956",
-     "time": "2026-12-23T13:17:41+01:00",
-     "subject": "Merge main into relayout-plaguedoctors",
-     "agent": "lead",
-     "branch": "factory/relayout-plaguedoctors"
-    },
-    {
-     "hash": "5b70804",
-     "time": "2026-12-23T13:17:19+01:00",
-     "subject": "factory: token log, relayout-plaguedoctors",
-     "agent": "factory",
-     "branch": "factory/relayout-pigtroupe"
-    },
-    {
-     "hash": "6264991",
-     "time": "2026-12-23T13:15:49+01:00",
-     "subject": "relayout plaguedoctors: learner",
-     "agent": "lead",
-     "branch": "factory/relayout-plaguedoctors"
-    },
-    {
-     "hash": "f743d96",
-     "time": "2026-12-23T13:14:02+01:00",
-     "subject": "factory: approve relayout plaguedoctors (DONE), log, progress row, change record",
-     "agent": "factory",
-     "branch": "factory/relayout-plaguedoctors"
-    },
-    {
-     "hash": "2a8a04d",
-     "time": "2026-12-23T13:12:32+01:00",
-     "subject": "relayout pigtroupe: majors fixed after the run; log, handoff, progress row",
-     "agent": "lead",
-     "branch": "factory/relayout-pigtroupe"
-    },
-    {
-     "hash": "a0b56b0",
-     "time": "2026-12-23T13:12:02+01:00",
-     "subject": "relayout pond: layout fix 2",
-     "agent": "lead",
-     "branch": "factory/relayout-pond"
     }
    ],
-   "last24Count": 33
+   "last24Count": 26
   },
   "trust": {
    "tests": {
