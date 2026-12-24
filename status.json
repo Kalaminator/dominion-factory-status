@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T12:40:07.841Z",
+ "generatedAt": "2026-12-24T12:50:07.839Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -5085,7 +5085,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-24T12:40:07.000Z",
+    "lastRun": "2026-12-24T12:50:07.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5326,44 +5326,9 @@
      "subject": "Merge factory/relayout-plaguedoctors: Plague Doctors quality pass",
      "agent": "lead",
      "branch": "factory/relayout-pond"
-    },
-    {
-     "hash": "0c23ec4",
-     "time": "2026-12-23T13:48:47+01:00",
-     "subject": "Merge main into relayout-plaguedoctors",
-     "agent": "lead",
-     "branch": "factory/relayout-plaguedoctors"
-    },
-    {
-     "hash": "f03221e",
-     "time": "2026-12-23T13:44:09+01:00",
-     "subject": "factory: token log, relayout-queenless",
-     "agent": "factory",
-     "branch": "factory/relayout-plaguedoctors"
-    },
-    {
-     "hash": "957df1d",
-     "time": "2026-12-23T13:43:09+01:00",
-     "subject": "relayout queenless: record WAITING-CHATGPT after pass 1",
-     "agent": "lead",
-     "branch": "factory/relayout-queenless"
-    },
-    {
-     "hash": "fae1557",
-     "time": "2026-12-23T13:42:21+01:00",
-     "subject": "relayout queenless: stage 2b waits for the ChatGPT quota, repaint list in the handoff",
-     "agent": "lead",
-     "branch": "factory/relayout-queenless"
-    },
-    {
-     "hash": "5711a0d",
-     "time": "2026-12-23T13:41:46+01:00",
-     "subject": "relayout queenless: layout fix 2 brief, waiting for the ChatGPT quota",
-     "agent": "lead",
-     "branch": "factory/relayout-queenless"
     }
    ],
-   "last24Count": 15
+   "last24Count": 10
   },
   "trust": {
    "tests": {
