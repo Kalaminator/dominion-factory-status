@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T14:20:07.878Z",
+ "generatedAt": "2026-12-24T14:30:00.229Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -5085,7 +5085,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-24T14:20:07.000Z",
+    "lastRun": "2026-12-24T14:30:00.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5965,7 +5965,7 @@
     },
     {
      "id": "hud-no-art-over-art",
-     "rule": "A relayout replaces old painted plates: no new button or title drawn over an old one (old frame or band showing around it), and every HUD figure (mascot, carved heads, statues) matches the new warrior design (Lizard, user 2026-12-19); exception: suit symbols (fox, rabbit, mouse heads standing for the 3 suits) keep their suit colours (Woodland sign, user 2026-12-19)",
+     "rule": "A relayout replaces old painted plates: no new button or title drawn over an old one (old frame or band showing around it), and every HUD figure (mascot, carved heads, statues) matches the new warrior design (Lizard, user 2026-12-19), painted whole: the token's head is never pasted on a figure, and a well painted figure in the warrior's colours stays (Eyrie, user 2026-12-24; tools/factory/pasted-head.py lists the places to look at); exception: suit symbols (fox, rabbit, mouse heads standing for the 3 suits) keep their suit colours (Woodland sign, user 2026-12-19)",
      "source": "user 2026-12-19",
      "guard": null
     },
