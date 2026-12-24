@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T12:00:07.841Z",
+ "generatedAt": "2026-12-24T12:10:07.842Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -5085,7 +5085,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-24T12:00:07.000Z",
+    "lastRun": "2026-12-24T12:10:07.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5096,9 +5096,9 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-24T11:37:30.000Z",
-    "nextRun": "2026-12-24T12:05:00.000Z",
-    "lastNote": "2026-12-24T12:37:30+01:00 feedback count failed"
+    "lastRun": "2026-12-24T12:05:07.000Z",
+    "nextRun": "2026-12-24T12:35:00.000Z",
+    "lastNote": null
    },
    {
     "key": "patrol",
@@ -5487,30 +5487,9 @@
      "subject": "relayout pond: layout fix 2",
      "agent": "lead",
      "branch": "factory/relayout-pond"
-    },
-    {
-     "hash": "26c6391",
-     "time": "2026-12-23T13:09:45+01:00",
-     "subject": "factory: CLEAN code plaguedoctors",
-     "agent": "factory",
-     "branch": "factory/relayout-plaguedoctors"
-    },
-    {
-     "hash": "ce08e62",
-     "time": "2026-12-23T13:04:34+01:00",
-     "subject": "pigtroupe Heat track: unmarked labels as big as their word; log marks",
-     "agent": "lead",
-     "branch": "factory/relayout-pigtroupe"
-    },
-    {
-     "hash": "6ac32a5",
-     "time": "2026-12-23T13:00:42+01:00",
-     "subject": "relayout queenless: warrior fix 4",
-     "agent": "lead",
-     "branch": "factory/relayout-queenless"
     }
    ],
-   "last24Count": 36
+   "last24Count": 33
   },
   "trust": {
    "tests": {
