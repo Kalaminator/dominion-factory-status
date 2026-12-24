@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T12:20:07.839Z",
+ "generatedAt": "2026-12-24T12:30:07.837Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -5085,7 +5085,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-24T12:20:07.000Z",
+    "lastRun": "2026-12-24T12:30:07.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5389,58 +5389,9 @@
      "subject": "relayout queenless: layout fix 1",
      "agent": "lead",
      "branch": "factory/relayout-queenless"
-    },
-    {
-     "hash": "f1f9ce4",
-     "time": "2026-12-23T13:29:56+01:00",
-     "subject": "Merge branch 'main' into factory/relayout-pigtroupe",
-     "agent": "lead",
-     "branch": "factory/relayout-pigtroupe"
-    },
-    {
-     "hash": "25b9d42",
-     "time": "2026-12-23T13:29:43+01:00",
-     "subject": "pigtroupe: rail scenes with whole vine sprays; log, handoff, progress row",
-     "agent": "lead",
-     "branch": "factory/relayout-pigtroupe"
-    },
-    {
-     "hash": "babe207",
-     "time": "2026-12-23T13:23:23+01:00",
-     "subject": "plaguedoctors: suit badge on the doctors, suit icons in Stats, clean satchel and arch, End rim, creases",
-     "agent": "lead",
-     "branch": "factory/relayout-plaguedoctors"
-    },
-    {
-     "hash": "3da0bfb",
-     "time": "2026-12-23T13:23:01+01:00",
-     "subject": "factory: token log, relayout-pond",
-     "agent": "factory",
-     "branch": "factory/relayout-pigtroupe"
-    },
-    {
-     "hash": "2233bb0",
-     "time": "2026-12-23T13:21:47+01:00",
-     "subject": "relayout pond: record pass 1, waiting for ChatGPT",
-     "agent": "lead",
-     "branch": "factory/relayout-pond"
-    },
-    {
-     "hash": "c079de5",
-     "time": "2026-12-23T13:21:16+01:00",
-     "subject": "relayout pond: figure repaint list, waiting for ChatGPT",
-     "agent": "lead",
-     "branch": "factory/relayout-pond"
-    },
-    {
-     "hash": "7da1fa2",
-     "time": "2026-12-23T13:20:47+01:00",
-     "subject": "relayout pond: layout fix 3 brief, waiting for ChatGPT",
-     "agent": "lead",
-     "branch": "factory/relayout-pond"
     }
    ],
-   "last24Count": 26
+   "last24Count": 19
   },
   "trust": {
    "tests": {
