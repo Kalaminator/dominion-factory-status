@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T14:30:00.229Z",
+ "generatedAt": "2026-12-24T14:40:07.837Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -5015,8 +5015,8 @@
  "overview": {
   "release": {
    "live": "dominion-v290",
-   "main": "dominion-v291",
-   "commitsSinceLive": 3
+   "main": "dominion-v292",
+   "commitsSinceLive": 4
   },
   "branches": {
    "list": [
@@ -5085,7 +5085,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-24T14:30:00.000Z",
+    "lastRun": "2026-12-24T14:40:07.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5096,8 +5096,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-24T14:05:07.000Z",
-    "nextRun": "2026-12-24T14:35:00.000Z",
+    "lastRun": "2026-12-24T14:35:07.000Z",
+    "nextRun": "2026-12-24T15:05:00.000Z",
     "lastNote": null
    },
    {
@@ -5201,10 +5201,15 @@
     },
     {
      "date": "2026-12-24",
-     "commits": 2
+     "commits": 3
     }
    ],
    "latest": [
+    {
+     "hash": "5ffbce9",
+     "date": "2026-12-24",
+     "subject": "eyrie: the painted birds are back, no token heads pasted on them (v292)"
+    },
     {
      "hash": "ae35ea6",
      "date": "2026-12-24",
@@ -5249,14 +5254,16 @@
      "hash": "0c23ec4",
      "date": "2026-12-23",
      "subject": "Merge main into relayout-plaguedoctors"
-    },
-    {
-     "hash": "f03221e",
-     "date": "2026-12-23",
-     "subject": "factory: token log, relayout-queenless"
     }
    ],
    "last24": [
+    {
+     "hash": "5ffbce9",
+     "time": "2026-12-24T15:30:50+01:00",
+     "subject": "eyrie: the painted birds are back, no token heads pasted on them (v292)",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "ae35ea6",
      "time": "2026-12-24T14:15:07+01:00",
@@ -5335,7 +5342,7 @@
      "branch": "factory/relayout-pond"
     }
    ],
-   "last24Count": 11
+   "last24Count": 12
   },
   "trust": {
    "tests": {
