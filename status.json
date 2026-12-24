@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T13:10:00.304Z",
+ "generatedAt": "2026-12-24T13:20:01.846Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -5015,8 +5015,8 @@
  "overview": {
   "release": {
    "live": "dominion-v290",
-   "main": "dominion-v290",
-   "commitsSinceLive": 1
+   "main": "dominion-v291",
+   "commitsSinceLive": 3
   },
   "branches": {
    "list": [
@@ -5085,7 +5085,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-24T13:10:00.000Z",
+    "lastRun": "2026-12-24T13:20:01.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5201,10 +5201,20 @@
     },
     {
      "date": "2026-12-24",
-     "commits": 0
+     "commits": 2
     }
    ],
    "latest": [
+    {
+     "hash": "ae35ea6",
+     "date": "2026-12-24",
+     "subject": "hetzner upload: a missing no-cache header is a warning"
+    },
+    {
+     "hash": "478b596",
+     "date": "2026-12-24",
+     "subject": "v291: a browser with the old release gets the whole new one, never old js/css beside the new page"
+    },
     {
      "hash": "dd4696a",
      "date": "2026-12-23",
@@ -5244,19 +5254,23 @@
      "hash": "f03221e",
      "date": "2026-12-23",
      "subject": "factory: token log, relayout-queenless"
-    },
-    {
-     "hash": "06da1d1",
-     "date": "2026-12-23",
-     "subject": "plaguedoctors: findings pass logged, crafted title plate keeps its width on the phone"
-    },
-    {
-     "hash": "d13b491",
-     "date": "2026-12-23",
-     "subject": "Merge factory/relayout-pigtroupe: Pig Troupe quality pass"
     }
    ],
    "last24": [
+    {
+     "hash": "ae35ea6",
+     "time": "2026-12-24T14:15:07+01:00",
+     "subject": "hetzner upload: a missing no-cache header is a warning",
+     "agent": "lead",
+     "branch": "main"
+    },
+    {
+     "hash": "478b596",
+     "time": "2026-12-24T14:14:51+01:00",
+     "subject": "v291: a browser with the old release gets the whole new one, never old js/css beside the new page",
+     "agent": "lead",
+     "branch": "main"
+    },
     {
      "hash": "dd4696a",
      "time": "2026-12-23T23:09:14+01:00",
@@ -5321,7 +5335,7 @@
      "branch": "factory/relayout-pond"
     }
    ],
-   "last24Count": 9
+   "last24Count": 11
   },
   "trust": {
    "tests": {
