@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T11:40:07.844Z",
+ "generatedAt": "2026-12-24T11:50:03.381Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -5085,7 +5085,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-24T11:40:07.000Z",
+    "lastRun": "2026-12-24T11:50:03.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5550,51 +5550,9 @@
      "subject": "pigtroupe: one revealed card never pays twice; Heat labels, live Flip Revel line, tooltips, texts moved to hud-pigtroupe.js",
      "agent": "lead",
      "branch": "factory/relayout-pigtroupe"
-    },
-    {
-     "hash": "fe364a3",
-     "time": "2026-12-23T12:49:47+01:00",
-     "subject": "relayout queenless: warrior fix 1",
-     "agent": "lead",
-     "branch": "factory/relayout-queenless"
-    },
-    {
-     "hash": "26848e2",
-     "time": "2026-12-23T12:47:22+01:00",
-     "subject": "Merge main into relayout-pigtroupe",
-     "agent": "lead",
-     "branch": "factory/relayout-pigtroupe"
-    },
-    {
-     "hash": "4ca4371",
-     "time": "2026-12-23T12:47:07+01:00",
-     "subject": "factory: token log, relayout-pigtroupe",
-     "agent": "factory",
-     "branch": "factory/relayout-pigtroupe"
-    },
-    {
-     "hash": "b58b287",
-     "time": "2026-12-23T12:45:54+01:00",
-     "subject": "relayout pigtroupe: learner",
-     "agent": "lead",
-     "branch": "factory/relayout-pigtroupe"
-    },
-    {
-     "hash": "5d6dbac",
-     "time": "2026-12-23T12:44:14+01:00",
-     "subject": "relayout pigtroupe: approver pass 1/1, APPROVED (DONE)",
-     "agent": "lead",
-     "branch": "factory/relayout-pigtroupe"
-    },
-    {
-     "hash": "572b256",
-     "time": "2026-12-23T12:43:59+01:00",
-     "subject": "relayout queenless: warrior by Astra",
-     "agent": "lead",
-     "branch": "factory/relayout-queenless"
     }
    ],
-   "last24Count": 48
+   "last24Count": 42
   },
   "trust": {
    "tests": {
