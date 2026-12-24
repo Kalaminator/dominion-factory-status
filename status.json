@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T21:10:07.842Z",
+ "generatedAt": "2026-12-24T21:20:07.848Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -5085,7 +5085,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-24T21:10:07.000Z",
+    "lastRun": "2026-12-24T21:20:07.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5298,16 +5298,9 @@
      "subject": "tests: fan rig clears an open card pick; the generic-tiles check uses its stand-in faction",
      "agent": "lead",
      "branch": "feedback"
-    },
-    {
-     "hash": "7b16a7a",
-     "time": "2026-12-23T22:16:02+01:00",
-     "subject": "wiki: rebuild for the v290 release",
-     "agent": "lead",
-     "branch": "feedback"
     }
    ],
-   "last24Count": 7
+   "last24Count": 6
   },
   "trust": {
    "tests": {
