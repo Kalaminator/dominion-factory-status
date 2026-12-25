@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T17:30:06.934Z",
+ "generatedAt": "2026-12-25T17:40:29.280Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -5085,7 +5085,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-25T17:30:06.000Z",
+    "lastRun": "2026-12-25T17:40:29.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5096,8 +5096,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-25T17:05:06.000Z",
-    "nextRun": "2026-12-25T17:35:00.000Z",
+    "lastRun": "2026-12-25T17:35:29.000Z",
+    "nextRun": "2026-12-25T18:05:00.000Z",
     "lastNote": null
    },
    {
@@ -10276,26 +10276,26 @@
  "tokens": {
   "factions": {
    "other": {
-    "input": 2628,
-    "output": 746066,
-    "cacheCreate": 27312334,
-    "cacheRead": 53100602,
+    "input": 2542,
+    "output": 695433,
+    "cacheCreate": 26394226,
+    "cacheRead": 51382375,
     "stages": {
      "setup": {
-      "input": 950,
-      "output": 89917,
-      "cacheCreate": 12648540,
-      "cacheRead": 14615047,
-      "fresh": 12739407,
-      "total": 27354454
+      "input": 922,
+      "output": 87373,
+      "cacheCreate": 12275592,
+      "cacheRead": 14178504,
+      "fresh": 12363887,
+      "total": 26542391
      },
      "gate": {
-      "input": 1566,
-      "output": 633379,
-      "cacheCreate": 14420292,
-      "cacheRead": 34358683,
-      "fresh": 15055237,
-      "total": 49413920
+      "input": 1508,
+      "output": 585290,
+      "cacheCreate": 13875132,
+      "cacheRead": 33076999,
+      "fresh": 14461930,
+      "total": 47538929
      },
      "spec": {
       "input": 104,
@@ -10319,48 +10319,6 @@
       "id": "wf_330f1487-88f",
       "first": "",
       "last": "",
-      "agents": 1
-     },
-     {
-      "id": "wf_4d262a66-99c",
-      "first": "2026-11-18",
-      "last": "2026-11-19",
-      "agents": 2
-     },
-     {
-      "id": "wf_f80ad8f3-b88",
-      "first": "2026-11-19",
-      "last": "2026-11-19",
-      "agents": 3
-     },
-     {
-      "id": "wf_4a076e16-bbd",
-      "first": "2026-11-20",
-      "last": "2026-11-20",
-      "agents": 3
-     },
-     {
-      "id": "wf_a2c9a3fe-3fb",
-      "first": "2026-11-20",
-      "last": "2026-11-20",
-      "agents": 2
-     },
-     {
-      "id": "wf_cc0b1439-675",
-      "first": "2026-11-20",
-      "last": "2026-11-20",
-      "agents": 1
-     },
-     {
-      "id": "wf_da9fca68-778",
-      "first": "2026-11-20",
-      "last": "2026-11-20",
-      "agents": 3
-     },
-     {
-      "id": "wf_e59810da-1ac",
-      "first": "2026-11-20",
-      "last": "2026-11-20",
       "agents": 1
      },
      {
@@ -11702,14 +11660,14 @@
       "agents": 2
      }
     ],
-    "agents": 479,
-    "first": "2026-11-18",
+    "agents": 464,
+    "first": "2026-11-23",
     "last": "2026-12-23",
     "pictures": 0,
     "failedPictures": 0,
     "isFaction": false,
-    "fresh": 28061028,
-    "total": 81161630
+    "fresh": 27092201,
+    "total": 78474576
    },
    "caninecommonwealth": {
     "input": 4710,
@@ -24476,34 +24434,34 @@
     "total": 163422709
    },
    "cryptic_circle": {
-    "input": 3774,
-    "output": 1147563,
-    "cacheCreate": 9742868,
-    "cacheRead": 163610791,
+    "input": 1834,
+    "output": 496442,
+    "cacheCreate": 5252106,
+    "cacheRead": 65751994,
     "stages": {
      "quota": {
-      "input": 40,
-      "output": 1621,
-      "cacheCreate": 515046,
-      "cacheRead": 629755,
-      "fresh": 516707,
-      "total": 1146462
+      "input": 16,
+      "output": 668,
+      "cacheCreate": 222540,
+      "cacheRead": 234574,
+      "fresh": 223224,
+      "total": 457798
      },
      "art": {
-      "input": 76,
-      "output": 15974,
-      "cacheCreate": 360130,
-      "cacheRead": 2455640,
-      "fresh": 376180,
-      "total": 2831820
+      "input": 30,
+      "output": 7153,
+      "cacheCreate": 137213,
+      "cacheRead": 975306,
+      "fresh": 144396,
+      "total": 1119702
      },
      "artcheck": {
-      "input": 64,
-      "output": 14136,
-      "cacheCreate": 201150,
-      "cacheRead": 1900271,
-      "fresh": 215350,
-      "total": 2115621
+      "input": 24,
+      "output": 4343,
+      "cacheCreate": 57853,
+      "cacheRead": 809669,
+      "fresh": 62220,
+      "total": 871889
      },
      "piecesGate": {
       "input": 10,
@@ -24514,12 +24472,12 @@
       "total": 307504
      },
      "record": {
-      "input": 18,
-      "output": 2796,
-      "cacheCreate": 124922,
-      "cacheRead": 419512,
-      "fresh": 127736,
-      "total": 547248
+      "input": 6,
+      "output": 913,
+      "cacheCreate": 63180,
+      "cacheRead": 121534,
+      "fresh": 64099,
+      "total": 185633
      },
      "relayoutLayout": {
       "input": 40,
@@ -24562,185 +24520,39 @@
       "total": 472446
      },
      "code": {
-      "input": 36,
-      "output": 6370,
-      "cacheCreate": 191833,
-      "cacheRead": 973020,
-      "fresh": 198239,
-      "total": 1171259
+      "input": 18,
+      "output": 2738,
+      "cacheCreate": 117497,
+      "cacheRead": 433712,
+      "fresh": 120253,
+      "total": 553965
      },
      "ux": {
-      "input": 192,
-      "output": 42232,
-      "cacheCreate": 270660,
-      "cacheRead": 7831405,
-      "fresh": 313084,
-      "total": 8144489
+      "input": 140,
+      "output": 29515,
+      "cacheCreate": 194073,
+      "cacheRead": 5730247,
+      "fresh": 223728,
+      "total": 5953975
      },
      "approve": {
-      "input": 94,
-      "output": 29954,
-      "cacheCreate": 241179,
-      "cacheRead": 3285698,
-      "fresh": 271227,
-      "total": 3556925
+      "input": 78,
+      "output": 22300,
+      "cacheCreate": 165216,
+      "cacheRead": 2807126,
+      "fresh": 187594,
+      "total": 2994720
      },
      "learn": {
-      "input": 28,
-      "output": 14723,
-      "cacheCreate": 169242,
-      "cacheRead": 734146,
-      "fresh": 183993,
-      "total": 918139
-     },
-     "reader": {
-      "input": 46,
-      "output": 26877,
-      "cacheCreate": 218881,
-      "cacheRead": 1686711,
-      "fresh": 245804,
-      "total": 1932515
-     },
-     "rules": {
-      "input": 122,
-      "output": 70100,
-      "cacheCreate": 256965,
-      "cacheRead": 6964259,
-      "fresh": 327187,
-      "total": 7291446
-     },
-     "rulescheck": {
-      "input": 216,
-      "output": 80326,
-      "cacheCreate": 493163,
-      "cacheRead": 10280141,
-      "fresh": 573705,
-      "total": 10853846
-     },
-     "stepfix": {
-      "input": 834,
-      "output": 271224,
-      "cacheCreate": 818099,
-      "cacheRead": 50577704,
-      "fresh": 1090157,
-      "total": 51667861
-     },
-     "theme": {
-      "input": 16,
-      "output": 2316,
-      "cacheCreate": 123631,
-      "cacheRead": 360499,
-      "fresh": 125963,
-      "total": 486462
-     },
-     "hud": {
-      "input": 148,
-      "output": 36806,
-      "cacheCreate": 168838,
-      "cacheRead": 6599799,
-      "fresh": 205792,
-      "total": 6805591
-     },
-     "hudcheck": {
-      "input": 14,
-      "output": 7183,
-      "cacheCreate": 184586,
-      "cacheRead": 229651,
-      "fresh": 191783,
-      "total": 421434
-     },
-     "wireframe": {
-      "input": 12,
-      "output": 1115,
-      "cacheCreate": 119804,
-      "cacheRead": 232802,
-      "fresh": 120931,
-      "total": 353733
-     },
-     "overlay": {
       "input": 24,
-      "output": 4883,
-      "cacheCreate": 89038,
-      "cacheRead": 681128,
-      "fresh": 93945,
-      "total": 775073
-     },
-     "plate": {
-      "input": 16,
-      "output": 1786,
-      "cacheCreate": 80332,
-      "cacheRead": 398124,
-      "fresh": 82134,
-      "total": 480258
-     },
-     "cut": {
-      "input": 34,
-      "output": 10103,
-      "cacheCreate": 137035,
-      "cacheRead": 954008,
-      "fresh": 147172,
-      "total": 1101180
-     },
-     "skin": {
-      "input": 174,
-      "output": 79660,
-      "cacheCreate": 231963,
-      "cacheRead": 10817858,
-      "fresh": 311797,
-      "total": 11129655
-     },
-     "judge": {
-      "input": 46,
-      "output": 10037,
-      "cacheCreate": 300107,
-      "cacheRead": 1131865,
-      "fresh": 310190,
-      "total": 1442055
-     },
-     "coverage": {
-      "input": 8,
-      "output": 620,
-      "cacheCreate": 118127,
-      "cacheRead": 112855,
-      "fresh": 118755,
-      "total": 231610
-     },
-     "gates": {
-      "input": 14,
-      "output": 1556,
-      "cacheCreate": 100506,
-      "cacheRead": 313568,
-      "fresh": 102076,
-      "total": 415644
-     },
-     "shots": {
-      "input": 4,
-      "output": 481,
-      "cacheCreate": 60200,
-      "cacheRead": 56879,
-      "fresh": 60685,
-      "total": 117564
+      "output": 14128,
+      "cacheCreate": 127103,
+      "cacheRead": 656333,
+      "fresh": 141255,
+      "total": 797588
      }
     },
     "runs": [
-     {
-      "id": "wf_4d262a66-99c",
-      "first": "2026-11-18",
-      "last": "2026-11-19",
-      "agents": 6
-     },
-     {
-      "id": "wf_cc0b1439-675",
-      "first": "2026-11-20",
-      "last": "2026-11-20",
-      "agents": 25
-     },
-     {
-      "id": "wf_e59810da-1ac",
-      "first": "2026-11-20",
-      "last": "2026-11-20",
-      "agents": 27
-     },
      {
       "id": "wf_295eba11-e25",
       "first": "2026-11-29",
@@ -24760,14 +24572,14 @@
       "agents": 26
      }
     ],
-    "agents": 113,
-    "first": "2026-11-18",
+    "agents": 55,
+    "first": "2026-11-29",
     "last": "2026-12-21",
     "pictures": 63,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 10894205,
-    "total": 174504996
+    "fresh": 5750382,
+    "total": 71502376
    },
    "temple": {
     "input": 1266,
@@ -29716,10 +29528,10 @@
     "total": 89918682
    },
    "arachnid": {
-    "input": 2272,
-    "output": 685873,
-    "cacheCreate": 5569817,
-    "cacheRead": 105545946,
+    "input": 1808,
+    "output": 477067,
+    "cacheCreate": 4605208,
+    "cacheRead": 80673651,
     "stages": {
      "quota": {
       "input": 16,
@@ -29794,44 +29606,12 @@
       "total": 2556632
      },
      "reader": {
-      "input": 64,
-      "output": 31653,
-      "cacheCreate": 153799,
-      "cacheRead": 2853344,
-      "fresh": 185516,
-      "total": 3038860
-     },
-     "rules": {
-      "input": 290,
-      "output": 134069,
-      "cacheCreate": 364174,
-      "cacheRead": 20129194,
-      "fresh": 498533,
-      "total": 20627727
-     },
-     "rulescheck": {
-      "input": 220,
-      "output": 68686,
-      "cacheCreate": 501438,
-      "cacheRead": 10399594,
-      "fresh": 570344,
-      "total": 10969938
-     },
-     "stepfix": {
-      "input": 318,
-      "output": 91149,
-      "cacheCreate": 424823,
-      "cacheRead": 15942292,
-      "fresh": 516290,
-      "total": 16458582
-     },
-     "record": {
-      "input": 6,
-      "output": 980,
-      "cacheCreate": 59551,
-      "cacheRead": 114991,
-      "fresh": 60537,
-      "total": 175528
+      "input": 4,
+      "output": 407,
+      "cacheCreate": 44537,
+      "cacheRead": 65175,
+      "fresh": 44948,
+      "total": 110123
      },
      "theme": {
       "input": 4,
@@ -29840,6 +29620,22 @@
       "cacheRead": 64370,
       "fresh": 43543,
       "total": 107913
+     },
+     "rules": {
+      "input": 208,
+      "output": 58565,
+      "cacheCreate": 170047,
+      "cacheRead": 13965272,
+      "fresh": 228820,
+      "total": 14194092
+     },
+     "rulescheck": {
+      "input": 66,
+      "output": 13896,
+      "cacheCreate": 106941,
+      "cacheRead": 2771608,
+      "fresh": 120903,
+      "total": 2892511
      },
      "hud": {
       "input": 192,
@@ -29856,6 +29652,14 @@
       "cacheRead": 411346,
       "fresh": 133009,
       "total": 544355
+     },
+     "stepfix": {
+      "input": 156,
+      "output": 44863,
+      "cacheCreate": 217651,
+      "cacheRead": 7765065,
+      "fresh": 262670,
+      "total": 8027735
      },
      "wireframe": {
       "input": 4,
@@ -29956,12 +29760,6 @@
     },
     "runs": [
      {
-      "id": "wf_4d262a66-99c",
-      "first": "2026-11-19",
-      "last": "2026-11-19",
-      "agents": 8
-     },
-     {
       "id": "wf_9180b3e5-ed3",
       "first": "2026-12-12",
       "last": "2026-12-12",
@@ -29974,14 +29772,14 @@
       "agents": 25
      }
     ],
-    "agents": 61,
-    "first": "2026-11-19",
+    "agents": 53,
+    "first": "2026-12-12",
     "last": "2026-12-19",
     "pictures": 61,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 6257962,
-    "total": 111803908
+    "fresh": 5084083,
+    "total": 85757734
    },
    "woodland": {
     "input": 736,
@@ -30850,10 +30648,10 @@
     "total": 79656586
    },
    "pirates": {
-    "input": 1150,
-    "output": 360038,
-    "cacheCreate": 3755853,
-    "cacheRead": 45923970,
+    "input": 652,
+    "output": 167066,
+    "cacheCreate": 2842322,
+    "cacheRead": 19960013,
     "stages": {
      "quota": {
       "input": 4,
@@ -30926,55 +30724,9 @@
       "cacheRead": 812504,
       "fresh": 87347,
       "total": 899851
-     },
-     "reader": {
-      "input": 64,
-      "output": 27201,
-      "cacheCreate": 100275,
-      "cacheRead": 2861561,
-      "fresh": 127540,
-      "total": 2989101
-     },
-     "rules": {
-      "input": 114,
-      "output": 56098,
-      "cacheCreate": 155196,
-      "cacheRead": 7469054,
-      "fresh": 211408,
-      "total": 7680462
-     },
-     "rulescheck": {
-      "input": 162,
-      "output": 53156,
-      "cacheCreate": 367667,
-      "cacheRead": 7392003,
-      "fresh": 420985,
-      "total": 7812988
-     },
-     "stepfix": {
-      "input": 150,
-      "output": 55465,
-      "cacheCreate": 229349,
-      "cacheRead": 8065244,
-      "fresh": 284964,
-      "total": 8350208
-     },
-     "record": {
-      "input": 8,
-      "output": 1052,
-      "cacheCreate": 61044,
-      "cacheRead": 176095,
-      "fresh": 62104,
-      "total": 238199
      }
     },
     "runs": [
-     {
-      "id": "wf_4d262a66-99c",
-      "first": "2026-11-19",
-      "last": "2026-11-19",
-      "agents": 8
-     },
      {
       "id": "wf_41c3915d-aee",
       "first": "2026-12-19",
@@ -30982,14 +30734,14 @@
       "agents": 25
      }
     ],
-    "agents": 33,
-    "first": "2026-11-19",
+    "agents": 25,
+    "first": "2026-12-19",
     "last": "2026-12-20",
     "pictures": 29,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 4117041,
-    "total": 50041011
+    "fresh": 3010040,
+    "total": 22970053
    },
    "vagabond": {
     "input": 794,
@@ -31100,10 +30852,10 @@
     "total": 28467994
    },
    "pirates2": {
-    "input": 1042,
-    "output": 326137,
-    "cacheCreate": 3402056,
-    "cacheRead": 42985545,
+    "input": 622,
+    "output": 160235,
+    "cacheCreate": 2683094,
+    "cacheRead": 19156103,
     "stages": {
      "quota": {
       "input": 4,
@@ -31176,55 +30928,9 @@
       "cacheRead": 958014,
       "fresh": 94960,
       "total": 1052974
-     },
-     "reader": {
-      "input": 56,
-      "output": 26831,
-      "cacheCreate": 92014,
-      "cacheRead": 2303370,
-      "fresh": 118901,
-      "total": 2422271
-     },
-     "rules": {
-      "input": 116,
-      "output": 56591,
-      "cacheCreate": 166259,
-      "cacheRead": 7850185,
-      "fresh": 222966,
-      "total": 8073151
-     },
-     "rulescheck": {
-      "input": 126,
-      "output": 37114,
-      "cacheCreate": 256500,
-      "cacheRead": 6266872,
-      "fresh": 293740,
-      "total": 6560612
-     },
-     "stepfix": {
-      "input": 114,
-      "output": 44286,
-      "cacheCreate": 143602,
-      "cacheRead": 7233344,
-      "fresh": 188002,
-      "total": 7421346
-     },
-     "record": {
-      "input": 8,
-      "output": 1080,
-      "cacheCreate": 60587,
-      "cacheRead": 175671,
-      "fresh": 61675,
-      "total": 237346
      }
     },
     "runs": [
-     {
-      "id": "wf_4d262a66-99c",
-      "first": "2026-11-19",
-      "last": "2026-11-19",
-      "agents": 6
-     },
      {
       "id": "wf_501ade16-bc2",
       "first": "2026-12-19",
@@ -31232,14 +30938,14 @@
       "agents": 25
      }
     ],
-    "agents": 31,
-    "first": "2026-11-19",
+    "agents": 25,
+    "first": "2026-12-19",
     "last": "2026-12-20",
     "pictures": 32,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 3729235,
-    "total": 46714780
+    "fresh": 2843951,
+    "total": 22000054
    },
    "duchy": {
     "input": 1898,
@@ -31938,10 +31644,10 @@
     "total": 77139868
    },
    "augury": {
-    "input": 990,
-    "output": 317916,
-    "cacheCreate": 3449678,
-    "cacheRead": 41026367,
+    "input": 606,
+    "output": 146500,
+    "cacheCreate": 2747749,
+    "cacheRead": 19675504,
     "stages": {
      "quota": {
       "input": 4,
@@ -32014,55 +31720,9 @@
       "cacheRead": 1642171,
       "fresh": 102621,
       "total": 1744792
-     },
-     "reader": {
-      "input": 58,
-      "output": 26563,
-      "cacheCreate": 99574,
-      "cacheRead": 2518042,
-      "fresh": 126195,
-      "total": 2644237
-     },
-     "rules": {
-      "input": 110,
-      "output": 70328,
-      "cacheCreate": 170993,
-      "cacheRead": 7858032,
-      "fresh": 241431,
-      "total": 8099463
-     },
-     "rulescheck": {
-      "input": 102,
-      "output": 42424,
-      "cacheCreate": 248899,
-      "cacheRead": 4772357,
-      "fresh": 291425,
-      "total": 5063782
-     },
-     "stepfix": {
-      "input": 106,
-      "output": 31107,
-      "cacheCreate": 121847,
-      "cacheRead": 6026749,
-      "fresh": 153060,
-      "total": 6179809
-     },
-     "record": {
-      "input": 8,
-      "output": 994,
-      "cacheCreate": 60616,
-      "cacheRead": 175683,
-      "fresh": 61618,
-      "total": 237301
      }
     },
     "runs": [
-     {
-      "id": "wf_4d262a66-99c",
-      "first": "2026-11-19",
-      "last": "2026-11-19",
-      "agents": 6
-     },
      {
       "id": "wf_5c243280-72f",
       "first": "2026-12-19",
@@ -32070,14 +31730,14 @@
       "agents": 19
      }
     ],
-    "agents": 25,
-    "first": "2026-11-19",
+    "agents": 19,
+    "first": "2026-12-19",
     "last": "2026-12-19",
     "pictures": 25,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 3768584,
-    "total": 44794951
+    "fresh": 2894855,
+    "total": 22570359
    },
    "lizard": {
     "input": 2914,
@@ -32532,10 +32192,10 @@
     "total": 81961040
    },
    "skunkpany": {
-    "input": 1310,
-    "output": 442744,
-    "cacheCreate": 4150280,
-    "cacheRead": 54184644,
+    "input": 742,
+    "output": 205221,
+    "cacheCreate": 3110614,
+    "cacheRead": 24037244,
     "stages": {
      "quota": {
       "input": 4,
@@ -32608,55 +32268,9 @@
       "cacheRead": 2199416,
       "fresh": 125657,
       "total": 2325073
-     },
-     "reader": {
-      "input": 64,
-      "output": 31163,
-      "cacheCreate": 103009,
-      "cacheRead": 2816601,
-      "fresh": 134236,
-      "total": 2950837
-     },
-     "rules": {
-      "input": 162,
-      "output": 87675,
-      "cacheCreate": 268080,
-      "cacheRead": 9302445,
-      "fresh": 355917,
-      "total": 9658362
-     },
-     "rulescheck": {
-      "input": 168,
-      "output": 58038,
-      "cacheCreate": 369351,
-      "cacheRead": 8206715,
-      "fresh": 427557,
-      "total": 8634272
-     },
-     "stepfix": {
-      "input": 166,
-      "output": 59611,
-      "cacheCreate": 238973,
-      "cacheRead": 9646389,
-      "fresh": 298750,
-      "total": 9945139
-     },
-     "record": {
-      "input": 8,
-      "output": 1036,
-      "cacheCreate": 60253,
-      "cacheRead": 175250,
-      "fresh": 61297,
-      "total": 236547
      }
     },
     "runs": [
-     {
-      "id": "wf_4d262a66-99c",
-      "first": "2026-11-19",
-      "last": "2026-11-19",
-      "agents": 9
-     },
      {
       "id": "wf_734f0f1c-31b",
       "first": "2026-12-19",
@@ -32664,14 +32278,14 @@
       "agents": 25
      }
     ],
-    "agents": 34,
-    "first": "2026-11-19",
+    "agents": 25,
+    "first": "2026-12-19",
     "last": "2026-12-19",
     "pictures": 52,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 4594334,
-    "total": 58778978
+    "fresh": 3316577,
+    "total": 27353821
    },
    "blossom_empire": {
     "input": 604,
@@ -32770,18 +32384,18 @@
     "total": 21203283
    },
    "dragon_cult": {
-    "input": 3904,
-    "output": 1165949,
-    "cacheCreate": 10390172,
-    "cacheRead": 158790520,
+    "input": 1850,
+    "output": 517057,
+    "cacheCreate": 5207055,
+    "cacheRead": 66941003,
     "stages": {
      "quota": {
-      "input": 32,
-      "output": 1287,
-      "cacheCreate": 404404,
-      "cacheRead": 499337,
-      "fresh": 405723,
-      "total": 905060
+      "input": 8,
+      "output": 363,
+      "cacheCreate": 113215,
+      "cacheRead": 105444,
+      "fresh": 113586,
+      "total": 219030
      },
      "relayoutLayout": {
       "input": 46,
@@ -32824,217 +32438,39 @@
       "total": 470498
      },
      "code": {
-      "input": 60,
-      "output": 10622,
-      "cacheCreate": 262442,
-      "cacheRead": 1855011,
-      "fresh": 273124,
-      "total": 2128135
+      "input": 22,
+      "output": 3043,
+      "cacheCreate": 135666,
+      "cacheRead": 552882,
+      "fresh": 138731,
+      "total": 691613
      },
      "ux": {
-      "input": 274,
-      "output": 58575,
-      "cacheCreate": 369205,
-      "cacheRead": 11157501,
-      "fresh": 428054,
-      "total": 11585555
+      "input": 138,
+      "output": 27803,
+      "cacheCreate": 201960,
+      "cacheRead": 5456029,
+      "fresh": 229901,
+      "total": 5685930
      },
      "approve": {
-      "input": 94,
-      "output": 32925,
-      "cacheCreate": 315674,
-      "cacheRead": 3042997,
-      "fresh": 348693,
-      "total": 3391690
+      "input": 54,
+      "output": 16545,
+      "cacheCreate": 155288,
+      "cacheRead": 1739149,
+      "fresh": 171887,
+      "total": 1911036
      },
      "learn": {
-      "input": 52,
-      "output": 23082,
-      "cacheCreate": 245497,
-      "cacheRead": 1470043,
-      "fresh": 268631,
-      "total": 1738674
-     },
-     "reader": {
-      "input": 66,
-      "output": 27243,
-      "cacheCreate": 248911,
-      "cacheRead": 2803080,
-      "fresh": 276220,
-      "total": 3079300
-     },
-     "theme": {
-      "input": 14,
-      "output": 2345,
-      "cacheCreate": 122866,
-      "cacheRead": 296921,
-      "fresh": 125225,
-      "total": 422146
-     },
-     "rules": {
-      "input": 138,
-      "output": 64435,
-      "cacheCreate": 256425,
-      "cacheRead": 8740000,
-      "fresh": 320998,
-      "total": 9060998
-     },
-     "rulescheck": {
-      "input": 392,
-      "output": 127304,
-      "cacheCreate": 794989,
-      "cacheRead": 18038898,
-      "fresh": 922685,
-      "total": 18961583
-     },
-     "hud": {
-      "input": 106,
-      "output": 25546,
-      "cacheCreate": 156137,
-      "cacheRead": 5130228,
-      "fresh": 181789,
-      "total": 5312017
-     },
-     "hudcheck": {
-      "input": 20,
-      "output": 4620,
-      "cacheCreate": 183657,
-      "cacheRead": 411435,
-      "fresh": 188297,
-      "total": 599732
-     },
-     "wireframe": {
-      "input": 12,
-      "output": 1119,
-      "cacheCreate": 118975,
-      "cacheRead": 231401,
-      "fresh": 120106,
-      "total": 351507
-     },
-     "overlay": {
       "input": 24,
-      "output": 5223,
-      "cacheCreate": 95947,
-      "cacheRead": 723140,
-      "fresh": 101194,
-      "total": 824334
-     },
-     "plate": {
-      "input": 18,
-      "output": 1343,
-      "cacheCreate": 137935,
-      "cacheRead": 388935,
-      "fresh": 139296,
-      "total": 528231
-     },
-     "record": {
-      "input": 16,
-      "output": 3271,
-      "cacheCreate": 125231,
-      "cacheRead": 358196,
-      "fresh": 128518,
-      "total": 486714
-     },
-     "cut": {
-      "input": 16,
-      "output": 3112,
-      "cacheCreate": 86259,
-      "cacheRead": 409139,
-      "fresh": 89387,
-      "total": 498526
-     },
-     "skin": {
-      "input": 214,
-      "output": 94293,
-      "cacheCreate": 318891,
-      "cacheRead": 10962046,
-      "fresh": 413398,
-      "total": 11375444
-     },
-     "judge": {
-      "input": 30,
-      "output": 7378,
-      "cacheCreate": 208260,
-      "cacheRead": 692438,
-      "fresh": 215668,
-      "total": 908106
-     },
-     "coverage": {
-      "input": 8,
-      "output": 618,
-      "cacheCreate": 117917,
-      "cacheRead": 112649,
-      "fresh": 118543,
-      "total": 231192
-     },
-     "art": {
-      "input": 32,
-      "output": 5127,
-      "cacheCreate": 132276,
-      "cacheRead": 921729,
-      "fresh": 137435,
-      "total": 1059164
-     },
-     "artcheck": {
-      "input": 70,
-      "output": 13439,
-      "cacheCreate": 192495,
-      "cacheRead": 1932408,
-      "fresh": 206004,
-      "total": 2138412
-     },
-     "gates": {
-      "input": 14,
-      "output": 1457,
-      "cacheCreate": 79603,
-      "cacheRead": 332961,
-      "fresh": 81074,
-      "total": 414035
-     },
-     "shots": {
-      "input": 8,
-      "output": 861,
-      "cacheCreate": 119637,
-      "cacheRead": 113349,
-      "fresh": 120506,
-      "total": 233855
-     },
-     "stepfix": {
-      "input": 572,
-      "output": 195281,
-      "cacheCreate": 795328,
-      "cacheRead": 29181058,
-      "fresh": 991181,
-      "total": 30172239
-     },
-     "artfix": {
-      "input": 18,
-      "output": 3752,
-      "cacheCreate": 50031,
-      "cacheRead": 550320,
-      "fresh": 53801,
-      "total": 604121
+      "output": 17612,
+      "cacheCreate": 149746,
+      "cacheRead": 652199,
+      "fresh": 167382,
+      "total": 819581
      }
     },
     "runs": [
-     {
-      "id": "wf_4d262a66-99c",
-      "first": "2026-11-18",
-      "last": "2026-11-19",
-      "agents": 12
-     },
-     {
-      "id": "wf_4a076e16-bbd",
-      "first": "2026-11-20",
-      "last": "2026-11-20",
-      "agents": 27
-     },
-     {
-      "id": "wf_a2c9a3fe-3fb",
-      "first": "2026-11-20",
-      "last": "2026-11-20",
-      "agents": 33
-     },
      {
       "id": "wf_8e58b9eb-8fb",
       "first": "2026-12-21",
@@ -33048,14 +32484,14 @@
       "agents": 26
      }
     ],
-    "agents": 124,
-    "first": "2026-11-18",
+    "agents": 52,
+    "first": "2026-12-21",
     "last": "2026-12-21",
     "pictures": 39,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 11560025,
-    "total": 170350545
+    "fresh": 5725962,
+    "total": 72666965
    },
    "vagabond2": {
     "input": 612,
@@ -33154,10 +32590,10 @@
     "total": 22530155
    },
    "blackpaw": {
-    "input": 1072,
-    "output": 356235,
-    "cacheCreate": 3327965,
-    "cacheRead": 45109398,
+    "input": 614,
+    "output": 173550,
+    "cacheCreate": 2495221,
+    "cacheRead": 20149577,
     "stages": {
      "quota": {
       "input": 4,
@@ -33230,55 +32666,9 @@
       "cacheRead": 1035680,
       "fresh": 88421,
       "total": 1124101
-     },
-     "reader": {
-      "input": 52,
-      "output": 27497,
-      "cacheCreate": 98104,
-      "cacheRead": 2266977,
-      "fresh": 125653,
-      "total": 2392630
-     },
-     "rules": {
-      "input": 194,
-      "output": 85812,
-      "cacheCreate": 283547,
-      "cacheRead": 11774449,
-      "fresh": 369553,
-      "total": 12144002
-     },
-     "rulescheck": {
-      "input": 144,
-      "output": 46784,
-      "cacheCreate": 278941,
-      "cacheRead": 7565350,
-      "fresh": 325869,
-      "total": 7891219
-     },
-     "stepfix": {
-      "input": 60,
-      "output": 21469,
-      "cacheCreate": 111331,
-      "cacheRead": 3176842,
-      "fresh": 132860,
-      "total": 3309702
-     },
-     "record": {
-      "input": 8,
-      "output": 1123,
-      "cacheCreate": 60821,
-      "cacheRead": 176203,
-      "fresh": 61952,
-      "total": 238155
      }
     },
     "runs": [
-     {
-      "id": "wf_4d262a66-99c",
-      "first": "2026-11-19",
-      "last": "2026-11-19",
-      "agents": 7
-     },
      {
       "id": "wf_ede4e3a6-13a",
       "first": "2026-12-19",
@@ -33286,28 +32676,28 @@
       "agents": 23
      }
     ],
-    "agents": 30,
-    "first": "2026-11-19",
+    "agents": 23,
+    "first": "2026-12-19",
     "last": "2026-12-20",
     "pictures": 28,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 3685272,
-    "total": 48794670
+    "fresh": 2669385,
+    "total": 22818962
    },
    "lupine_pact": {
-    "input": 2642,
-    "output": 970754,
-    "cacheCreate": 10537571,
-    "cacheRead": 127383676,
+    "input": 824,
+    "output": 445487,
+    "cacheCreate": 6939563,
+    "cacheRead": 39484607,
     "stages": {
      "quota": {
-      "input": 20,
-      "output": 799,
-      "cacheCreate": 237804,
-      "cacheRead": 328989,
-      "fresh": 238623,
-      "total": 567612
+      "input": 4,
+      "output": 183,
+      "cacheCreate": 3887,
+      "cacheRead": 104564,
+      "fresh": 4074,
+      "total": 108638
      },
      "relayoutLayout": {
       "input": 24,
@@ -33358,28 +32748,28 @@
       "total": 441375
      },
      "code": {
-      "input": 52,
-      "output": 16079,
-      "cacheCreate": 282420,
-      "cacheRead": 1824273,
-      "fresh": 298551,
-      "total": 2122824
+      "input": 18,
+      "output": 8847,
+      "cacheCreate": 104941,
+      "cacheRead": 716925,
+      "fresh": 113806,
+      "total": 830731
      },
      "ux": {
-      "input": 110,
-      "output": 44645,
-      "cacheCreate": 289628,
-      "cacheRead": 4646159,
-      "fresh": 334383,
-      "total": 4980542
+      "input": 34,
+      "output": 17599,
+      "cacheCreate": 148398,
+      "cacheRead": 1868213,
+      "fresh": 166031,
+      "total": 2034244
      },
      "approve": {
-      "input": 76,
-      "output": 40918,
-      "cacheCreate": 361665,
-      "cacheRead": 2867993,
-      "fresh": 402659,
-      "total": 3270652
+      "input": 24,
+      "output": 16082,
+      "cacheCreate": 113108,
+      "cacheRead": 1122568,
+      "fresh": 129214,
+      "total": 1251782
      },
      "learn": {
       "input": 16,
@@ -33388,151 +32778,9 @@
       "cacheRead": 593326,
       "fresh": 106478,
       "total": 699804
-     },
-     "reader": {
-      "input": 6,
-      "output": 700,
-      "cacheCreate": 61772,
-      "cacheRead": 119116,
-      "fresh": 62478,
-      "total": 181594
-     },
-     "theme": {
-      "input": 4,
-      "output": 309,
-      "cacheCreate": 60581,
-      "cacheRead": 57002,
-      "fresh": 60894,
-      "total": 117896
-     },
-     "concepts": {
-      "input": 4,
-      "output": 303,
-      "cacheCreate": 39156,
-      "cacheRead": 77645,
-      "fresh": 39463,
-      "total": 117108
-     },
-     "pick": {
-      "input": 4,
-      "output": 460,
-      "cacheCreate": 41432,
-      "cacheRead": 78223,
-      "fresh": 41896,
-      "total": 120119
-     },
-     "rules": {
-      "input": 48,
-      "output": 11310,
-      "cacheCreate": 66490,
-      "cacheRead": 1763072,
-      "fresh": 77848,
-      "total": 1840920
-     },
-     "rulescheck": {
-      "input": 122,
-      "output": 36044,
-      "cacheCreate": 290718,
-      "cacheRead": 6441911,
-      "fresh": 326884,
-      "total": 6768795
-     },
-     "hud": {
-      "input": 54,
-      "output": 10444,
-      "cacheCreate": 60768,
-      "cacheRead": 1893521,
-      "fresh": 71266,
-      "total": 1964787
-     },
-     "hudcheck": {
-      "input": 170,
-      "output": 54521,
-      "cacheCreate": 512174,
-      "cacheRead": 5318140,
-      "fresh": 566865,
-      "total": 5885005
-     },
-     "stepfix": {
-      "input": 688,
-      "output": 207904,
-      "cacheCreate": 684834,
-      "cacheRead": 39135378,
-      "fresh": 893426,
-      "total": 40028804
-     },
-     "coverage": {
-      "input": 8,
-      "output": 612,
-      "cacheCreate": 117933,
-      "cacheRead": 112673,
-      "fresh": 118553,
-      "total": 231226
-     },
-     "art": {
-      "input": 4,
-      "output": 255,
-      "cacheCreate": 59675,
-      "cacheRead": 57265,
-      "fresh": 59934,
-      "total": 117199
-     },
-     "artcheck": {
-      "input": 46,
-      "output": 12789,
-      "cacheCreate": 105324,
-      "cacheRead": 1285787,
-      "fresh": 118159,
-      "total": 1403946
-     },
-     "artfix": {
-      "input": 20,
-      "output": 7627,
-      "cacheCreate": 55190,
-      "cacheRead": 634267,
-      "fresh": 62837,
-      "total": 697104
-     },
-     "gates": {
-      "input": 16,
-      "output": 1887,
-      "cacheCreate": 81184,
-      "cacheRead": 394822,
-      "fresh": 83087,
-      "total": 477909
-     },
-     "shots": {
-      "input": 8,
-      "output": 886,
-      "cacheCreate": 119655,
-      "cacheRead": 113373,
-      "fresh": 120549,
-      "total": 233922
-     },
-     "ui": {
-      "input": 102,
-      "output": 25256,
-      "cacheCreate": 135681,
-      "cacheRead": 3840039,
-      "fresh": 161039,
-      "total": 4001078
-     },
-     "fix": {
-      "input": 336,
-      "output": 94230,
-      "cacheCreate": 304258,
-      "cacheRead": 20721691,
-      "fresh": 398824,
-      "total": 21120515
      }
     },
     "runs": [
-     {
-      "id": "wf_f80ad8f3-b88",
-      "first": "2026-11-19",
-      "last": "2026-11-19",
-      "agents": 45
-     },
      {
       "id": "wf_fa6ae166-8b6",
       "first": "2026-12-22",
@@ -33540,14 +32788,14 @@
       "agents": 27
      }
     ],
-    "agents": 72,
-    "first": "2026-11-19",
+    "agents": 27,
+    "first": "2026-12-22",
     "last": "2026-12-22",
     "pictures": 104,
     "failedPictures": 0,
     "isFaction": true,
-    "fresh": 11510967,
-    "total": 138894643
+    "fresh": 7385874,
+    "total": 46870481
    },
    "riverfolk": {
     "input": 632,
@@ -33644,314 +32892,6 @@
     "isFaction": true,
     "fresh": 2405168,
     "total": 22455826
-   },
-   "angry_riverfolk": {
-    "input": 2292,
-    "output": 745040,
-    "cacheCreate": 5332753,
-    "cacheRead": 103515644,
-    "stages": {
-     "reader": {
-      "input": 76,
-      "output": 34130,
-      "cacheCreate": 211612,
-      "cacheRead": 3326621,
-      "fresh": 245818,
-      "total": 3572439
-     },
-     "rules": {
-      "input": 148,
-      "output": 62650,
-      "cacheCreate": 226244,
-      "cacheRead": 9509604,
-      "fresh": 289042,
-      "total": 9798646
-     },
-     "rulescheck": {
-      "input": 252,
-      "output": 73887,
-      "cacheCreate": 475598,
-      "cacheRead": 11827047,
-      "fresh": 549737,
-      "total": 12376784
-     },
-     "stepfix": {
-      "input": 942,
-      "output": 319141,
-      "cacheCreate": 1111306,
-      "cacheRead": 47377023,
-      "fresh": 1431389,
-      "total": 48808412
-     },
-     "record": {
-      "input": 8,
-      "output": 1122,
-      "cacheCreate": 60034,
-      "cacheRead": 174458,
-      "fresh": 61164,
-      "total": 235622
-     },
-     "theme": {
-      "input": 20,
-      "output": 2849,
-      "cacheCreate": 103134,
-      "cacheRead": 506489,
-      "fresh": 106003,
-      "total": 612492
-     },
-     "hud": {
-      "input": 56,
-      "output": 16052,
-      "cacheCreate": 88820,
-      "cacheRead": 2428399,
-      "fresh": 104928,
-      "total": 2533327
-     },
-     "hudcheck": {
-      "input": 20,
-      "output": 5081,
-      "cacheCreate": 187949,
-      "cacheRead": 414542,
-      "fresh": 193050,
-      "total": 607592
-     },
-     "wireframe": {
-      "input": 12,
-      "output": 1249,
-      "cacheCreate": 120105,
-      "cacheRead": 233767,
-      "fresh": 121366,
-      "total": 355133
-     },
-     "quota": {
-      "input": 24,
-      "output": 924,
-      "cacheCreate": 291924,
-      "cacheRead": 394288,
-      "fresh": 292872,
-      "total": 687160
-     },
-     "overlay": {
-      "input": 24,
-      "output": 4882,
-      "cacheCreate": 89006,
-      "cacheRead": 677239,
-      "fresh": 93912,
-      "total": 771151
-     },
-     "plate": {
-      "input": 16,
-      "output": 2076,
-      "cacheCreate": 81180,
-      "cacheRead": 397803,
-      "fresh": 83272,
-      "total": 481075
-     },
-     "cut": {
-      "input": 16,
-      "output": 3060,
-      "cacheCreate": 85180,
-      "cacheRead": 407312,
-      "fresh": 88256,
-      "total": 495568
-     },
-     "skin": {
-      "input": 214,
-      "output": 97140,
-      "cacheCreate": 312269,
-      "cacheRead": 10976118,
-      "fresh": 409623,
-      "total": 11385741
-     },
-     "judge": {
-      "input": 44,
-      "output": 13481,
-      "cacheCreate": 359624,
-      "cacheRead": 971035,
-      "fresh": 373149,
-      "total": 1344184
-     },
-     "coverage": {
-      "input": 8,
-      "output": 622,
-      "cacheCreate": 117596,
-      "cacheRead": 112320,
-      "fresh": 118226,
-      "total": 230546
-     },
-     "art": {
-      "input": 40,
-      "output": 7301,
-      "cacheCreate": 215494,
-      "cacheRead": 1212317,
-      "fresh": 222835,
-      "total": 1435152
-     },
-     "artcheck": {
-      "input": 82,
-      "output": 20751,
-      "cacheCreate": 240672,
-      "cacheRead": 2275993,
-      "fresh": 261505,
-      "total": 2537498
-     },
-     "gates": {
-      "input": 16,
-      "output": 1680,
-      "cacheCreate": 120766,
-      "cacheRead": 351516,
-      "fresh": 122462,
-      "total": 473978
-     },
-     "shots": {
-      "input": 8,
-      "output": 902,
-      "cacheCreate": 119395,
-      "cacheRead": 112997,
-      "fresh": 120305,
-      "total": 233302
-     },
-     "code": {
-      "input": 34,
-      "output": 6263,
-      "cacheCreate": 154108,
-      "cacheRead": 1013607,
-      "fresh": 160405,
-      "total": 1174012
-     },
-     "ux": {
-      "input": 122,
-      "output": 31389,
-      "cacheCreate": 166282,
-      "cacheRead": 5236074,
-      "fresh": 197793,
-      "total": 5433867
-     },
-     "approve": {
-      "input": 28,
-      "output": 12473,
-      "cacheCreate": 148960,
-      "cacheRead": 830944,
-      "fresh": 161461,
-      "total": 992405
-     },
-     "artfix": {
-      "input": 36,
-      "output": 13628,
-      "cacheCreate": 107462,
-      "cacheRead": 1122431,
-      "fresh": 121126,
-      "total": 1243557
-     },
-     "confirm": {
-      "input": 36,
-      "output": 9963,
-      "cacheCreate": 90558,
-      "cacheRead": 1347555,
-      "fresh": 100557,
-      "total": 1448112
-     },
-     "learn": {
-      "input": 10,
-      "output": 2344,
-      "cacheCreate": 47475,
-      "cacheRead": 278145,
-      "fresh": 49829,
-      "total": 327974
-     }
-    },
-    "runs": [
-     {
-      "id": "wf_4d262a66-99c",
-      "first": "2026-11-19",
-      "last": "2026-11-19",
-      "agents": 6
-     },
-     {
-      "id": "wf_cc0b1439-675",
-      "first": "2026-11-20",
-      "last": "2026-11-20",
-      "agents": 2
-     },
-     {
-      "id": "wf_da9fca68-778",
-      "first": "2026-11-20",
-      "last": "2026-11-20",
-      "agents": 64
-     }
-    ],
-    "agents": 72,
-    "first": "2026-11-19",
-    "last": "2026-11-20",
-    "pictures": 9,
-    "failedPictures": 0,
-    "isFaction": true,
-    "fresh": 6080085,
-    "total": 109595729
-   },
-   "arachnidassoc": {
-    "input": 984,
-    "output": 380444,
-    "cacheCreate": 1626756,
-    "cacheRead": 54387177,
-    "stages": {
-     "reader": {
-      "input": 56,
-      "output": 26916,
-      "cacheCreate": 89858,
-      "cacheRead": 2200285,
-      "fresh": 116830,
-      "total": 2317115
-     },
-     "rules": {
-      "input": 192,
-      "output": 73406,
-      "cacheCreate": 289251,
-      "cacheRead": 10794767,
-      "fresh": 362849,
-      "total": 11157616
-     },
-     "rulescheck": {
-      "input": 286,
-      "output": 100125,
-      "cacheCreate": 635485,
-      "cacheRead": 13983670,
-      "fresh": 735896,
-      "total": 14719566
-     },
-     "stepfix": {
-      "input": 444,
-      "output": 178567,
-      "cacheCreate": 549272,
-      "cacheRead": 27290156,
-      "fresh": 728283,
-      "total": 28018439
-     },
-     "record": {
-      "input": 6,
-      "output": 1430,
-      "cacheCreate": 62890,
-      "cacheRead": 118299,
-      "fresh": 64326,
-      "total": 182625
-     }
-    },
-    "runs": [
-     {
-      "id": "wf_4d262a66-99c",
-      "first": "2026-11-19",
-      "last": "2026-11-19",
-      "agents": 13
-     }
-    ],
-    "agents": 13,
-    "first": "2026-11-19",
-    "last": "2026-11-19",
-    "pictures": 8,
-    "failedPictures": 0,
-    "isFaction": true,
-    "fresh": 2008184,
-    "total": 56395361
    },
    "woodlandguard": {
     "input": 1728,
@@ -36101,6 +35041,34 @@
     "fresh": 3610367,
     "total": 73440907
    },
+   "angry_riverfolk": {
+    "input": 0,
+    "output": 0,
+    "cacheCreate": 0,
+    "cacheRead": 0,
+    "stages": {},
+    "runs": {},
+    "agents": 0,
+    "first": "",
+    "last": "",
+    "pictures": 9,
+    "failedPictures": 0,
+    "isFaction": true
+   },
+   "arachnidassoc": {
+    "input": 0,
+    "output": 0,
+    "cacheCreate": 0,
+    "cacheRead": 0,
+    "stages": {},
+    "runs": {},
+    "agents": 0,
+    "first": "",
+    "last": "",
+    "pictures": 8,
+    "failedPictures": 0,
+    "isFaction": true
+   },
    "cat": {
     "input": 0,
     "output": 0,
@@ -36739,16 +35707,6 @@
    "fresh": 4455720,
    "total": 79741051
   },
-  "check": {
-   "wf_f80ad8f3-b88": {
-    "n": 48,
-    "input": 1832,
-    "output": 530878,
-    "cacheCreate": 3781115,
-    "cacheRead": 88129300,
-    "fresh": 4313825,
-    "total": 92443125
-   }
-  }
+  "check": {}
  }
 }
