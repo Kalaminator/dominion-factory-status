@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T14:55:05.826Z",
+ "generatedAt": "2026-12-25T15:00:02.866Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -1305,6 +1305,15 @@
    "what": "Official faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 1,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": [
+     83
+    ]
+   },
    "img": "img/factions/cat.webp",
    "thumb": "img/factions/cat-thumb.webp",
    "shotAt": "2026-11-29T14:44:29.113Z"
@@ -1316,6 +1325,13 @@
    "what": "Official faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/eyrie.webp",
    "thumb": "img/factions/eyrie-thumb.webp",
    "shotAt": "2026-12-19T21:53:49.026Z"
@@ -1327,6 +1343,16 @@
    "what": "Official faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 2,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": [
+     85,
+     84
+    ]
+   },
    "img": "img/factions/vagabond.webp",
    "thumb": "img/factions/vagabond-thumb.webp",
    "shotAt": "2026-12-19T12:04:36.898Z"
@@ -1338,6 +1364,15 @@
    "what": "Official faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 1,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": [
+     86
+    ]
+   },
    "img": "img/factions/lizard.webp",
    "thumb": "img/factions/lizard-thumb.webp",
    "shotAt": "2026-12-19T11:39:22.561Z"
@@ -1349,6 +1384,15 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 1,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": [
+     87
+    ]
+   },
    "img": "img/factions/lupine_pact.webp",
    "thumb": "img/factions/lupine_pact-thumb.webp",
    "shotAt": "2026-12-23T00:28:06.218Z"
@@ -1360,6 +1404,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/dragon_cult.webp",
    "thumb": "img/factions/dragon_cult-thumb.webp",
    "shotAt": "2026-12-21T10:45:00.389Z"
@@ -1371,6 +1422,15 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 1,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": [
+     88
+    ]
+   },
    "img": "img/factions/cryptic_circle.webp",
    "thumb": "img/factions/cryptic_circle-thumb.webp",
    "shotAt": "2026-12-21T02:30:15.469Z"
@@ -1381,6 +1441,15 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 1,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": [
+     89
+    ]
+   },
    "img": "img/factions/angry_riverfolk.webp",
    "thumb": "img/factions/angry_riverfolk-thumb.webp",
    "shotAt": "2026-11-29T13:50:40.348Z"
@@ -1391,6 +1460,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/arachnidassoc.webp",
    "thumb": "img/factions/arachnidassoc-thumb.webp",
    "shotAt": "2026-11-22T19:53:54.556Z"
@@ -1402,6 +1478,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/arachnid.webp",
    "thumb": "img/factions/arachnid-thumb.webp",
    "shotAt": "2026-12-19T19:45:34.757Z"
@@ -1413,6 +1496,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/skunkpany.webp",
    "thumb": "img/factions/skunkpany-thumb.webp",
    "shotAt": "2026-12-19T22:42:09.091Z"
@@ -1424,6 +1514,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/augury.webp",
    "thumb": "img/factions/augury-thumb.webp",
    "shotAt": "2026-12-19T22:42:29.544Z"
@@ -1435,6 +1532,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/pirates.webp",
    "thumb": "img/factions/pirates-thumb.webp",
    "shotAt": "2026-12-20T01:59:04.943Z"
@@ -1446,6 +1550,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/blackpaw.webp",
    "thumb": "img/factions/blackpaw-thumb.webp",
    "shotAt": "2026-12-20T02:42:58.599Z"
@@ -1457,6 +1568,15 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 1,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": [
+     91
+    ]
+   },
    "img": "img/factions/pirates2.webp",
    "thumb": "img/factions/pirates2-thumb.webp",
    "shotAt": "2026-12-20T01:19:25.580Z"
@@ -1468,6 +1588,15 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 1,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": [
+     90
+    ]
+   },
    "img": "img/factions/blacktail.webp",
    "thumb": "img/factions/blacktail-thumb.webp",
    "shotAt": "2026-12-20T05:08:56.617Z"
@@ -1479,6 +1608,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/blossom_empire.webp",
    "thumb": "img/factions/blossom_empire-thumb.webp",
    "shotAt": "2026-12-20T04:36:00.295Z"
@@ -1490,6 +1626,15 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 1,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": [
+     92
+    ]
+   },
    "img": "img/factions/boars.webp",
    "thumb": "img/factions/boars-thumb.webp",
    "shotAt": "2026-12-20T06:23:38.133Z"
@@ -1501,6 +1646,15 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 1,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": [
+     93
+    ]
+   },
    "img": "img/factions/bonepatrol.webp",
    "thumb": "img/factions/bonepatrol-thumb.webp",
    "shotAt": "2026-12-20T07:59:54.012Z"
@@ -1512,6 +1666,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/boroughkings.webp",
    "thumb": "img/factions/boroughkings-thumb.webp",
    "shotAt": "2026-12-20T08:05:37.282Z"
@@ -1523,6 +1684,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/bristling.webp",
    "thumb": "img/factions/bristling-thumb.webp",
    "shotAt": "2026-12-20T14:22:09.577Z"
@@ -1534,6 +1702,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/bumblebee.webp",
    "thumb": "img/factions/bumblebee-thumb.webp",
    "shotAt": "2026-12-20T11:12:30.502Z"
@@ -1545,6 +1720,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/camarilla.webp",
    "thumb": "img/factions/camarilla-thumb.webp",
    "shotAt": "2026-12-20T11:28:07.135Z"
@@ -1556,6 +1738,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/caninecommonwealth.webp",
    "thumb": "img/factions/caninecommonwealth-thumb.webp",
    "shotAt": "2026-12-20T12:29:56.142Z"
@@ -1567,6 +1756,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/caninerepublic.webp",
    "thumb": "img/factions/caninerepublic-thumb.webp",
    "shotAt": "2026-12-20T14:45:42.789Z"
@@ -1578,6 +1774,16 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 2,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": [
+     95,
+     94
+    ]
+   },
    "img": "img/factions/chameleander.webp",
    "thumb": "img/factions/chameleander-thumb.webp",
    "shotAt": "2026-12-20T14:39:31.891Z"
@@ -1589,6 +1795,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/cirque.webp",
    "thumb": "img/factions/cirque-thumb.webp",
    "shotAt": "2026-12-20T21:27:03.654Z"
@@ -1600,6 +1813,15 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 1,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": [
+     100
+    ]
+   },
    "img": "img/factions/collegiumalfaromancy.webp",
    "thumb": "img/factions/collegiumalfaromancy-thumb.webp",
    "shotAt": "2026-12-20T17:44:46.020Z"
@@ -1611,6 +1833,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/crumblingcourt.webp",
    "thumb": "img/factions/crumblingcourt-thumb.webp",
    "shotAt": "2026-12-21T00:20:05.971Z"
@@ -1622,6 +1851,16 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 2,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": [
+     101,
+     98
+    ]
+   },
    "img": "img/factions/darkforest.webp",
    "thumb": "img/factions/darkforest-thumb.webp",
    "shotAt": "2026-12-21T00:40:51.074Z"
@@ -1633,6 +1872,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/marquistadors.webp",
    "thumb": "img/factions/marquistadors-thumb.webp",
    "shotAt": "2026-12-21T07:43:05.739Z"
@@ -1644,6 +1890,15 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 1,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": [
+     99
+    ]
+   },
    "img": "img/factions/doomsayers.webp",
    "thumb": "img/factions/doomsayers-thumb.webp",
    "shotAt": "2026-12-21T10:10:18.263Z"
@@ -1655,6 +1910,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/eagleking.webp",
    "thumb": "img/factions/eagleking-thumb.webp",
    "shotAt": "2026-12-21T07:02:12.658Z"
@@ -1666,6 +1928,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/eyriesend.webp",
    "thumb": "img/factions/eyriesend-thumb.webp",
    "shotAt": "2026-12-21T16:18:09.379Z"
@@ -1677,6 +1946,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/fangus.webp",
    "thumb": "img/factions/fangus-thumb.webp",
    "shotAt": "2026-12-21T16:54:22.554Z"
@@ -1688,6 +1964,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/farmlands.webp",
    "thumb": "img/factions/farmlands-thumb.webp",
    "shotAt": "2026-12-21T20:06:11.040Z"
@@ -1699,6 +1982,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/freeleaders.webp",
    "thumb": "img/factions/freeleaders-thumb.webp",
    "shotAt": "2026-12-21T20:39:30.972Z"
@@ -1710,6 +2000,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/frosty.webp",
    "thumb": "img/factions/frosty-thumb.webp",
    "shotAt": "2026-12-21T20:49:50.572Z"
@@ -1721,6 +2018,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/aviators.webp",
    "thumb": "img/factions/aviators-thumb.webp",
    "shotAt": "2026-12-22T01:38:24.248Z"
@@ -1732,6 +2036,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/pretenders.webp",
    "thumb": "img/factions/pretenders-thumb.webp",
    "shotAt": "2026-12-22T09:55:28.870Z"
@@ -1743,6 +2054,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/grizzly_tribe.webp",
    "thumb": "img/factions/grizzly_tribe-thumb.webp",
    "shotAt": "2026-12-22T11:03:45.101Z"
@@ -1754,6 +2072,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/honeycomb.webp",
    "thumb": "img/factions/honeycomb-thumb.webp",
    "shotAt": "2026-12-22T09:59:32.139Z"
@@ -1765,6 +2090,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/horseoftheapocalypse.webp",
    "thumb": "img/factions/horseoftheapocalypse-thumb.webp",
    "shotAt": "2026-12-22T11:23:04.058Z"
@@ -1776,6 +2108,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/host.webp",
    "thumb": "img/factions/host-thumb.webp",
    "shotAt": "2026-12-22T15:55:26.993Z"
@@ -1787,6 +2126,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/hyena_necrocracy.webp",
    "thumb": "img/factions/hyena_necrocracy-thumb.webp",
    "shotAt": "2026-12-22T16:28:58.699Z"
@@ -1798,6 +2144,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/tinklones.webp",
    "thumb": "img/factions/tinklones-thumb.webp",
    "shotAt": "2026-12-22T15:46:42.712Z"
@@ -1809,6 +2162,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/lemmings.webp",
    "thumb": "img/factions/lemmings-thumb.webp",
    "shotAt": "2026-12-22T17:25:49.458Z"
@@ -1820,6 +2180,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/lostpowers.webp",
    "thumb": "img/factions/lostpowers-thumb.webp",
    "shotAt": "2026-12-22T21:01:44.194Z"
@@ -1831,6 +2198,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/necropossums.webp",
    "thumb": "img/factions/necropossums-thumb.webp",
    "shotAt": "2026-12-22T23:16:54.776Z"
@@ -1842,6 +2216,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/nocturnal.webp",
    "thumb": "img/factions/nocturnal-thumb.webp",
    "shotAt": "2026-12-23T00:18:10.238Z"
@@ -1853,6 +2234,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/nomads.webp",
    "thumb": "img/factions/nomads-thumb.webp",
    "shotAt": "2026-12-23T02:20:30.881Z"
@@ -1864,6 +2252,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/northclan.webp",
    "thumb": "img/factions/northclan-thumb.webp",
    "shotAt": "2026-12-23T05:13:47.091Z"
@@ -1875,6 +2270,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/battery.webp",
    "thumb": "img/factions/battery-thumb.webp",
    "shotAt": "2026-12-23T05:10:24.435Z"
@@ -1886,6 +2288,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/tinker.webp",
    "thumb": "img/factions/tinker-thumb.webp",
    "shotAt": "2026-12-23T06:19:44.116Z"
@@ -1897,6 +2306,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/orderforest.webp",
    "thumb": "img/factions/orderforest-thumb.webp",
    "shotAt": "2026-12-23T08:40:40.252Z"
@@ -1908,6 +2324,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/order_of_the_scale.webp",
    "thumb": "img/factions/order_of_the_scale-thumb.webp",
    "shotAt": "2026-12-23T10:08:09.201Z"
@@ -1919,6 +2342,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/owls.webp",
    "thumb": "img/factions/owls-thumb.webp",
    "shotAt": "2026-12-23T10:55:58.448Z"
@@ -1930,6 +2360,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/pigtroupe.webp",
    "thumb": "img/factions/pigtroupe-thumb.webp",
    "shotAt": "2026-12-23T12:32:10.591Z"
@@ -1941,6 +2378,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/plaguedoctors.webp",
    "thumb": "img/factions/plaguedoctors-thumb.webp",
    "shotAt": "2026-12-23T12:51:10.316Z"
@@ -1952,6 +2396,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "running",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/pond.webp",
    "thumb": "img/factions/pond-thumb.webp",
    "shotAt": "2026-11-29T07:24:22.268Z"
@@ -1963,6 +2414,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "running",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/queenless.webp",
    "thumb": "img/factions/queenless-thumb.webp",
    "shotAt": "2026-11-29T09:14:49.641Z"
@@ -1973,6 +2431,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/raggoon.webp",
    "thumb": "img/factions/raggoon-thumb.webp",
    "shotAt": "2026-11-29T11:30:06.370Z"
@@ -1983,6 +2448,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/redguard.webp",
    "thumb": "img/factions/redguard-thumb.webp",
    "shotAt": "2026-11-29T08:48:09.486Z"
@@ -1993,6 +2465,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/rockinrobin.webp",
    "thumb": "img/factions/rockinrobin-thumb.webp",
    "shotAt": "2026-11-29T11:53:20.628Z"
@@ -2003,6 +2482,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/rotwithin.webp",
    "thumb": "img/factions/rotwithin-thumb.webp",
    "shotAt": "2026-11-29T12:13:19.647Z"
@@ -2013,6 +2499,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/rothschild.webp",
    "thumb": "img/factions/rothschild-thumb.webp",
    "shotAt": "2026-11-29T13:42:46.366Z"
@@ -2023,6 +2516,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/scholars.webp",
    "thumb": "img/factions/scholars-thumb.webp",
    "shotAt": "2026-11-29T14:41:42.930Z"
@@ -2033,6 +2533,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/scrappers.webp",
    "thumb": "img/factions/scrappers-thumb.webp",
    "shotAt": "2026-11-29T22:16:36.340Z"
@@ -2043,6 +2550,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/sheriffking.webp",
    "thumb": "img/factions/sheriffking-thumb.webp",
    "shotAt": "2026-11-29T20:03:23.787Z"
@@ -2053,6 +2567,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/shoreline.webp",
    "thumb": "img/factions/shoreline-thumb.webp",
    "shotAt": "2026-11-29T19:25:25.587Z"
@@ -2063,6 +2584,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/shrewd.webp",
    "thumb": "img/factions/shrewd-thumb.webp",
    "shotAt": "2026-11-29T19:33:34.826Z"
@@ -2073,6 +2601,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/skunk_artists.webp",
    "thumb": "img/factions/skunk_artists-thumb.webp",
    "shotAt": "2026-11-29T19:43:53.096Z"
@@ -2083,6 +2618,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/snow.webp",
    "thumb": "img/factions/snow-thumb.webp",
    "shotAt": "2026-11-29T22:37:37.735Z"
@@ -2093,6 +2635,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/snow2.webp",
    "thumb": "img/factions/snow2-thumb.webp",
    "shotAt": "2026-11-29T23:26:06.013Z"
@@ -2103,6 +2652,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/spinners.webp",
    "thumb": "img/factions/spinners-thumb.webp",
    "shotAt": "2026-11-30T06:48:32.655Z"
@@ -2113,6 +2669,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/spore_stratagem.webp",
    "thumb": "img/factions/spore_stratagem-thumb.webp",
    "shotAt": "2026-12-08T20:00:58.704Z"
@@ -2123,6 +2686,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/sunskaleidoscope.webp",
    "thumb": "img/factions/sunskaleidoscope-thumb.webp",
    "shotAt": "2026-11-30T06:15:55.980Z"
@@ -2133,6 +2703,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/syndicateswine.webp",
    "thumb": "img/factions/syndicateswine-thumb.webp",
    "shotAt": "2026-11-30T07:06:13.273Z"
@@ -2143,6 +2720,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/tft.webp",
    "thumb": "img/factions/tft-thumb.webp",
    "shotAt": "2026-11-30T06:04:44.004Z"
@@ -2153,6 +2737,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/temple.webp",
    "thumb": "img/factions/temple-thumb.webp",
    "shotAt": "2026-11-30T08:58:37.330Z"
@@ -2163,6 +2754,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/ooze.webp",
    "thumb": "img/factions/ooze-thumb.webp",
    "shotAt": "2026-11-30T09:45:06.075Z"
@@ -2173,6 +2771,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/fury.webp",
    "thumb": "img/factions/fury-thumb.webp",
    "shotAt": "2026-11-30T11:19:36.208Z"
@@ -2183,6 +2788,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/colonies.webp",
    "thumb": "img/factions/colonies-thumb.webp",
    "shotAt": "2026-11-30T11:31:52.831Z"
@@ -2193,6 +2805,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/undergrowth_front.webp",
    "thumb": "img/factions/undergrowth_front-thumb.webp",
    "shotAt": "2026-11-30T12:03:33.240Z"
@@ -2203,6 +2822,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/unearthed.webp",
    "thumb": "img/factions/unearthed-thumb.webp",
    "shotAt": "2026-12-07T15:16:13.379Z"
@@ -2213,6 +2839,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/unitedcolonies.webp",
    "thumb": "img/factions/unitedcolonies-thumb.webp",
    "shotAt": "2026-12-07T15:00:46.245Z"
@@ -2223,6 +2856,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/doves.webp",
    "thumb": "img/factions/doves-thumb.webp",
    "shotAt": "2026-12-07T21:21:16.031Z"
@@ -2233,6 +2873,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/doves2.webp",
    "thumb": "img/factions/doves2-thumb.webp",
    "shotAt": "2026-12-08T14:04:13.285Z"
@@ -2243,6 +2890,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/upstart.webp",
    "thumb": "img/factions/upstart-thumb.webp",
    "shotAt": "2026-12-07T19:52:03.573Z"
@@ -2253,6 +2907,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/wake.webp",
    "thumb": "img/factions/wake-thumb.webp",
    "shotAt": "2026-12-07T23:04:48.413Z"
@@ -2263,6 +2924,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/whisperers.webp",
    "thumb": "img/factions/whisperers-thumb.webp",
    "shotAt": "2026-12-08T08:18:56.414Z"
@@ -2273,6 +2941,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/wingedmenace.webp",
    "thumb": "img/factions/wingedmenace-thumb.webp",
    "shotAt": "2026-12-08T09:03:14.081Z"
@@ -2283,6 +2958,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/wolfpack.webp",
    "thumb": "img/factions/wolfpack-thumb.webp",
    "shotAt": "2026-12-08T11:43:13.574Z"
@@ -2293,6 +2975,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/woodlandguard.webp",
    "thumb": "img/factions/woodlandguard-thumb.webp",
    "shotAt": "2026-12-08T13:01:16.085Z"
@@ -2303,6 +2992,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/revolution.webp",
    "thumb": "img/factions/revolution-thumb.webp",
    "shotAt": "2026-12-08T16:53:11.603Z"
@@ -2313,6 +3009,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/workshopcat.webp",
    "thumb": "img/factions/workshopcat-thumb.webp",
    "shotAt": "2026-12-08T17:35:55.855Z"
@@ -2324,6 +3027,13 @@
    "what": "Fan faction.",
    "state": "finished",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/croakers.webp",
    "thumb": "img/factions/croakers-thumb.webp",
    "shotAt": "2026-12-20T23:31:16.846Z"
@@ -2335,6 +3045,13 @@
    "what": "Official faction.",
    "state": "built",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/woodland.webp",
    "thumb": "img/factions/woodland-thumb.webp",
    "shotAt": "2026-12-19T12:58:32.779Z"
@@ -2346,6 +3063,13 @@
    "what": "Official faction.",
    "state": "built",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/vagabond2.webp",
    "thumb": "img/factions/vagabond2-thumb.webp",
    "shotAt": "2026-12-19T07:41:03.527Z"
@@ -2357,6 +3081,13 @@
    "what": "Official faction.",
    "state": "built",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/riverfolk.webp",
    "thumb": "img/factions/riverfolk-thumb.webp",
    "shotAt": "2026-12-19T12:03:54.625Z"
@@ -2368,6 +3099,13 @@
    "what": "Official faction.",
    "state": "built",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/duchy.webp",
    "thumb": "img/factions/duchy-thumb.webp",
    "shotAt": "2026-12-19T11:29:02.401Z"
@@ -2379,6 +3117,13 @@
    "what": "Official faction.",
    "state": "built",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/corvid.webp",
    "thumb": "img/factions/corvid-thumb.webp",
    "shotAt": "2026-12-19T11:21:41.722Z"
@@ -2390,6 +3135,13 @@
    "what": "Official faction.",
    "state": "built",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/lord.webp",
    "thumb": "img/factions/lord-thumb.webp",
    "shotAt": "2026-12-19T13:02:16.211Z"
@@ -2401,6 +3153,13 @@
    "what": "Official faction.",
    "state": "built",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/keepers.webp",
    "thumb": "img/factions/keepers-thumb.webp",
    "shotAt": "2026-12-19T14:54:58.680Z"
@@ -2412,6 +3171,13 @@
    "what": "Official faction.",
    "state": "built",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/diaspora.webp",
    "thumb": "img/factions/diaspora-thumb.webp",
    "shotAt": "2026-12-19T13:57:32.367Z"
@@ -2423,6 +3189,13 @@
    "what": "Official faction.",
    "state": "built",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/knaves.webp",
    "thumb": "img/factions/knaves-thumb.webp",
    "shotAt": "2026-12-19T15:49:53.857Z"
@@ -2434,6 +3207,13 @@
    "what": "Official faction.",
    "state": "built",
    "polish": "done",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/twilight.webp",
    "thumb": "img/factions/twilight-thumb.webp",
    "shotAt": "2026-12-19T16:25:39.381Z"
@@ -2444,6 +3224,13 @@
    "group": "Factions",
    "what": "Fan faction.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/factions/wyrm.webp",
    "thumb": "img/factions/wyrm-thumb.webp",
    "shotAt": "2026-12-08T08:20:22.413Z"
@@ -2454,6 +3241,13 @@
    "group": "Maps",
    "what": "Official map.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/maps/fall.webp",
    "thumb": "img/maps/fall-thumb.webp",
    "shotAt": "2026-11-18T20:57:45.686Z"
@@ -2464,6 +3258,13 @@
    "group": "Maps",
    "what": "Official map.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/maps/winter.webp",
    "thumb": "img/maps/winter-thumb.webp",
    "shotAt": "2026-11-18T21:13:00.225Z"
@@ -2474,6 +3275,13 @@
    "group": "Maps",
    "what": "Official map.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/maps/mountain.webp",
    "thumb": "img/maps/mountain-thumb.webp",
    "shotAt": "2026-11-18T21:13:00.563Z"
@@ -2484,6 +3292,13 @@
    "group": "Maps",
    "what": "Official map.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/maps/lake.webp",
    "thumb": "img/maps/lake-thumb.webp",
    "shotAt": "2026-11-18T21:13:00.926Z"
@@ -2494,6 +3309,13 @@
    "group": "Maps",
    "what": "Official map.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/maps/autumn.webp",
    "thumb": "img/maps/autumn-thumb.webp",
    "shotAt": "2026-11-18T21:23:11.918Z",
@@ -2505,6 +3327,13 @@
    "group": "Maps",
    "what": "Official map.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/maps/autumnofficial.webp",
    "thumb": "img/maps/autumnofficial-thumb.webp",
    "shotAt": "2026-11-18T21:13:33.445Z"
@@ -2515,6 +3344,13 @@
    "group": "Maps",
    "what": "Official map.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/maps/spring.webp",
    "thumb": "img/maps/spring-thumb.webp",
    "shotAt": "2026-11-18T21:13:33.842Z"
@@ -2525,6 +3361,13 @@
    "group": "Maps",
    "what": "Official map.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/maps/marsh.webp",
    "thumb": "img/maps/marsh-thumb.webp",
    "shotAt": "2026-11-18T21:13:34.239Z"
@@ -2535,6 +3378,13 @@
    "group": "Maps",
    "what": "Official map.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/maps/gorge.webp",
    "thumb": "img/maps/gorge-thumb.webp",
    "shotAt": "2026-11-18T21:13:34.607Z"
@@ -2545,6 +3395,13 @@
    "group": "Maps",
    "what": "Custom map.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/maps/wastelands.webp",
    "thumb": "img/maps/wastelands-thumb.webp",
    "shotAt": "2026-11-18T21:13:34.933Z"
@@ -2555,6 +3412,13 @@
    "group": "Maps",
    "what": "Custom map.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/maps/deepwoods.webp",
    "thumb": "img/maps/deepwoods-thumb.webp",
    "shotAt": "2026-11-18T21:23:49.733Z",
@@ -2566,6 +3430,13 @@
    "group": "Maps",
    "what": "Custom map.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/maps/river.webp",
    "thumb": "img/maps/river-thumb.webp",
    "shotAt": "2026-11-18T21:24:27.515Z",
@@ -2577,6 +3448,13 @@
    "group": "Maps",
    "what": "Custom map.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/maps/legends.webp",
    "thumb": "img/maps/legends-thumb.webp",
    "shotAt": "2026-11-18T21:25:05.290Z",
@@ -2588,6 +3466,13 @@
    "group": "Maps",
    "what": "Custom map.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/maps/urban.webp",
    "thumb": "img/maps/urban-thumb.webp",
    "shotAt": "2026-11-18T21:15:11.759Z"
@@ -2597,7 +3482,14 @@
    "name": "Spaceballs",
    "group": "Maps",
    "what": "Custom map.",
-   "state": "built"
+   "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   }
   },
   {
    "key": "gloom",
@@ -2605,6 +3497,13 @@
    "group": "Maps",
    "what": "Custom map.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/maps/gloom.webp",
    "thumb": "img/maps/gloom-thumb.webp",
    "shotAt": "2026-11-18T21:25:43.042Z",
@@ -2616,6 +3515,13 @@
    "group": "Maps",
    "what": "Custom map.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/maps/rivertown.webp",
    "thumb": "img/maps/rivertown-thumb.webp",
    "shotAt": "2026-11-18T21:26:20.841Z",
@@ -2627,6 +3533,13 @@
    "group": "Maps",
    "what": "Custom map.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/maps/lostwoodland.webp",
    "thumb": "img/maps/lostwoodland-thumb.webp",
    "shotAt": "2026-11-18T21:26:58.659Z",
@@ -2638,6 +3551,13 @@
    "group": "Maps",
    "what": "Custom map.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/maps/blightedcity.webp",
    "thumb": "img/maps/blightedcity-thumb.webp",
    "shotAt": "2026-11-18T21:27:36.534Z",
@@ -2649,6 +3569,13 @@
    "group": "Maps",
    "what": "Custom map.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/maps/summermap.webp",
    "thumb": "img/maps/summermap-thumb.webp",
    "shotAt": "2026-11-18T21:28:14.308Z",
@@ -2660,6 +3587,13 @@
    "group": "Maps",
    "what": "Custom map.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/maps/tropics.webp",
    "thumb": "img/maps/tropics-thumb.webp",
    "shotAt": "2026-11-18T21:17:52.884Z"
@@ -2670,6 +3604,13 @@
    "group": "Maps",
    "what": "Custom map.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/maps/australia.webp",
    "thumb": "img/maps/australia-thumb.webp",
    "shotAt": "2026-11-18T21:28:52.054Z",
@@ -2681,6 +3622,13 @@
    "group": "Maps",
    "what": "Custom map.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/maps/inferno.webp",
    "thumb": "img/maps/inferno-thumb.webp",
    "shotAt": "2026-11-18T21:18:25.422Z"
@@ -2691,6 +3639,13 @@
    "group": "Maps",
    "what": "Custom map.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/maps/narrows.webp",
    "thumb": "img/maps/narrows-thumb.webp",
    "shotAt": "2026-11-18T21:29:29.921Z",
@@ -2702,6 +3657,13 @@
    "group": "Maps",
    "what": "Custom map.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/maps/treasureisland.webp",
    "thumb": "img/maps/treasureisland-thumb.webp",
    "shotAt": "2026-11-18T21:30:07.720Z",
@@ -2713,6 +3675,13 @@
    "group": "Maps",
    "what": "Custom map.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/maps/tunnelunraveled.webp",
    "thumb": "img/maps/tunnelunraveled-thumb.webp",
    "shotAt": "2026-11-18T21:30:45.542Z",
@@ -2724,6 +3693,13 @@
    "group": "Maps",
    "what": "Custom map.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/maps/volcanoisland.webp",
    "thumb": "img/maps/volcanoisland-thumb.webp",
    "shotAt": "2026-11-18T21:31:23.527Z",
@@ -2735,6 +3711,13 @@
    "group": "Maps",
    "what": "Custom map.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/maps/duskgorge.webp",
    "thumb": "img/maps/duskgorge-thumb.webp",
    "shotAt": "2026-11-18T21:20:34.405Z"
@@ -2745,6 +3728,13 @@
    "group": "Pages",
    "what": "The shared look of the main menu: buttons, panels, tabs, slots.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/pages/menu-kit.webp",
    "thumb": "img/pages/menu-kit-thumb.webp",
    "shotAt": "2026-11-18T21:20:38.246Z"
@@ -2755,6 +3745,13 @@
    "group": "Pages",
    "what": "The faction cards in the carousel where you pick a faction.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/pages/faction-card.webp",
    "thumb": "img/pages/faction-card-thumb.webp",
    "shotAt": "2026-11-18T21:20:43.064Z"
@@ -2765,6 +3762,13 @@
    "group": "Pages",
    "what": "The map cards and the map picker with their flip side.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/pages/map-card.webp",
    "thumb": "img/pages/map-card-thumb.webp",
    "shotAt": "2026-11-18T21:20:47.738Z"
@@ -2775,6 +3779,13 @@
    "group": "Pages",
    "what": "The solo setup screen: seats, factions, map, options.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/pages/play-solo.webp",
    "thumb": "img/pages/play-solo-thumb.webp",
    "shotAt": "2026-11-18T21:20:51.640Z"
@@ -2785,6 +3796,13 @@
    "group": "Pages",
    "what": "The online screen: create or join a room, waiting room, draft.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/pages/play-online.webp",
    "thumb": "img/pages/play-online-thumb.webp",
    "shotAt": "2026-11-18T21:20:55.383Z"
@@ -2795,6 +3813,13 @@
    "group": "Pages",
    "what": "The workshop menu page where you browse your fan factions and maps.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/pages/workshop.webp",
    "thumb": "img/pages/workshop-thumb.webp",
    "shotAt": "2026-11-18T20:57:49.517Z"
@@ -2805,6 +3830,13 @@
    "group": "Pages",
    "what": "The records page with finished games, replays and stats.",
    "state": "finished",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/pages/history.webp",
    "thumb": "img/pages/history-thumb.webp",
    "shotAt": "2026-11-18T20:57:53.264Z"
@@ -2815,6 +3847,13 @@
    "group": "Systems",
    "what": "The main menu: modes, backdrop by time of day and season, header.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/systems/lobby.webp",
    "thumb": "img/systems/lobby-thumb.webp",
    "shotAt": "2026-11-18T20:57:56.432Z"
@@ -2825,6 +3864,13 @@
    "group": "Systems",
    "what": "The game rules: turns, phases, actions, scoring, undo.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/systems/engine.webp",
    "thumb": "img/systems/engine-thumb.webp",
    "shotAt": "2026-11-18T21:21:03.984Z",
@@ -2836,6 +3882,13 @@
    "group": "Systems",
    "what": "Battles: dice, hits, ambush, defenseless, and faction battle effects.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/systems/combat.webp",
    "thumb": "img/systems/combat-thumb.webp",
    "shotAt": "2026-11-18T21:21:10.983Z",
@@ -2847,6 +3900,13 @@
    "group": "Systems",
    "what": "The computer players that run advanced setup and play every faction.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/systems/bots.webp",
    "thumb": "img/systems/bots-thumb.webp",
    "shotAt": "2026-11-18T21:21:16.754Z",
@@ -2858,6 +3918,13 @@
    "group": "Systems",
    "what": "The shared faction HUD panels, hand, tracks and action buttons.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/systems/hud-kit.webp",
    "thumb": "img/systems/hud-kit-thumb.webp",
    "shotAt": "2026-11-18T21:21:26.568Z",
@@ -2869,6 +3936,13 @@
    "group": "Systems",
    "what": "The editor to draw and save your own maps, with skins.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/systems/map-editor.webp",
    "thumb": "img/systems/map-editor-thumb.webp",
    "shotAt": "2026-11-18T21:21:29.160Z"
@@ -2879,6 +3953,13 @@
    "group": "Systems",
    "what": "The editor to build your own fan factions.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/systems/faction-workshop.webp",
    "thumb": "img/systems/faction-workshop-thumb.webp",
    "shotAt": "2026-11-18T21:21:32.218Z"
@@ -2889,6 +3970,13 @@
    "group": "Systems",
    "what": "The editor to build and save card decks.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/systems/deck-editor.webp",
    "thumb": "img/systems/deck-editor-thumb.webp",
    "shotAt": "2026-11-18T21:21:35.295Z",
@@ -2900,6 +3988,13 @@
    "group": "Systems",
    "what": "Move history and replaying a finished game step by step.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/systems/history-replay.webp",
    "thumb": "img/systems/history-replay-thumb.webp",
    "shotAt": "2026-11-18T21:21:38.456Z",
@@ -2911,6 +4006,13 @@
    "group": "Systems",
    "what": "Win counts and stats per faction and player.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/systems/records.webp",
    "thumb": "img/systems/records-thumb.webp",
    "shotAt": "2026-11-18T21:21:41.569Z"
@@ -2921,6 +4023,13 @@
    "group": "Systems",
    "what": "Multiplayer rooms over Firebase, plus voice chat.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/systems/online.webp",
    "thumb": "img/systems/online-thumb.webp",
    "shotAt": "2026-11-18T21:21:44.665Z"
@@ -2931,6 +4040,13 @@
    "group": "Systems",
    "what": "Playing without a connection from the installed app (service worker cache).",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/systems/offline.webp",
    "thumb": "img/systems/offline-thumb.webp",
    "shotAt": "2026-11-18T21:21:51.856Z",
@@ -2942,6 +4058,13 @@
    "group": "Systems",
    "what": "The 3D terrain boards for maps that have one.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/systems/boards-3d.webp",
    "thumb": "img/systems/boards-3d-thumb.webp",
    "shotAt": "2026-11-18T21:21:58.479Z",
@@ -2953,6 +4076,13 @@
    "group": "Systems",
    "what": "The settings panel, English and Spanish, account and display options.",
    "state": "built",
+   "feedback": {
+    "open": 0,
+    "fixed": 0,
+    "queued": 0,
+    "needsLead": 0,
+    "issues": []
+   },
    "img": "img/systems/settings.webp",
    "thumb": "img/systems/settings-thumb.webp",
    "shotAt": "2026-11-18T21:22:01.634Z"
@@ -3955,7 +5085,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-25T14:55:05.000Z",
+    "lastRun": "2026-12-25T15:00:02.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5304,7 +6434,7 @@
    ]
   }
  },
- "feedbackAvailable": false,
+ "feedbackAvailable": true,
  "questions": [
   {
    "number": 327,
