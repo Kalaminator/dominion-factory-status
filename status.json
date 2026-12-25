@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T22:50:29.546Z",
+ "generatedAt": "2026-12-25T23:00:25.986Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -4565,7 +4565,7 @@
   "live": {
    "running": true,
    "what": "--enable-features=PlatformHEVCDecoderSupport",
-   "since": "2026-12-25T22:41:21.813Z",
+   "since": "2026-12-25T22:53:32.446Z",
    "log": null,
    "lastLogLines": []
   }
@@ -5085,7 +5085,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-25T22:50:29.000Z",
+    "lastRun": "2026-12-25T23:00:25.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -6153,7 +6153,7 @@
    },
    "calls": {
     "today": 0,
-    "last7": 3075,
+    "last7": 3072,
     "perFaction": {
      "lupine_pact": 104,
      "dragon_cult": 39,
