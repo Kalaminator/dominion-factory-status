@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T05:00:00.542Z",
+ "generatedAt": "2026-12-26T05:10:29.281Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -5085,7 +5085,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-26T05:00:00.000Z",
+    "lastRun": "2026-12-26T05:10:29.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5096,8 +5096,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-26T04:35:00.000Z",
-    "nextRun": "2026-12-26T05:05:00.000Z",
+    "lastRun": "2026-12-26T05:05:29.000Z",
+    "nextRun": "2026-12-26T05:35:00.000Z",
     "lastNote": null
    },
    {
@@ -5130,7 +5130,7 @@
     "ok": true,
     "exit": 0,
     "lastRun": "2026-12-26T02:30:29.000Z",
-    "nextRun": null,
+    "nextRun": "2026-12-27T02:30:00.000Z",
     "lastNote": null
    },
    {
@@ -5261,22 +5261,21 @@
   },
   "trust": {
    "tests": {
-    "ran": "2026-12-23T02:30:09Z",
-    "commit": "8331a45",
-    "durationSec": null,
-    "total": null,
-    "passed": null,
-    "failed": null,
-    "failures": null,
-    "skipped": "factory busy"
+    "ran": "2026-12-26T02:30:29Z",
+    "commit": "5ffbce9",
+    "durationSec": 9115,
+    "total": 300,
+    "passed": 296,
+    "failed": 4,
+    "failures": [
+     "test-fan-fury.js",
+     "test-lobby-banners.js",
+     "test-lobby-overflow.js",
+     "test-still.js"
+    ],
+    "skipped": null
    },
    "testsHistory": [
-    {
-     "ran": "2026-12-08T02:30:42Z",
-     "passed": 273,
-     "failed": 6,
-     "skipped": null
-    },
     {
      "ran": "2026-12-09T02:30:42Z",
      "passed": 278,
@@ -5354,6 +5353,12 @@
      "passed": null,
      "failed": null,
      "skipped": "factory busy"
+    },
+    {
+     "ran": "2026-12-26T02:30:29Z",
+     "passed": 296,
+     "failed": 4,
+     "skipped": null
     }
    ],
    "rules": [
