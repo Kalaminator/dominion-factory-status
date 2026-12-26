@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T14:50:13.109Z",
+ "generatedAt": "2026-12-26T15:00:41.283Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -5085,7 +5085,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-26T14:50:12.000Z",
+    "lastRun": "2026-12-26T15:00:41.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -6158,7 +6158,7 @@
    },
    "calls": {
     "today": 0,
-    "last7": 2662,
+    "last7": 2648,
     "perFaction": {
      "lupine_pact": 104,
      "dragon_cult": 39,
@@ -6274,16 +6274,16 @@
   },
   "visits": {
    "today": {
-    "visits": 1,
-    "visitors": 1
+    "visits": 2,
+    "visitors": 2
    },
    "last7": {
-    "visits": 19,
-    "visitors": 15
+    "visits": 20,
+    "visitors": 16
    },
    "last30": {
-    "visits": 74,
-    "visitors": 64
+    "visits": 75,
+    "visitors": 65
    },
    "days": [
     {
@@ -6433,8 +6433,8 @@
     },
     {
      "date": "2026-12-26",
-     "visits": 1,
-     "visitors": 1
+     "visits": 2,
+     "visitors": 2
     }
    ]
   }
