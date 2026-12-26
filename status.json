@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T23:50:29.296Z",
+ "generatedAt": "2026-12-26T00:00:29.297Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -5085,7 +5085,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2026-12-25T23:50:29.000Z",
+    "lastRun": "2026-12-26T00:00:29.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5148,10 +5148,6 @@
   "activity": {
    "perDay": [
     {
-     "date": "2026-12-12",
-     "commits": 404
-    },
-    {
      "date": "2026-12-13",
      "commits": 102
     },
@@ -5201,6 +5197,10 @@
     },
     {
      "date": "2026-12-25",
+     "commits": 0
+    },
+    {
+     "date": "2026-12-26",
      "commits": 0
     }
    ],
@@ -6153,7 +6153,7 @@
    },
    "calls": {
     "today": 0,
-    "last7": 3051,
+    "last7": 3049,
     "perFaction": {
      "lupine_pact": 104,
      "dragon_cult": 39,
@@ -6269,23 +6269,18 @@
   },
   "visits": {
    "today": {
-    "visits": 3,
-    "visitors": 3
+    "visits": 0,
+    "visitors": 0
    },
    "last7": {
-    "visits": 20,
-    "visitors": 16
+    "visits": 18,
+    "visitors": 14
    },
    "last30": {
     "visits": 73,
     "visitors": 63
    },
    "days": [
-    {
-     "date": "2026-11-26",
-     "visits": 0,
-     "visitors": 0
-    },
     {
      "date": "2026-11-27",
      "visits": 0,
@@ -6430,6 +6425,11 @@
      "date": "2026-12-25",
      "visits": 3,
      "visitors": 3
+    },
+    {
+     "date": "2026-12-26",
+     "visits": 0,
+     "visitors": 0
     }
    ]
   }
