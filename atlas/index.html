@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Root Faction Rules Atlas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a field guide to the Woodland, exact and calm, every rule one click away.
+   IDEA: the factions sit like clearings on a map; shared rules are the paths between them.
+   PICTURE: a large force map: faction clearings, their rules around them, shared concepts as stones in between.
+   COLOUR and TYPE: deep forest ground at night, paper white by day; each faction keeps its own colour. Bree Serif + Inter.
+   LAYOUT: title band, map with a detail panel on the right, then the turn table and the concept matrix. */
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf6,#0f1d17);--ink:light-dark(#1b2420,#e8efe9);--mute:light-dark(#5d6b64,#9db0a6);
+--line:light-dark(#d9ddd4,#2a3d34);--panel:light-dark(#ffffff,#15261e);--concept:light-dark(#7b8a83,#8fa59a);--hi:#e8a33d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Bree Serif",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
+h1{font-size:clamp(30px,4vw,46px);text-wrap:balance}h2{font-size:30px;margin-bottom:12px}h3{font-size:21px}
+.band{padding:clamp(20px,3vw,40px) max(4vw,16px)}
+.top{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:end;justify-content:space-between;padding-bottom:12px}
+.top p{margin:6px 0 0;color:var(--mute);max-width:70ch}
+.stats{display:flex;gap:22px;flex-wrap:wrap}.stats b{display:block;font:28px "Bree Serif",serif}.stats span{color:var(--mute);font-size:13px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:0 max(4vw,16px) 12px}
+select{font:15px Inter,sans-serif;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:22px;background:var(--panel);color:var(--ink);max-width:100%}
+input[type=search]{font:16px Inter,sans-serif;padding:10px 12px;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);width:min(320px,100%)}
+button{font:14px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+button[aria-pressed=false]{opacity:.45}button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+.chip i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:7px;vertical-align:-1px}
+.main{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,420px);gap:0;border-block:1px solid var(--line);height:min(78vh,860px)}
+.fig{position:relative;min-height:340px;overflow:hidden}.fig>svg{position:absolute;inset:0;width:100%;height:100%;cursor:grab}
+#panel{border-left:1px solid var(--line);background:var(--panel);overflow-y:auto;padding:20px}
+#panel .kind{font-size:13px;color:var(--mute)}#panel p{margin:8px 0}
+#panel ul{padding-left:18px;margin:6px 0}#panel li{margin:3px 0}
+.tag{display:inline-block;font-size:13px;padding:2px 9px;border-radius:12px;border:1px solid var(--line);margin:2px 4px 2px 0;cursor:pointer;background:none;min-height:0;color:var(--ink)}
+.law{font-size:13px;color:var(--mute)}
+.phase{border-left:4px solid var(--c,#888);padding-left:10px;margin:12px 0}
+.hint{position:absolute;left:12px;bottom:10px;font-size:13px;color:var(--mute);pointer-events:none}
+.legend{position:absolute;right:12px;top:10px;font-size:13px;color:var(--mute);display:grid;gap:3px;background:color-mix(in srgb,var(--bg) 80%,transparent);padding:6px 10px;border-radius:8px}
+.legend svg{vertical-align:middle;margin-right:6px}
+.node:focus{outline:none}.node:focus-visible circle,.node:focus-visible path{stroke:var(--hi);stroke-width:4}
+.node text{font-size:11px;fill:var(--ink);pointer-events:none;paint-order:stroke;stroke:var(--bg);stroke-width:3px}
+.node.fac text{font:15px "Bree Serif",serif}.node.fac.many text{font-size:12px}
+.dim{opacity:.1}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;vertical-align:top;padding:8px;border-bottom:1px solid var(--line)}
+th{font-weight:600}td ol{margin:0;padding-left:18px}
+.scroll{overflow-x:auto}
+.mx td,.mx th{text-align:center;padding:4px;font-size:12px;min-width:34px}.mx th.rot{height:110px;white-space:nowrap;vertical-align:bottom}
+.mx th.rot div{transform:rotate(-55deg);transform-origin:left bottom;width:24px;margin-left:16px}
+.mx td.c{cursor:pointer;border-radius:4px}.mx td:first-child,.mx th:first-child{text-align:left;min-width:150px}
+#status{color:var(--mute)}
+#fig[data-busy=cold]>svg{visibility:hidden}#fig[data-busy=cold]::after{content:"Laying out the map…";position:absolute;inset:0;display:grid;place-items:center;color:var(--mute)}
+#facs summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--mute)}#facs[open] summary{margin-bottom:6px}#facs{display:block}
+#sets button{border-radius:0;margin-left:-1px}#sets button:first-child{border-radius:22px 0 0 22px}#sets button:last-child{border-radius:0 22px 22px 0}#sets button[aria-pressed=true]{opacity:1;background:var(--ink);color:var(--bg)}#sets button[aria-pressed=false]{opacity:1}
+@media(max-width:900px){.main{grid-template-columns:1fr;height:auto}.fig{height:70vh}#panel{border-left:0;border-top:1px solid var(--line);max-height:none}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}.legend{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="band top">
+ <div><h1>Every Root faction rule, mapped</h1>
+ <p>Each faction is a clearing. Its abilities, turn steps and scoring circle it. Shared game concepts sit between the factions, so you can see which rules connect them. Click anything to read the rule. Switch between the 13 official factions and our fan factions.</p></div>
+ <div class="stats" id="stats"><div><b>…</b><span id="status">loading rules</span></div></div>
+</header>
+<div class="bar" role="toolbar" aria-label="Filters">
+ <input type="search" id="q" placeholder="Search a rule, e.g. ambush, decree" aria-label="Search rules">
+ <span id="sets" role="group" aria-label="Faction set"><button data-set="official" aria-pressed="true">Official</button><button data-set="fan" aria-pressed="false">Fan</button><button data-set="all" aria-pressed="false">All</button></span>
+ <select id="exp" aria-label="Expansion"><option value="">Every expansion</option></select>
+</div>
+<details class="bar" id="facs" open><summary>Factions in view</summary><span id="chips"></span></details>
+<div class="bar" role="toolbar" aria-label="Show node kinds">
+ <button data-k="ability" aria-pressed="true">Abilities</button><button data-k="turn" aria-pressed="true">Turn steps</button>
+ <button data-k="scoring" aria-pressed="true">Scoring</button><button data-k="piece" aria-pressed="false">Pieces</button>
+ <button data-k="concept" aria-pressed="true">Shared concepts</button><button data-k="inter" aria-pressed="true">Faction links</button>
+ <button id="reset">Show all</button>
+</div>
+<section class="main">
+ <div class="fig" id="fig"><svg id="map" role="img" aria-label="Force map of the Root factions, their rules, and the shared concepts that connect them"></svg>
+  <div class="legend"><span><svg width="14" height="14"><circle cx="7" cy="7" r="6" fill="currentColor"/></svg>faction</span>
+  <span><svg width="14" height="14"><circle cx="7" cy="7" r="4" fill="none" stroke="currentColor" stroke-width="2"/></svg>ability</span>
+  <span><svg width="14" height="14"><rect x="2" y="2" width="9" height="9" fill="currentColor"/></svg>turn step</span>
+  <span><svg width="14" height="14"><path d="M7 1 13 12H1z" fill="currentColor"/></svg>scoring</span>
+  <span><svg width="14" height="14"><path d="M7 1 13 7 7 13 1 7z" fill="none" stroke="currentColor" stroke-width="2"/></svg>shared concept</span>
+  <span><svg width="20" height="14"><line x1="1" y1="7" x2="19" y2="7" stroke="currentColor" stroke-dasharray="4 3"/></svg>faction to faction</span></div>
+  <div class="hint">Drag to pan · scroll or pinch to zoom · click a node · click empty space to reset</div></div>
+ <aside id="panel" aria-live="polite"><h3>Pick a node</h3><p>Click a faction for its full rules sheet, a rule for its text and Law section, or a shared concept to compare every faction that uses it.</p></aside>
+</section>
+<section class="band"><h2>Turn by turn</h2><p class="law">Every faction's turn steps in order. Click a step to open it on the map.</p><div id="turns"></div></section>
+<section class="band"><h2>Which faction uses which concept</h2><p class="law">Number = how many of the faction's rules touch the concept. Click a cell to list them.</p><div class="scroll"><table class="mx" id="mx"></table></div></section>
+<footer class="band law">Source: the project's rules notes. Official factions: Vault/factions, checked against the Law of Root; Law section numbers are shown only where they were found in the Law text. Fan factions: read automatically from Vault/fan-factions, so names and steps follow each note's own layout; some fan notes have no turn steps written yet.</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const PH=['Setup','Birdsong','Daylight','Evening','Any time'];
+const $=s=>document.querySelector(s);
+let EXP={},ALL=[],FAN=null,SET='official',zb,F=[],nodes=[],links=[],byId=new Map(),show={ability:1,turn:1,scoring:1,piece:0,concept:1,inter:1},facOn=new Set(),sim,gN,gL,zoomG,focus=null;
+
+const get=u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u+' '+r.status);return r.json()});
+const fail=e=>{$('#status').textContent='could not load the rules data ('+e.message+')'};
+const fanP=get('data/fan.json');fanP.catch(()=>{});
+Promise.all([get('data/all.json'),get('data/expansions.json')]).then(([o,e])=>{EXP=e;ALL=o;const h=location.hash.slice(1);useSet(h.startsWith('fan_')?'fan':'official')}).catch(fail);
+
+function useSet(name){
+ if(name!=='official'&&!FAN){fanP.then(f=>{FAN=f;ALL=[...ALL,...f];useSet(name)}).catch(fail);return}
+ SET=name;F=ALL.filter(f=>name==='all'||(name==='fan')===(f.group==='fan'));
+ document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===name));
+ $('#facs').open=F.length<=13;
+ const cnt={};F.forEach(f=>{cnt[f.exp]=(cnt[f.exp]||0)+1});const ids=Object.keys(cnt).sort((a,b)=>(EXP[a]?.order??99)-(EXP[b]?.order??99));
+ $('#exp').innerHTML='<option value="">Every expansion</option>'+['official','fan'].map(k=>{const o=ids.filter(i=>(EXP[i]?.kind||'fan')===k);return o.length?`<optgroup label="${k==='official'?'Official':'Fan'}">${o.map(i=>`<option value="${esc(i)}">${esc(EXP[i]?.name||i)} (${cnt[i]})</option>`).join('')}</optgroup>`:''}).join('');$('#facs summary').textContent=`Factions in view (${F.length}): click one to show only it, shift-click to add`;focus=null;build()}
+function build(){
+ nodes=[];links=[];byId=new Map();facOn=new Set();
+ const cset=new Map();
+ const add=n=>{byId.set(n.id,n);nodes.push(n);return n};
+ F.forEach(f=>{facOn.add(f.key);add({id:'f:'+f.key,t:'fac',f:f.key,name:f.name,data:f});
+  const rules=[...(f.abilities||[]).map(x=>({...x,k:'ability'})),...(f.turn||[]).map(x=>({...x,k:'turn'})),
+   ...(f.scoring||[]).map((x,i)=>({...x,id:f.key+'.score.'+i,k:'scoring',concepts:['Score',...(x.concepts||[])]})),
+   ...(f.pieces||[]).map((x,i)=>({...x,id:f.key+'.piece.'+i,k:'piece',concepts:[]}))];
+  rules.forEach((r,i)=>{const id='r:'+(r.id||f.key+'.'+r.k+'.'+i);if(byId.has(id))return;add({id,t:r.k,f:f.key,name:r.name,data:r});
+   links.push({source:'f:'+f.key,target:id,t:'own'});
+   (r.concepts||[]).forEach(c=>{if(!cset.has(c))cset.set(c,add({id:'c:'+c,t:'concept',name:c,data:{name:c}}));links.push({source:id,target:'c:'+c,t:'uses'})});});
+ });
+ F.forEach(f=>(f.interactions||[]).forEach(x=>{if(byId.has('f:'+x.with))links.push({source:'f:'+f.key,target:'f:'+x.with,t:'inter',text:x.text})}));
+ const nr=nodes.filter(n=>n.t!=='fac'&&n.t!=='concept').length;
+ $('#stats').innerHTML=[[F.length,'factions'],[nr,'rules'],[cset.size,'shared concepts'],[links.filter(l=>l.t==='inter').length,'faction links']].map(([v,l])=>`<div><b>${v}</b><span>${l}</span></div>`).join('');
+ $('#chips').innerHTML=F.map(f=>`<button class="chip" data-f="${esc(f.key)}" aria-pressed="true"><i style="background:${esc(f.color)}"></i>${esc(f.name)}</button>`).join('');
+ drawMap();turns();matrix();
+ const h=location.hash.slice(1);if(h&&byId.has('f:'+h))select(byId.get('f:'+h));
+ $('#panel').querySelector('h3')&&!focus&&($('#panel').innerHTML='<h3>Pick a node</h3><p>Click a faction for its full rules sheet, a rule for its text, or a shared concept to compare every faction that uses it.</p>');
+}
+const col=n=>n.t==='concept'?'var(--concept)':(F.find(f=>f.key===n.f)?.color||'#888');
+const LAYOUT=new Map(); // ponytail: unbounded, one entry per view the user opens (a few dozen at most)
+const R={fac:24,ability:6,turn:5,scoring:6,piece:4,concept:9};
+const sym={ability:d3.symbolCircle,turn:d3.symbolSquare,scoring:d3.symbolTriangle,piece:d3.symbolCircle,concept:d3.symbolDiamond};
+
+function visible(n){if(n.t==='fac')return facOn.has(n.f);if(n.t==='concept')return show.concept;return show[n.t]&&facOn.has(n.f)}
+let layoutT;
+function drawMap(){
+ clearTimeout(layoutT);if(sim)sim.stop();
+ const svg=d3.select('#map'),W=()=>$('#fig').clientWidth,H=()=>$('#fig').clientHeight;
+ svg.selectAll('*').remove();zoomG=svg.append('g');
+ zb=d3.zoom().scaleExtent([.15,5]).on('zoom',e=>{zoomG.attr('transform',e.transform);const k=e.transform.k;zoomG.selectAll('.lbl').style('font-size',d=>(d.t==='fac'?(facOn.size>16?12:15):11)/Math.min(1,k)+'px').attr('dy',d=>(d.t==='fac'?R.fac+16/Math.min(1,k):d.t==='concept'?-13:-9))}).on('end',()=>cull());svg.call(zb);
+ const used=new Set();links.forEach(l=>{if(l.t==='uses'){const r=byId.get(l.source.id||l.source);if(r&&visible(r))used.add(l.target.id||l.target)}});
+ const vn=nodes.filter(n=>visible(n)&&(n.t!=='concept'||used.has(n.id))),ids=new Set(vn.map(n=>n.id));
+ const vl=links.filter(l=>{const s=l.source.id||l.source,t=l.target.id||l.target;return ids.has(s)&&ids.has(t)&&(l.t!=='inter'||show.inter)});
+ vn.forEach(n=>{n.__p=n.x!=null&&!isNaN(n.x)});const placed=vn.filter(n=>n.__p).length; // before forceSimulation() seeds every node
+ const many=facOn.size>16,cc=many?.015:.14,k=F.length,ring=Math.min(W(),H())*.36;
+ F.filter(f=>facOn.has(f.key)).forEach((f,i,arr)=>{const n=byId.get('f:'+f.key);if(arr.length<=16){const a=i/arr.length*2*Math.PI-Math.PI/2;n.tx=W()/2+Math.cos(a)*ring*1.25;n.ty=H()/2+Math.sin(a)*ring}else{const r=150*Math.sqrt(i+3),a=i*2.39996;n.tx=W()/2+Math.cos(a)*r*1.3;n.ty=H()/2+Math.sin(a)*r}});
+ gL=zoomG.append('g').selectAll('line').data(vl).join('line')
+  .attr('stroke',l=>l.t==='inter'?'var(--hi)':l.t==='own'?col(l.source.id?l.source:byId.get(l.source)):'var(--line)')
+  .attr('stroke-opacity',l=>l.t==='uses'?.55:.7).attr('stroke-width',l=>l.t==='inter'?1.6:1).attr('stroke-dasharray',l=>l.t==='inter'?'5 4':null);
+ gL.filter(l=>l.t==='inter').append('title').text(l=>l.text||'');
+ gN=zoomG.append('g').selectAll('g').data(vn,d=>d.id).join('g').attr('class',d=>'node '+(d.t==='fac'?'fac':'')).attr('tabindex',0)
+  .attr('role','button').attr('aria-label',d=>d.name).style('cursor','pointer')
+  .on('click',(e,d)=>select(d)).on('keydown',(e,d)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select(d)}})
+  .call(d3.drag().on('start',(e,d)=>{if(!e.active)sim.alphaTarget(.2).restart();d.fx=d.x;d.fy=d.y})
+   .on('drag',(e,d)=>{d.fx=e.x;d.fy=e.y}).on('end',(e,d)=>{if(!e.active)sim.alphaTarget(0);if(d.t!=='fac'){d.fx=null;d.fy=null}}));
+ gN.filter(d=>d.t==='fac').classed('many',many).append('circle').attr('r',R.fac).attr('fill',col).attr('stroke','var(--bg)').attr('stroke-width',3);
+ gN.filter(d=>d.t!=='fac').append('path').attr('d',d=>d3.symbol(sym[d.t],Math.PI*R[d.t]**2*1.3)())
+  .attr('fill',d=>d.t==='ability'||d.t==='concept'?'var(--bg)':col(d)).attr('stroke',col).attr('stroke-width',d=>d.t==='concept'?2.5:2);
+ gN.append('text').attr('text-anchor','middle').attr('dy',d=>d.t==='fac'?R.fac+16:d.t==='concept'?-13:-9)
+  .text(d=>d.t==='fac'||d.t==='concept'?d.name:'').attr('class','lbl');
+ gN.append('title').text(d=>d.name);
+ sim=d3.forceSimulation(vn).force('link',d3.forceLink(vl).id(d=>d.id).distance(l=>l.t==='own'?52:l.t==='inter'?260:120).strength(l=>l.t==='own'?.9:l.t==='inter'?.02:.04))
+  .force('charge',d3.forceManyBody().theta(1.5).strength(d=>d.t==='fac'?-600:d.t==='concept'?-70:-38))
+  .force('collide',d3.forceCollide(d=>R[d.t]+3))
+  .force('x',d3.forceX(d=>d.t==='concept'?W()/2:d.tx??byId.get('f:'+d.f)?.tx??W()/2).strength(d=>d.t==='fac'?.5:d.t==='concept'?cc:.06))
+  .force('y',d3.forceY(d=>d.t==='concept'?H()/2:d.ty??byId.get('f:'+d.f)?.ty??H()/2).strength(d=>d.t==='fac'?.5:d.t==='concept'?cc:.06))
+  .on('tick',()=>{gL.attr('x1',l=>l.source.x).attr('y1',l=>l.source.y).attr('x2',l=>l.target.x).attr('y2',l=>l.target.y);gN.attr('transform',d=>`translate(${d.x},${d.y})`)});
+ sim.stop();
+ const key=[SET,[...facOn].sort(),Object.keys(show).filter(k=>show[k]),W()|0,H()|0].join('|'),hit=LAYOUT.get(key);
+ if(hit)vn.forEach(n=>{[n.x,n.y]=hit.get(n.id);n.vx=n.vy=0});
+ else{const warm=placed>vn.length/2;
+  // warm start (filter, chip, resize): new nodes start beside their faction and settle in fewer ticks
+  if(warm)vn.forEach((n,i)=>{if(!n.__p){const f=byId.get('f:'+n.f),c=f&&!isNaN(f.x)?f:{x:W()/2,y:H()/2};n.x=c.x+Math.cos(i)*30;n.y=c.y+Math.sin(i)*30}});
+  const a0=warm?.3:1,N=warm?70:150;sim.alpha(a0).alphaDecay(1-Math.pow(.001/a0,1/N));
+  // layout runs in ~40 ms slices so the page never freezes; the map settles on screen
+  // a cold layout stays hidden behind a note; a warm one moves on screen
+  let i=0;$('#fig').dataset.busy=warm?'warm':'cold';
+  const step=()=>{const t=performance.now();while(i<N&&performance.now()-t<40){sim.tick();i++}
+   if(i<N){if(warm)sim.on('tick')();layoutT=setTimeout(step);return}
+   LAYOUT.set(key,new Map(vn.map(n=>[n.id,[n.x,n.y]])));delete $('#fig').dataset.busy;settle(svg,vn,W(),H())};
+  step();highlight();return}
+ settle(svg,vn,W(),H());
+
+ highlight();
+}
+function place(svg,vn,w,h){sim.on('tick')();focus?.t==='fac'?zoomTo(focus,0):fit(svg,vn,w,h)}
+function settle(svg,vn,w,h){sim.alphaDecay(.0228);place(svg,vn,w,h);sim.alpha(0)}
+function zoomTo(n,ms){const w=$('#fig').clientWidth,h=$('#fig').clientHeight;d3.select('#map').transition().duration(ms).call(zb.transform,d3.zoomIdentity.translate(w/2-1.8*n.x,h/2-1.8*n.y).scale(1.8))}
+function fit(svg,vn,w,h){if(!vn.length)return;const xs=vn.map(n=>n.x),ys=vn.map(n=>n.y),x0=Math.min(...xs)-40,x1=Math.max(...xs)+40,y0=Math.min(...ys)-40,y1=Math.max(...ys)+50;
+ const k=Math.min(2,w/(x1-x0),h/(y1-y0));svg.call(zb.transform,d3.zoomIdentity.translate(w/2-k*(x0+x1)/2,h/2-k*(y0+y1)/2).scale(k))}
+function cull(){if(!gN)return;const kept=[];gN.select('.lbl').each(function(){this.style.visibility='visible'});
+ const L=gN.filter(d=>d.t==='fac'||d.t==='concept').select('.lbl').nodes().sort((a,b)=>(b.__data__.t==='fac')-(a.__data__.t==='fac'));
+ for(const t of L){const r=t.getBoundingClientRect();if(!r.width)continue;if(kept.some(o=>r.left<o.right+2&&r.right>o.left-2&&r.top<o.bottom&&r.bottom>o.top))t.style.visibility='hidden';else kept.push(r)}}
+function neigh(n){const s=new Set([n.id]);links.forEach(l=>{const a=l.source.id||l.source,b=l.target.id||l.target;if(a===n.id)s.add(b);if(b===n.id)s.add(a)});return s}
+function highlight(){
+ const q=$('#q').value.trim().toLowerCase();let keep=null;
+ if(focus)keep=neigh(focus);
+ if(q){const m=new Set(nodes.filter(n=>(n.name+' '+(n.data.text||'')+' '+(n.data.cost||'')).toLowerCase().includes(q)).map(n=>n.id));keep=keep?new Set([...keep].filter(x=>m.has(x)||x===focus?.id)):m}
+ gN.classed('dim',d=>keep&&!keep.has(d.id));
+ const few=q&&keep&&keep.size<30;
+ gN.select('.lbl').text(d=>d.t==='fac'||d.t==='concept'||(few&&keep.has(d.id))?d.name:'');
+ gL.classed('dim',l=>keep&&!(keep.has(l.source.id)&&keep.has(l.target.id)));
+ cull();
+}
+const tags=cs=>(cs||[]).map(c=>`<button class="tag" data-go="c:${esc(c)}">${esc(c)}</button>`).join('');
+const law=l=>l?`<span class="law">Law ${esc(l)}</span>`:'';
+function ruleLi(r,f){return `<li><button class="tag" data-go="r:${esc(r.id)}" style="border-color:${esc(f.color)}">${esc(r.name)}</button>${r.cost?` <span class="law">cost: ${esc(r.cost)}</span>`:''} ${esc(r.text)} ${law(r.law)}</li>`}
+function select(n){
+ focus=n;highlight();const p=$('#panel');
+ if(n.t==='fac'&&n.x!=null)zoomTo(n,matchMedia('(prefers-reduced-motion: reduce)').matches||$('#fig').dataset.busy?0:600);const f=F.find(x=>x.key===n.f);
+ if(n.t==='fac'){const d=n.data;
+  const ph=PH.concat([...new Set((d.turn||[]).map(t=>t.phase))].filter(x=>!PH.includes(x)));
+  p.innerHTML=`<div class="kind">${esc(d.group==='fan'?'fan '+(d.type||'')+' faction':d.group+' faction')} · ${esc(EXP[d.exp]?.name||d.expansion)}${d.designer?' · by '+esc(d.designer):''}${d.status?' · '+esc(d.status):''}</div><h3 style="color:${esc(d.color)}">${esc(d.name)}</h3><p>${esc(d.summary)}</p>
+  <h3>Pieces</h3><ul>${(d.pieces||[]).map(x=>`<li><b>${esc(x.name)}</b>${x.count?' ×'+esc(x.count):''} <span class="law">${esc(x.kind)}</span> ${esc(x.text)}</li>`).join('')}</ul>
+  ${d.setup?.length?`<h3>Setup</h3><ol>${d.setup.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>`:''}
+  <h3>Abilities</h3><ul>${(d.abilities||[]).map(r=>ruleLi(r,d)).join('')}</ul>
+  <h3>Turn</h3>${ph.map(x=>{const st=(d.turn||[]).filter(t=>t.phase===x).sort((a,b)=>(a.order||0)-(b.order||0));return st.length?`<div class="phase" style="--c:${esc(d.color)}"><b>${esc(x)}</b><ul>${st.map(r=>ruleLi(r,d)).join('')}</ul></div>`:''}).join('')}
+  <h3>Scoring</h3><ul>${(d.scoring||[]).map(s=>`<li><b>${esc(s.name)}</b> ${esc(s.text)} ${law(s.law)}</li>`).join('')}</ul>
+  ${d.interactions?.length?`<h3>Links to other factions</h3><ul>${d.interactions.map(x=>`<li><button class="tag" data-go="f:${esc(x.with)}">${esc(byId.get('f:'+x.with)?.name||x.with)}</button> ${esc(x.text)}</li>`).join('')}</ul>`:''}
+  ${d.notes?.length?`<h3>Notes</h3><ul>${d.notes.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`:''}`;
+  try{history.replaceState(null,'','#'+n.f)}catch(e){}
+ }else if(n.t==='concept'){
+  const users=links.filter(l=>(l.target.id||l.target)===n.id).map(l=>byId.get(l.source.id||l.source));
+  const g=F.map(f=>[f,users.filter(u=>u.f===f.key)]).filter(x=>x[1].length);
+  p.innerHTML=`<div class="kind">shared concept · ${users.length} rules in ${g.length} factions</div><h3>${esc(n.name)}</h3>`+
+   g.map(([f,us])=>`<div class="phase" style="--c:${esc(f.color)}"><button class="tag" data-go="f:${esc(f.key)}">${esc(f.name)}</button><ul>${us.map(u=>ruleLi(u.data,f)).join('')}</ul></div>`).join('');
+ }else{const d=n.data;
+  p.innerHTML=`<div class="kind">${esc(n.t==='turn'?(d.phase||'')+' step':n.t)} · <button class="tag" data-go="f:${esc(f.key)}">${esc(f.name)}</button></div>
+  <h3 style="color:${esc(f.color)}">${esc(d.name)}</h3>${d.cost?`<p><b>Cost:</b> ${esc(d.cost)}</p>`:''}<p>${esc(d.text)}</p><p>${law(d.law)||(f.group==='fan'?'<span class="law">Fan rule</span>':'<span class="law">Law section not found</span>')}</p>
+  ${d.concepts?.length?`<p>Shared concepts: ${tags(d.concepts)}</p>`:''}`;}
+ p.scrollTop=0;
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){const n=byId.get(b.dataset.go);if(n){if(!visible(n)){if(n.f)facOn.add(n.f);if(n.t!=='fac'&&n.t!=='concept')show[n.t]=1;syncButtons();drawMap()}select(n);if(b.closest('#turns,#mx'))$('#fig').scrollIntoView({behavior:'smooth',block:'center'})}}});
+// Click on empty map space (not a node, not after a pan): drop the selection, as on first open (user 2026-12-06).
+const PANEL0=$('#panel').innerHTML;
+function clearSelection(){if(!focus)return;focus=null;highlight();$('#panel').innerHTML=PANEL0;try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}
+ const vn=nodes.filter(n=>gN&&n.x!=null&&visible(n));if(vn.length)d3.select('#map').transition().duration(matchMedia('(prefers-reduced-motion: reduce)').matches?0:600).call(zb.transform,(()=>{const w=$('#fig').clientWidth,h=$('#fig').clientHeight,xs=vn.map(n=>n.x),ys=vn.map(n=>n.y),x0=Math.min(...xs)-40,x1=Math.max(...xs)+40,y0=Math.min(...ys)-40,y1=Math.max(...ys)+50,k=Math.min(2,w/(x1-x0),h/(y1-y0));return d3.zoomIdentity.translate(w/2-k*(x0+x1)/2,h/2-k*(y0+y1)/2).scale(k)})())}
+$('#fig').addEventListener('click',e=>{if(!e.target.closest('.node'))clearSelection()});
+function syncButtons(){document.querySelectorAll('[data-k]').forEach(b=>b.setAttribute('aria-pressed',!!show[b.dataset.k]));document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',facOn.has(b.dataset.f)))}
+document.querySelectorAll('[data-k]').forEach(b=>b.addEventListener('click',()=>{show[b.dataset.k]=!show[b.dataset.k];syncButtons();drawMap()}));
+document.querySelectorAll('[data-set]').forEach(b=>b.addEventListener('click',()=>{if(SET!==b.dataset.set){try{history.replaceState(null,'',location.pathname)}catch(e){}useSet(b.dataset.set)}}));
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;const k=b.dataset.f;
+ if(e.shiftKey||e.ctrlKey||e.metaKey){facOn.has(k)?facOn.delete(k):facOn.add(k)}else{facOn=facOn.size===1&&facOn.has(k)?new Set(F.map(f=>f.key)):new Set([k])}
+ syncButtons();drawMap()});
+$('#reset').addEventListener('click',()=>{$('#exp').value='';facOn=new Set(F.map(f=>f.key));show={ability:1,turn:1,scoring:1,piece:0,concept:1,inter:1};focus=null;$('#q').value='';syncButtons();drawMap()});
+let qT;$('#q').addEventListener('input',()=>{clearTimeout(qT);qT=setTimeout(highlight,120)});
+$('#exp').addEventListener('change',e=>{const v=e.target.value;facOn=new Set(F.filter(f=>!v||f.exp===v).map(f=>f.key));focus=null;syncButtons();drawMap()});
+new ResizeObserver(()=>{if(F.length&&sim){clearTimeout(window.__rz);window.__rz=setTimeout(drawMap,200)}}).observe($('#fig'));
+
+function turns(){
+ $('#turns').innerHTML=`<div class="scroll"><table class="stack"><thead><tr><th>Faction</th>${['Birdsong','Daylight','Evening'].map(p=>`<th>${p}</th>`).join('')}</tr></thead><tbody>`+
+ F.map(f=>`<tr><td data-l="Faction"><button class="tag" data-go="f:${esc(f.key)}" style="border-color:${esc(f.color)}">${esc(f.name)}</button></td>`+['Birdsong','Daylight','Evening'].map(p=>
+  `<td data-l="${p}"><ol>${(f.turn||[]).filter(t=>t.phase===p).sort((a,b)=>(a.order||0)-(b.order||0)).map(t=>`<li><a href="#" data-go="r:${esc(t.id)}" onclick="event.preventDefault()">${esc(t.name)}</a></li>`).join('')}</ol></td>`).join('')+'</tr>').join('')+'</tbody></table></div>';
+}
+function matrix(){
+ const cnt=new Map();links.forEach(l=>{if(l.t!=='uses')return;const r=byId.get(l.source.id||l.source),c=byId.get(l.target.id||l.target);const k=r.f+'|'+c.name;cnt.set(k,(cnt.get(k)||0)+1)});
+ const cs=[...new Set(nodes.filter(n=>n.t==='concept').map(n=>n.name))].sort((a,b)=>F.filter(f=>cnt.get(f.key+'|'+b)).length-F.filter(f=>cnt.get(f.key+'|'+a)).length);
+ const mx=Math.max(1,...cnt.values());
+ $('#mx').innerHTML=`<thead><tr><th>Faction</th>${cs.map(c=>`<th class="rot"><div>${esc(c)}</div></th>`).join('')}</tr></thead><tbody>`+
+ F.map(f=>`<tr><td><button class="tag" data-go="f:${esc(f.key)}" style="border-color:${esc(f.color)}">${esc(f.name)}</button></td>`+cs.map(c=>{const v=cnt.get(f.key+'|'+c)||0;
+  return v?`<td class="c" data-go="c:${esc(c)}" title="${esc(f.name)} · ${esc(c)}" style="background:color-mix(in srgb,${esc(f.color)} ${Math.round(20+70*v/mx)}%,transparent)">${v}</td>`:'<td></td>'}).join('')+'</tr>').join('')+'</tbody>';
+}
+}
+</script>
+</body>
+</html>
