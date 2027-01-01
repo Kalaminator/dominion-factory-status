@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T23:20:38.070Z",
+ "generatedAt": "2027-01-01T23:30:07.525Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -5669,7 +5669,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2027-01-01T23:20:37.000Z",
+    "lastRun": "2027-01-01T23:30:06.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5733,7 +5733,7 @@
    "perDay": [
     {
      "date": "2026-12-19",
-     "commits": 341
+     "commits": 335
     },
     {
      "date": "2026-12-20",
@@ -5840,16 +5840,8 @@
      "subject": "Merge branch 'main' into factory/relayout-woodlandguard"
     }
    ],
-   "last24": [
-    {
-     "hash": "fd40322",
-     "time": "2027-01-01T00:25:27+01:00",
-     "subject": "sw: version v298 (bigger clearings, eleven new faction looks, Whisperers End Turn fix)",
-     "agent": "lead",
-     "branch": "main"
-    }
-   ],
-   "last24Count": 1
+   "last24": [],
+   "last24Count": 0
   },
   "trust": {
    "tests": {
