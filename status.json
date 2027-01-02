@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T11:40:41.347Z",
+ "generatedAt": "2027-01-02T11:50:41.321Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -5611,7 +5611,7 @@
    "list": [
     {
      "name": "feat/button-check",
-     "ahead": 1,
+     "ahead": 2,
      "date": "2027-01-02"
     },
     {
@@ -5674,7 +5674,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2027-01-02T11:40:41.000Z",
+    "lastRun": "2027-01-02T11:50:41.000Z",
     "nextRun": null,
     "lastNote": null
    },
