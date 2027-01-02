@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T04:00:00.689Z",
+ "generatedAt": "2027-01-02T04:10:41.341Z",
  "stages": [
   {
    "id": "officialPrep",
@@ -5669,7 +5669,7 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2027-01-02T04:00:00.000Z",
+    "lastRun": "2027-01-02T04:10:41.000Z",
     "nextRun": null,
     "lastNote": null
    },
@@ -5680,8 +5680,8 @@
     "on": true,
     "ok": true,
     "exit": 0,
-    "lastRun": "2027-01-02T03:35:00.000Z",
-    "nextRun": "2027-01-02T04:05:00.000Z",
+    "lastRun": "2027-01-02T04:05:41.000Z",
+    "nextRun": "2027-01-02T04:35:00.000Z",
     "lastNote": null
    },
    {
@@ -5714,7 +5714,7 @@
     "ok": true,
     "exit": 0,
     "lastRun": "2027-01-02T02:30:41.000Z",
-    "nextRun": null,
+    "nextRun": "2027-01-03T02:30:00.000Z",
     "lastNote": null
    },
    {
@@ -5845,29 +5845,45 @@
   },
   "trust": {
    "tests": {
-    "ran": "2027-01-01T02:30:41Z",
+    "ran": "2027-01-02T02:30:41Z",
     "commit": "fd40322",
-    "durationSec": 5441,
+    "durationSec": 5471,
     "total": 310,
-    "passed": 304,
-    "failed": 6,
+    "passed": 282,
+    "failed": 28,
     "failures": [
-     "test-fan-protected-pick.js",
+     "test-ability-dropdown.js",
+     "test-battle-zorder.js",
+     "test-board3d-browser.js",
+     "test-board3d-fill.js",
+     "test-editor-click-map.js",
+     "test-eight-seat-layout.js",
+     "test-eyrie-hud-drag.js",
+     "test-eyrie-hud-interaction.js",
+     "test-eyrie-hud-leaders.js",
+     "test-eyrie-hud-scroll.js",
+     "test-eyrie-hud-viziers.js",
+     "test-factory-complaints.js",
+     "test-fan-vagabond.js",
      "test-hud-overflow.js",
      "test-hud-slot-shapes.js",
+     "test-loading-screen.js",
+     "test-lobby-banners.js",
      "test-lobby-overflow.js",
+     "test-lobby-slingshot-row.js",
+     "test-online-play-live.js",
+     "test-owls-hand.js",
+     "test-own-backend.js",
+     "test-status-nav.js",
      "test-still.js",
+     "test-studio-3d.js",
+     "test-studio-save3d.js",
+     "test-studio-terrain.js",
      "test-tests-seed-rng.js"
     ],
     "skipped": null
    },
    "testsHistory": [
-    {
-     "ran": "2026-12-17T02:30:29Z",
-     "passed": 286,
-     "failed": 1,
-     "skipped": null
-    },
     {
      "ran": "2026-12-18T02:30:29Z",
      "passed": 286,
@@ -5944,6 +5960,12 @@
      "ran": "2027-01-01T02:30:41Z",
      "passed": 304,
      "failed": 6,
+     "skipped": null
+    },
+    {
+     "ran": "2027-01-02T02:30:41Z",
+     "passed": 282,
+     "failed": 28,
      "skipped": null
     }
    ],
